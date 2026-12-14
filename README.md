@@ -1,0 +1,59 @@
+# オープン民謡 (open-minyo)
+
+副題：**オープンミンヨウコトハジメ**
+
+民謡の「歌と踊り」のオープンデータ基盤を作るプロジェクトの **ハブ repo** です。
+対象は民謡・民踊・民舞に、盆踊りと祭りを含みます。
+
+> **盆からボーン、ボーンから盆。**
+> 盆踊りからボーン（骨の動き）データを取り出し、そのボーンから新しい盆踊りを生む。この往復がプロジェクトの芯です。
+
+## 地域の課題
+**後継者不足。** 踊りや唄の担い手が高齢化し、型や歌が失われつつあります。記録のデータが無いことが、継承の壁になっています。
+
+## やること
+- 自治体・図書館への所在アンケートで「データがあるか、ないか」を明らかにし、所在目録を公開する
+- 紙の振付図と盆踊りの映像から、踊りのボーン（骨の動き）データを作る
+- 成果はオープンデータとして公開し、自治体の取り組み評価（成績表）につなぐ
+- アーバンデータチャレンジ2026 に個人で応募する（本応募 2026-12-27、最終審査 2027-02-20）
+
+## UI/UX の方針
+**ポップ。** 堅い文化資料ではなく、楽しく触れる見た目と操作感にする。
+
+## この repo の役割（ハブ）
+計画・設計・登録簿の正本はここに置きます。**この repo は進行管理のハブ専用で、実装はしません。** 実装は各プロジェクトの repo で進め、後からここを中心につなぎます（マップ：repo-map）。
+
+- 提案書：docs/proposal.md（正本。html / pdf は書き出し）
+- プレゼン資料：docs/slides.md（正本。html / pdf は書き出し）
+- 登録簿：docs/repo-map.json（人間用は docs/repo-map.md）
+- 内部構造：docs/structure-clusters-2026-12-07.md（クラスタリング目録、機械可読は同名 .jsonl）
+- POC別構造：docs/poc-clusters.md（POCごとに整理した目録、機械可読は docs/poc-clusters.jsonl）
+- 作戦：docs/strategy.md（目的・段取り・時間割・並行トラック・弱みの正本）
+- 成果物タイムライン：docs/timeline.md（全成果物を1本の時間軸に並べた索引。検索できる書き出しは docs/timeline.html）
+- アクションプラン：docs/action-plan.md
+- 進行ログ：docs/progress.md
+- アンケート設計：docs/survey-design.md
+- アンケート UI/UX 提案：docs/survey-uiux.md（触れるモック：docs/survey-prototype.html）
+- 名義後援の説明資料：docs/endorsement-brief.pdf
+- UDC事務局への質問（下書き）：docs/udc-secretariat-question.md
+
+## つながる repo（正本はものごと単位で1つ）
+| repo | 役割 |
+|---|---|
+| bonsai/openMinyo | ハブ ― 計画・設計・登録簿（この repo） |
+| bonsai/neo-minyo-land | デプロイ特化 ― ツールと公開物の実働置き場 |
+| bonsai/minyo-radar | アプリ ― 民謡レーダー（公式ページ：https://bonsai.github.io/minyo-radar/ ） |
+| bonsai/kaidou-minyou | 場所 ― 街道・スポットデータ |
+| bonsai/zenkoku-seiha | 曲と動き ― プレイリスト・音源・ボーンデータ |
+| bonsai/min-yoh-abc | 出版 ― ZINE MIN'YO ABC |
+| bonsai/azemichi | 出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る、private。T0正本 a00/、実物 Dropbox /azemichi/a00/） |
+
+| bonsai/takarabune | 出版 ― 宝船（民謡を遊ぶ、private） |
+| bonsai/minyou-de-yoisho | 聞く ― ポッドキャスト「民謡でよいしょー」（private） |
+| bonsai/1919 | 自治体データ基盤 |
+
+自治体の評価基盤は bonsai/neo-minyo-land の docs/SCORECARD.md（自治体の成績表）と連結します。
+
+## 対外の触れ込み（広報用の言い方）
+**「ITに詳しくない人のために、オープン民謡データベースを作る」**
+一般向け・協力者向けの文章ではこの触れ込みを使う。審査員向けの文章では、ボーン（骨格データ）やデータ基盤などの IT 用語をそのまま使ってよい、という使い分けにする（2026-12-01 本人方針）。
