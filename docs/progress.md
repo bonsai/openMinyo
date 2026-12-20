@@ -45,3 +45,11 @@
 - repo 間接続の標準形 docs/related-spec.md を作成（各repoの RELATED.md / related.json の仕様とテンプレ、記入例は zenkoku-seiha）
 - repo-map.json の契約節に related_spec / ecosystem_map を追加し、repo-map.md と README の索引に設計図2件を追記
 - 次の一手：RELATED.md を全12repoへ展開（各repoで1ファイル追加のみ、ハブの repo-map は触らない）
+
+## 2026-12-20
+- 外部レビュー5者（ChatGPT・Gemini・Qwen4-Max・Claude Web・DeepSeek）の結果と総合結論を push（docs/udc2026/review/、commit b956f3b / cf0bd2c）。平均 14.0/30（実用4.2・完成3.4・挑戦6.4）、自己採点20と6点差
+- 全員一致の4点を収斂（issue #13 に集約）：①主役を1つに絞る（通信簿＋レーダーの一組、棋譜は別枠）②目標2,500を削除 ③利用者の声を1〜3件 ④BODIK「0件」を「探して使える形でない→だから作った」に反転
+- 収斂した核を本人が決定（issue #13）：一文・主役・ゆっくり移動（30km＝8里）・階段「知る→解く→参る→仲間になる」、地域は和歌山拠点＋候補5地域、論文の semantic mapping
+- 旧 open-minyo のローカル残存を整理：退避（openminyo-old-20261220）→ bonsai/openMinyo を新規 clone。ecosystem.md / ecosystem.svg / related-spec.md を移植して main へ push（commit 03dbadc）
+- 企画書の最終稿叩き台を作成（docs/udc2026/proposal-final-2026-12-21.md、収斂核と5者レビュー反映）。リリーススケジュールを更新（12/26 提出目標＋12/27 予備、5者レビュー必須タスクを組込）
+- 未決4点：個人名を企画書に出すか／候補5地域の明記／公開URL（通信簿 CSV・GeoJSON・マップ）／利用者の声1〜3件（ヒアリング回答期限12/25）
