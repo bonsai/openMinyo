@@ -1,0 +1,698 @@
+{
+ "surveyed_at": "2026-12-20",
+ "space_total": 108,
+ "project_total": 147,
+ "note": "artifact.listはslug/name/placementのみ返し更新日時・共有状態は取得不可。最新順は既知の最近作成分を別記",
+ "both": [
+  {
+   "slug": "azemichi-editor",
+   "name": "Azemichi Editor",
+   "project": "azemichi"
+  },
+  {
+   "slug": "bonsai64-dot-animation",
+   "name": "Bonsai64 Dot Animation",
+   "project": "bonsai64"
+  },
+  {
+   "slug": "carma64-grid",
+   "name": "carma64 Grid",
+   "project": "carma64"
+  },
+  {
+   "slug": "intent-cloud",
+   "name": "Intent Cloud",
+   "project": "intent-cloud"
+  },
+  {
+   "slug": "midnight-tanka",
+   "name": "Midnight Tanka",
+   "project": "tanka"
+  },
+  {
+   "slug": "mini-album-teaser",
+   "name": "Mini Album Teaser",
+   "project": "mini-album"
+  },
+  {
+   "slug": "minyo-abc-receipt-zine",
+   "name": "Minyo ABC Receipt Zine",
+   "project": "minyo-abc-receipt"
+  },
+  {
+   "slug": "minyo-paper-survey",
+   "name": "Minyo Paper Survey",
+   "project": "minyo-paper-survey"
+  },
+  {
+   "slug": "open-minyo-board",
+   "name": "Open Minyo Board",
+   "project": "open-minyo"
+  },
+  {
+   "slug": "podcast-minyo-yoisho",
+   "name": "Podcast Minyo Yoisho",
+   "project": "minyo-yoisho"
+  },
+  {
+   "slug": "round-dot-editor",
+   "name": "dots",
+   "project": "round-dot-editor"
+  },
+  {
+   "slug": "ruiko-bookshelf",
+   "name": "Ruiko Bookshelf",
+   "project": "ruiko-bookshelf"
+  },
+  {
+   "slug": "task-mandala",
+   "name": "Task Mandala",
+   "project": "task-mandala"
+  },
+  {
+   "slug": "voice-genre-clusters",
+   "name": "Voice Genre Clusters",
+   "project": "voice-genre-clusters"
+  }
+ ],
+ "space_only": [
+  {
+   "slug": "7se-tobai-hei-noan-nei-ban",
+   "name": "7色の案内板",
+   "project": null
+  },
+  {
+   "slug": "address-book",
+   "name": "Address Book",
+   "project": null
+  },
+  {
+   "slug": "ai-chat-summary",
+   "name": "AI Chat Summary",
+   "project": null
+  },
+  {
+   "slug": "bath-tile-editor",
+   "name": "Bath Tile Editor",
+   "project": null
+  },
+  {
+   "slug": "bing-fa-san-shi-liu-ji",
+   "name": "兵法三十六計",
+   "project": null
+  },
+  {
+   "slug": "bu-shi-dong",
+   "name": "部室棟",
+   "project": null
+  },
+  {
+   "slug": "bu-shi-dong-4x4",
+   "name": "部室棟 4×4",
+   "project": null
+  },
+  {
+   "slug": "bu-toxing-zuo-rezisutori",
+   "name": "部と星座レジストリ",
+   "project": null
+  },
+  {
+   "slug": "chira-ura-kuizu",
+   "name": "chira-ura クイズ",
+   "project": null
+  },
+  {
+   "slug": "chira-ura-pwa",
+   "name": "chira-ura-pwa",
+   "project": null
+  },
+  {
+   "slug": "cloud-topology",
+   "name": "Cloud Topology",
+   "project": null
+  },
+  {
+   "slug": "da-ban-jie-he-ge-shan-di-dian-matupu",
+   "name": "大阪・堺・和歌山 地点マップ",
+   "project": null
+  },
+  {
+   "slug": "daily-topology",
+   "name": "Daily Topology",
+   "project": null
+  },
+  {
+   "slug": "dbboard",
+   "name": "DBBoard",
+   "project": null
+  },
+  {
+   "slug": "djdu-miwu",
+   "name": "DJ読み物",
+   "project": null
+  },
+  {
+   "slug": "dq-nds-apps",
+   "name": "DQ NDS APPS",
+   "project": null
+  },
+  {
+   "slug": "fei-tong-qi-de-she-hui-he-etusei",
+   "name": "非同期的社会へ",
+   "project": null
+  },
+  {
+   "slug": "files-explorer",
+   "name": "Files Explorer",
+   "project": null
+  },
+  {
+   "slug": "gan-na-dou-gemu",
+   "name": "甘納豆ゲーム",
+   "project": null
+  },
+  {
+   "slug": "gatiyahui-zhuan-shou-si",
+   "name": "ガチャ回転寿司",
+   "project": null
+  },
+  {
+   "slug": "gurabiaui",
+   "name": "グラビアUI",
+   "project": null
+  },
+  {
+   "slug": "handoverbodo",
+   "name": "handoverボード",
+   "project": null
+  },
+  {
+   "slug": "hatch-spaceship-monitor",
+   "name": "Hatch Spaceship Monitor",
+   "project": null
+  },
+  {
+   "slug": "he-ge-shan-nomadomatupu",
+   "name": "和歌山ノマドマップ",
+   "project": null
+  },
+  {
+   "slug": "he-ge-shan-sabukarumatupu",
+   "name": "和歌山サブカルマップ",
+   "project": null
+  },
+  {
+   "slug": "he-yan-xie-geto",
+   "name": "合言葉ゲート",
+   "project": null
+  },
+  {
+   "slug": "hui-zhuan-shou-si-bao-dao",
+   "name": "回転寿司 宝島",
+   "project": null
+  },
+  {
+   "slug": "isiyushi-jian-biyu",
+   "name": "イシュー時間ビュー",
+   "project": null
+  },
+  {
+   "slug": "jazz-men-nts-radio",
+   "name": "jazz-men NTS RADIO",
+   "project": null
+  },
+  {
+   "slug": "job-map",
+   "name": "job-map",
+   "project": null
+  },
+  {
+   "slug": "kaidou-scouter",
+   "name": "kaidou-scouter",
+   "project": null
+  },
+  {
+   "slug": "kanban",
+   "name": "Kanban",
+   "project": null
+  },
+  {
+   "slug": "kasetutotepu-inf-mebiusu",
+   "name": "カセットテープ ∞ メビウス",
+   "project": null
+  },
+  {
+   "slug": "kosupurekarenda",
+   "name": "コスプレカレンダー",
+   "project": null
+  },
+  {
+   "slug": "kuraudozheng-li",
+   "name": "クラウド整理",
+   "project": null
+  },
+  {
+   "slug": "letter-36b06e040368",
+   "name": "Sticker Maker Album Import",
+   "project": null
+  },
+  {
+   "slug": "letter-8fab0ebbdc2b",
+   "name": "LINE Workshop Take-Home Promise",
+   "project": null
+  },
+  {
+   "slug": "letter-c55d15c0c24c",
+   "name": "LINE Sticker Maker Rule",
+   "project": null
+  },
+  {
+   "slug": "mdbiyua",
+   "name": "MDビューア",
+   "project": null
+  },
+  {
+   "slug": "mikka-kan",
+   "name": "mikka-kan",
+   "project": null
+  },
+  {
+   "slug": "min-yao-nopezi",
+   "name": "民謡のページ",
+   "project": null
+  },
+  {
+   "slug": "ming-gu-wu-nolv-nosiori",
+   "name": "名古屋の旅のしおり",
+   "project": null
+  },
+  {
+   "slug": "ming-gu-wu-reda",
+   "name": "名古屋レーダー",
+   "project": null
+  },
+  {
+   "slug": "minyo-kakegoe-vote",
+   "name": "Minyo Kakegoe Vote",
+   "project": null
+  },
+  {
+   "slug": "minyo-project-dashboard",
+   "name": "Minyo Project Dashboard",
+   "project": null
+  },
+  {
+   "slug": "minyo-quest-radar",
+   "name": "Minyo Quest Radar",
+   "project": null
+  },
+  {
+   "slug": "minyo-seven-invitation",
+   "name": "Minyo Seven Invitation",
+   "project": null
+  },
+  {
+   "slug": "minyo-stamp",
+   "name": "Minyo Stamp",
+   "project": null
+  },
+  {
+   "slug": "nai-liang-min-yao-min-wu-matupu",
+   "name": "奈良民謡・民舞マップ",
+   "project": null
+  },
+  {
+   "slug": "nan-zi-gayan-waretemitaiyan-xie-besutotenrankingu",
+   "name": "男子が言われてみたい言葉ベストテン",
+   "project": null
+  },
+  {
+   "slug": "neo-minyo-map",
+   "name": "Neo Minyo Map",
+   "project": null
+  },
+  {
+   "slug": "niyuxing-zuo",
+   "name": "ニュー星座",
+   "project": null
+  },
+  {
+   "slug": "obanzainihe-uwainnokona",
+   "name": "おばんざいに合うワイン",
+   "project": null
+  },
+  {
+   "slug": "progress-dashboard",
+   "name": "Progress Dashboard",
+   "project": null
+  },
+  {
+   "slug": "receipt-shopping-list",
+   "name": "Receipt Shopping List",
+   "project": null
+  },
+  {
+   "slug": "receipt-zine-char-control",
+   "name": "Receipt Zine Char Control",
+   "project": null
+  },
+  {
+   "slug": "resitozin-edeita",
+   "name": "レシートジン エディター",
+   "project": null
+  },
+  {
+   "slug": "resitozinbian-ji-bodo",
+   "name": "レシートジン編集ボード",
+   "project": null
+  },
+  {
+   "slug": "rice-cook-timer",
+   "name": "Rice Cook Timer",
+   "project": null
+  },
+  {
+   "slug": "sabutiyan-huansaito",
+   "name": "サブちゃん ファンサイト",
+   "project": null
+  },
+  {
+   "slug": "sabutiyanniwen-kitai20nozhi-wen",
+   "name": "サブちゃんに聞きたい20の質問",
+   "project": null
+  },
+  {
+   "slug": "sabutiyannoye-wang-quan-guo-zhi-ba-bian",
+   "name": "サブちゃんの野望 全国制覇編",
+   "project": null
+  },
+  {
+   "slug": "sabutiyanqi-hua-ji",
+   "name": "サブちゃん企画集",
+   "project": null
+  },
+  {
+   "slug": "sabutiyanqi-hua-shu",
+   "name": "サブちゃん企画書",
+   "project": null
+  },
+  {
+   "slug": "sabutiyansupesumatome",
+   "name": "サブちゃんスペースまとめ",
+   "project": null
+  },
+  {
+   "slug": "sabutiyansutanpu",
+   "name": "サブちゃんスタンプ",
+   "project": null
+  },
+  {
+   "slug": "saikebo-dong-edeita",
+   "name": "サイケ波動エディター",
+   "project": null
+  },
+  {
+   "slug": "she-yuan-ming-bo",
+   "name": "社員名簿",
+   "project": null
+  },
+  {
+   "slug": "shipping-cost-simulation",
+   "name": "Shipping Cost Simulation",
+   "project": null
+  },
+  {
+   "slug": "sohubi3dbiyua",
+   "name": "ソフビ3Dビューア",
+   "project": null
+  },
+  {
+   "slug": "space",
+   "name": "現在地の緯度経度",
+   "project": null
+  },
+  {
+   "slug": "spacesmatomerisuto",
+   "name": "Spacesまとめリスト",
+   "project": null
+  },
+  {
+   "slug": "sub-trading-card-album",
+   "name": "SUB Trading Card Album",
+   "project": null
+  },
+  {
+   "slug": "subchan-best-10-flip",
+   "name": "Subchan Best 10 Flip",
+   "project": null
+  },
+  {
+   "slug": "subtoreka-sutatuku",
+   "name": "SUBトレカ スタック",
+   "project": null
+  },
+  {
+   "slug": "takarabune-photo-mock",
+   "name": "Takarabune Photo Mock",
+   "project": null
+  },
+  {
+   "slug": "threads-pains-and-issues",
+   "name": "Threads Pains and Issues",
+   "project": null
+  },
+  {
+   "slug": "three-day-kanban",
+   "name": "Three Day Kanban",
+   "project": null
+  },
+  {
+   "slug": "tu-bu-radar",
+   "name": "徒歩RADAR",
+   "project": null
+  },
+  {
+   "slug": "tumamidakenorazio",
+   "name": "つまみだけのラジオ",
+   "project": null
+  },
+  {
+   "slug": "udcshou-shang-zuo-dbrepoto",
+   "name": "UDC受賞作DBレポート",
+   "project": null
+  },
+  {
+   "slug": "vmnozhuang-bei-soubi",
+   "name": "VMの装備 soubi",
+   "project": null
+  },
+  {
+   "slug": "voice-navi",
+   "name": "Voice Navi",
+   "project": null
+  },
+  {
+   "slug": "wakayama-club",
+   "name": "Wakayama Club",
+   "project": null
+  },
+  {
+   "slug": "wakayama-trip-shiori",
+   "name": "Wakayama Trip Shiori",
+   "project": null
+  },
+  {
+   "slug": "working",
+   "name": "Working",
+   "project": null
+  },
+  {
+   "slug": "xie-li-dui-matupu",
+   "name": "協力隊マップ",
+   "project": null
+  },
+  {
+   "slug": "yaritaikotoxqi-hua-gou-zao-matupu",
+   "name": "やりたいこと×企画 構造マップ",
+   "project": null
+  },
+  {
+   "slug": "ying-hua-bu-ying-hua-shao-jie",
+   "name": "映画部 映画紹介",
+   "project": null
+  },
+  {
+   "slug": "yokoutirisati",
+   "name": "ヨコウチリサーチ",
+   "project": null
+  },
+  {
+   "slug": "yu-ding-zhang",
+   "name": "予定帳",
+   "project": null
+  },
+  {
+   "slug": "yue-ling-karenda",
+   "name": "月齢カレンダー",
+   "project": null
+  },
+  {
+   "slug": "yunitutoming-gatiya-2",
+   "name": "ユニット名ガチャ",
+   "project": null
+  },
+  {
+   "slug": "storage-dashboard",
+   "name": "Storage Dashboard",
+   "project": null
+  }
+ ],
+ "project_only": [
+  "1919",
+  "47",
+  "agent-roster",
+  "agora",
+  "ai-zatsudankai-neo-minyo",
+  "amanatto-game",
+  "azemichi-en-src",
+  "azemichi-english",
+  "azemichi-work",
+  "best10-movie",
+  "best10-movie-repo",
+  "bonsai-workspace-mirror",
+  "box-workspace-share",
+  "box-ws-wiki",
+  "carma64-web",
+  "chatgpt-import",
+  "cosplay-album",
+  "data-clustering",
+  "europe-residency",
+  "everybodyDance",
+  "hashi",
+  "heisei",
+  "hobo-weekly-subchan",
+  "home-tree-youtube",
+  "instagram-saved-organize",
+  "kaidou-minyou",
+  "kainan-ondo",
+  "kanban-3days",
+  "kanban-diff",
+  "kindle-exchange-diary",
+  "koten-60",
+  "koukan-nikki",
+  "lastfm-taste",
+  "life-plan",
+  "life-plan-repo",
+  "line-notify-bridge",
+  "line-official-account-webhook",
+  "line-stamp-giphy",
+  "mikan-sales",
+  "mikan-stamp",
+  "min-yoh-abc",
+  "minyo-academic-survey",
+  "minyo-brand",
+  "minyo-dashboard",
+  "minyo-hearing",
+  "minyo-paper-survey-repo",
+  "minyo-progress",
+  "minyo-radar",
+  "minyo-report-card-db",
+  "minyo-taxonomy",
+  "minyou",
+  "minyou-de-yoisho",
+  "mss",
+  "muse-agent",
+  "muse-company-animation",
+  "mystery-event",
+  "nara-minyo-report-card",
+  "neo-minyo-land",
+  "neo-minyo-land-linkage",
+  "neo-minyo-survey",
+  "nts-radio-mcp",
+  "okome-samba-oimo-mambo",
+  "ondo-permission",
+  "onichan-editor",
+  "open-minyo-box",
+  "open-minyo-collaborators",
+  "open-minyo-lp",
+  "open-minyo-private",
+  "open-minyo-push",
+  "openMinyo-lp",
+  "osaka-it-education",
+  "osaka-minyo-report-card",
+  "osaka-options",
+  "otsukimi",
+  "ozawa-sources",
+  "paper-search",
+  "paseri-256",
+  "perl-libs",
+  "prompt-top3",
+  "psyche-effect",
+  "psyche-minyo",
+  "psyche-movie",
+  "psyche-video-edit",
+  "psyche-wave-editor",
+  "rag",
+  "sakura-models",
+  "sd-production",
+  "share",
+  "shazam-win11",
+  "short-short-voice-clone",
+  "showa",
+  "showa-dope",
+  "solyanka-song",
+  "space-gate",
+  "space-structure",
+  "storage-ledger",
+  "sub-diary",
+  "sub-movie-club",
+  "sub-stamp-tosa",
+  "sub-treca",
+  "subchan-samba",
+  "subchan-sofubi",
+  "subchan-voice",
+  "takarabune",
+  "takarabune-mock",
+  "takarabune-photo",
+  "takarabune-zine",
+  "task-appsheet",
+  "task-appsheet-storage",
+  "topology-map",
+  "udc-analysis",
+  "udc-awards",
+  "udc-presentation",
+  "udc-recruit",
+  "voice-clone-yasugi",
+  "voice-survey-cloudflare",
+  "wakayama-minyo-report-card",
+  "wakayama-radar",
+  "wakayama-subcul-radar",
+  "wakayama-subcul-radar-src",
+  "wamono",
+  "web-claude-handoff",
+  "wiki-kanban-format",
+  "wiki-merge",
+  "wiki-merge-work",
+  "wiki-session-muse",
+  "yaoya",
+  "yaoya-proposal",
+  "yojijukugo-test",
+  "yokouchi-research",
+  "ytshort",
+  "ytshort-essay-series",
+  "zenkoku-seiha"
+ ],
+ "relevance_counts": {
+  "other": 70,
+  "core": 15,
+  "peripheral": 23
+ },
+ "recent_known": [
+  "minyo-project-dashboard (2026-12-20)",
+  "storage-dashboard (2026-12-18)",
+  "ying-hua-bu-ying-hua-shao-jie (2026-12-19)",
+  "ruiko-bookshelf",
+  "minyo-paper-survey",
+  "neo-minyo-map"
+ ]
+}

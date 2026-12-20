@@ -1,0 +1,4798 @@
+[
+ {
+  "description": "second brain",
+  "isPrivate": true,
+  "name": "wiki",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-11T23:59:42Z",
+  "cls": "peripheral",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "furipe-crx",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-07T05:05:53Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "minyo-paper-survey",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-18T09:54:13Z",
+  "cls": "core",
+  "score": 105,
+  "why": [
+   "+40 名前に民謡",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "オープン民謡 ― 民謡の歌と踊りのオープンデータ基盤（ハブ repo）",
+  "isPrivate": true,
+  "name": "openMinyo",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-17T06:55:20Z",
+  "cls": "core",
+  "score": 190,
+  "why": [
+   "+40 名前に民謡",
+   "+40 民謡プロジェクト固有名",
+   "+30 説明に民謡語彙",
+   "+15 説明にデータ基盤語彙",
+   "+10 疎結合対応(担い手)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記"
+  ],
+  "layers": [
+   "担い手"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "minyo-report-card-db",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-17T03:59:08Z",
+  "cls": "core",
+  "score": 135,
+  "why": [
+   "+40 名前に民謡",
+   "+20 入口/担い手の道具名",
+   "+10 疎結合対応(データ基盤)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "azemichi",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-07T20:20:19Z",
+  "cls": "core",
+  "score": 105,
+  "why": [
+   "+40 民謡プロジェクト固有名",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "47",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T16:52:48Z",
+  "cls": "core",
+  "score": 58,
+  "why": [
+   "+8 直近90日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wakayama-minyo-report-card",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-17T04:35:43Z",
+  "cls": "core",
+  "score": 150,
+  "why": [
+   "+40 名前に民謡",
+   "+20 入口/担い手の道具名",
+   "+15 対象地域名",
+   "+10 疎結合対応(データ基盤)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "osaka-minyo-report-card",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-17T03:57:35Z",
+  "cls": "core",
+  "score": 150,
+  "why": [
+   "+40 名前に民謡",
+   "+20 入口/担い手の道具名",
+   "+15 対象地域名",
+   "+10 疎結合対応(データ基盤)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "nara-minyo-report-card",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-17T03:55:22Z",
+  "cls": "core",
+  "score": 150,
+  "why": [
+   "+40 名前に民謡",
+   "+20 入口/担い手の道具名",
+   "+15 対象地域名",
+   "+10 疎結合対応(データ基盤)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "neo-minyo-survey",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-16T18:40:32Z",
+  "cls": "core",
+  "score": 145,
+  "why": [
+   "+40 名前に民謡",
+   "+40 民謡プロジェクト固有名",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "life-plan",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-16T18:31:24Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "koten-60",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-16T17:18:52Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mss",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-13T18:44:28Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "voice-genre-clusters",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-15T18:50:28Z",
+  "cls": "peripheral",
+  "score": 65,
+  "why": [
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "Kaggle-first rebuild of repos-analyze: repo health scoring + clustering (sklearn stand-in for BQML). Template-applied from kaggle-bqml-core.",
+  "isPrivate": false,
+  "name": "ml-repos-analyze",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T08:19:58Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "bons",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-18T23:47:53Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "explore-muse-home-linux",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-13T16:56:56Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "workspace",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-16T06:35:25Z",
+  "cls": "peripheral",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mikan-stamp",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-10T10:28:37Z",
+  "cls": "peripheral",
+  "score": 55,
+  "why": [
+   "+20 入口/担い手の道具名",
+   "+10 疎結合対応(入口)",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "入口"
+  ],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "takarabune",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-08T19:55:42Z",
+  "cls": "core",
+  "score": 105,
+  "why": [
+   "+40 民謡プロジェクト固有名",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "和歌山サブカルレーダー ― 和歌山のサブカルスポット16件をレーダーで見せるページ",
+  "isPrivate": false,
+  "name": "wakayama-subcul-radar",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-03T09:21:34Z",
+  "cls": "peripheral",
+  "score": 85,
+  "why": [
+   "+20 入口/担い手の道具名",
+   "+15 対象地域名",
+   "+15 説明に入口/担い手語彙",
+   "+10 疎結合対応(入口)",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "入口"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mikka-kan",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-08T02:08:18Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "yose-db",
+  "primaryLanguage": {
+   "name": "Ruby"
+  },
+  "updatedAt": "2026-11-05T02:48:50Z",
+  "cls": "peripheral",
+  "score": 33,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+10 疎結合対応(データ基盤)",
+   "+8 直近90日更新"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "ヨガとカーマ・スートラの8x8=64の世界観",
+  "isPrivate": false,
+  "name": "carma64",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-08T02:37:26Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "hyottoco",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-07T23:47:20Z",
+  "cls": "peripheral",
+  "score": 30,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "yaoya",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-07T23:15:21Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "民謡系プロジェクトの目録・リンク集",
+  "isPrivate": true,
+  "name": "minyou",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-06T06:42:55Z",
+  "cls": "core",
+  "score": 95,
+  "why": [
+   "+40 名前に民謡",
+   "+30 説明に民謡語彙",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "minyo-brand",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-05T19:50:16Z",
+  "cls": "core",
+  "score": 65,
+  "why": [
+   "+40 名前に民謡",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "1919",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-30T22:00:44Z",
+  "cls": "core",
+  "score": 75,
+  "why": [
+   "+10 疎結合対応(データ基盤)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "Box open-minyo private snapshot (excluding .git)",
+  "isPrivate": true,
+  "name": "open-minyo-private",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-07T00:32:22Z",
+  "cls": "core",
+  "score": 95,
+  "why": [
+   "+40 名前に民謡",
+   "+30 説明に民謡語彙",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "minyou-de-yoisho",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-06T06:44:29Z",
+  "cls": "core",
+  "score": 65,
+  "why": [
+   "+40 名前に民謡",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "dope-reduced",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-06T17:24:23Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "min-yoh-abc",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-08T11:59:10Z",
+  "cls": "core",
+  "score": 98,
+  "why": [
+   "+40 名前に民謡",
+   "+8 直近90日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "storage-ledger",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-05T19:30:52Z",
+  "cls": "peripheral",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "round-dot-editor",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-06T08:36:34Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "paseri-256",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-06T08:06:23Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "bonsai64 — base64みたいに使う、文化を64文字で運ぶ符号化ブランド／ドットアニメーション",
+  "isPrivate": true,
+  "name": "bonsai64",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-06T08:04:29Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "SDプロダクション関係プロジェクトのイシュー管理",
+  "isPrivate": true,
+  "name": "sd-production",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-06T07:21:56Z",
+  "cls": "peripheral",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "小沢健二 元ネタリストとシッカショ節の近さ計算",
+  "isPrivate": true,
+  "name": "ozawa-sources",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-06T07:16:14Z",
+  "cls": "peripheral",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wamono",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-06T06:43:50Z",
+  "cls": "peripheral",
+  "score": 40,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "heisei",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-06T06:42:57Z",
+  "cls": "peripheral",
+  "score": 40,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "showa",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-06T06:16:23Z",
+  "cls": "peripheral",
+  "score": 40,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "paper-search",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-12-05T11:19:08Z",
+  "cls": "peripheral",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "虹の橋動画エディター - single-file browser video editor",
+  "isPrivate": false,
+  "name": "psyche-effect",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-03T09:15:54Z",
+  "cls": "peripheral",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "民謡レーダー：位置情報と音声で民謡スポットへ案内するアプリ（kaidou-minyouから分離）",
+  "isPrivate": false,
+  "name": "minyo-radar",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-03T09:25:29Z",
+  "cls": "core",
+  "score": 180,
+  "why": [
+   "+40 名前に民謡",
+   "+20 入口/担い手の道具名",
+   "+30 説明に民謡語彙",
+   "+15 説明に入口/担い手語彙",
+   "+10 疎結合対応(入口)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "入口"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "udc-analysis",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-03T10:33:32Z",
+  "cls": "core",
+  "score": 65,
+  "why": [
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "kaidou-minyou",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-13T13:39:47Z",
+  "cls": "core",
+  "score": 105,
+  "why": [
+   "+40 名前に民謡",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "和歌山レーダー ― 和歌山の民謡スポット7件（熊野古道・紀伊路）をレーダーで見せるページ。データの正本は bonsai/kaidou-minyou",
+  "isPrivate": false,
+  "name": "wakayama-radar",
+  "primaryLanguage": null,
+  "updatedAt": "2026-12-03T09:19:40Z",
+  "cls": "core",
+  "score": 115,
+  "why": [
+   "+20 入口/担い手の道具名",
+   "+15 対象地域名",
+   "+30 説明に民謡語彙",
+   "+15 説明に入口/担い手語彙",
+   "+10 疎結合対応(入口)",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "入口"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "全国制覇 ― 行脚行商：県ごとの民謡・ニュー民謡プレイリストと月刊ジンの行脚企画",
+  "isPrivate": true,
+  "name": "zenkoku-seiha",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-30T21:42:03Z",
+  "cls": "core",
+  "score": 120,
+  "why": [
+   "+30 説明に民謡語彙",
+   "+15 説明に入口/担い手語彙",
+   "+10 疎結合対応(入口)",
+   "+15 直近30日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "入口"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "月齢カレンダーPWA（月の満ち欠け・月齢・月占い）",
+  "isPrivate": true,
+  "name": "otsukimi",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-12-02T23:20:02Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "散歩ジャパン - 各地のオーディオ・ライブ・グルメ・サウナ spots",
+  "isPrivate": false,
+  "name": "osanpo-japan",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-09-05T12:20:10Z",
+  "cls": "other",
+  "score": 0,
+  "why": [],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "オープン民謡の協力者データ（団体・個人）。bonsai/1919 の構成を真似たデータ基盤",
+  "isPrivate": true,
+  "name": "open-minyo-collaborators",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-30T20:25:42Z",
+  "cls": "core",
+  "score": 105,
+  "why": [
+   "+40 名前に民謡",
+   "+30 説明に民謡語彙",
+   "+10 疎結合対応(データ基盤)",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "neo-minyo-land",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-11T20:19:46Z",
+  "cls": "core",
+  "score": 138,
+  "why": [
+   "+40 名前に民謡",
+   "+40 民謡プロジェクト固有名",
+   "+8 直近90日更新",
+   "+40 正本文書に構成要素として明記",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "VEEP",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-30T13:27:30Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "SAVON project",
+  "isPrivate": true,
+  "name": "SAVON",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "updatedAt": "2026-06-19T08:59:13Z",
+  "cls": "other",
+  "score": 0,
+  "why": [],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "worddigandroid",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-30T13:22:23Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mycar-management",
+  "primaryLanguage": {
+   "name": "Kotlin"
+  },
+  "updatedAt": "2026-06-19T09:03:56Z",
+  "cls": "other",
+  "score": 0,
+  "why": [],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "car-rte",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-30T13:18:00Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "ARCAMPFIRE",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "updatedAt": "2026-06-19T08:57:47Z",
+  "cls": "other",
+  "score": 0,
+  "why": [],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "voicememoandroid",
+  "primaryLanguage": {
+   "name": "Java"
+  },
+  "updatedAt": "2026-11-30T13:13:14Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "minyo-abc-receipt",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-26T21:24:46Z",
+  "cls": "core",
+  "score": 65,
+  "why": [
+   "+40 名前に民謡",
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "core"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "ddts",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-25T21:23:25Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "hobo-weekly-subchan",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-09T02:25:38Z",
+  "cls": "peripheral",
+  "score": 18,
+  "why": [
+   "+8 直近90日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "四字熟語専門の漢字テスト（穴埋めクイズ）",
+  "isPrivate": false,
+  "name": "yojijukugo-test",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-24T12:58:19Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "chira-ura",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-25T09:59:10Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "chira-ura PWA（紙と箱のメモ相談）— Space から移行、Cloudflare デプロイ予定",
+  "isPrivate": true,
+  "name": "chira-ura-pwa",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-24T11:20:55Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Ledger + CLI helpers for the official ngrok remote MCP server and agent auth (dashboard-free token check)",
+  "isPrivate": false,
+  "name": "ngrok-mcp",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-18T22:57:38Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "reizouko",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-20T12:44:05Z",
+  "cls": "other",
+  "score": 15,
+  "why": [
+   "+15 直近30日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "ベストテン発表ボード（パタパタパネル＋埋め込みJSON正本方式）の雛形と実例",
+  "isPrivate": true,
+  "name": "best-ten",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-10T00:12:02Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "best10-movie",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-21T11:18:49Z",
+  "cls": "other",
+  "score": 25,
+  "why": [
+   "+15 直近30日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "minyo-go",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-16T08:45:19Z",
+  "cls": "core",
+  "score": 48,
+  "why": [
+   "+40 名前に民謡",
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "bon-go",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-19T03:35:52Z",
+  "cls": "core",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "emoji-shiritori",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-09-29T01:43:03Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "抱き込み統合台帳 tasq — plugin + MCP (view: todo/task/issue/mission)",
+  "isPrivate": true,
+  "name": "tasq",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-10-19T06:16:23Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "tasque-mcp",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-18T23:30:07Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "MCP server for OpenTunnel - expose local ports through a blind TLS tunnel (wraps @opentunnel/client, native on Windows)",
+  "isPrivate": false,
+  "name": "opentunnel-mcp",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-18T22:57:00Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "orochi",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-12T02:27:43Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "橋 hashi — WebSocket bridge between a Chrome extension and CLI controllers",
+  "isPrivate": true,
+  "name": "hashi",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-18T19:57:07Z",
+  "cls": "other",
+  "score": 18,
+  "why": [
+   "+8 直近90日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "muse-crx",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-18T20:28:58Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "LINE Official Account の Webhook を GAS で受けて Muse に通知するブリッジ",
+  "isPrivate": true,
+  "name": "line-official-account-webhook",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-18T19:12:58Z",
+  "cls": "other",
+  "score": 18,
+  "why": [
+   "+8 直近90日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "naxos-scrobbler",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-18T13:13:41Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "github-start",
+  "primaryLanguage": {
+   "name": "CSS"
+  },
+  "updatedAt": "2026-11-17T03:24:58Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "kingyo-sukui",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-16T11:59:53Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "unesco-inventory",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-16T08:18:52Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "amanatto-game",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-16T05:38:32Z",
+  "cls": "other",
+  "score": 18,
+  "why": [
+   "+8 直近90日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "shazam-win11",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-16T05:25:23Z",
+  "cls": "other",
+  "score": 18,
+  "why": [
+   "+8 直近90日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "nts-radio-mcp",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-14T17:13:12Z",
+  "cls": "peripheral",
+  "score": 33,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+8 直近90日更新",
+   "+10 ローカルproject対応あり"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "jazz-men",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-14T05:18:10Z",
+  "cls": "peripheral",
+  "score": 23,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mac-monorepo",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-12T15:28:57Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Distribution bundle for the DQ-style Nintendo DS homebrew series: manifest (apps.json), page generator, Pd patches, PC tools",
+  "isPrivate": true,
+  "name": "dq-nds-bundle",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-13T15:41:43Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "dq-spiro",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "updatedAt": "2026-11-14T10:39:44Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Majicon Boo project",
+  "isPrivate": false,
+  "name": "majicon-boo",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-14T01:46:04Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Two-Ten-Jack (Japanese point-trick card game) for Nintendo DS: 3 players vs 2 CPUs, rotating trump, joker and spade-ace rules (C++, libnds)",
+  "isPrivate": true,
+  "name": "dq-two-ten-jack",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "updatedAt": "2026-11-13T16:00:38Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Super Othello for Nintendo DS: 8x8 and 10x10 boards, CPU opponent and 2P pass-and-play (C++, libnds)",
+  "isPrivate": true,
+  "name": "dq-super-othello",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "updatedAt": "2026-11-13T15:59:06Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Low-poly 3D space shooter for Nintendo DS using the hardware 3D engine (C++, libnds videoGL)",
+  "isPrivate": true,
+  "name": "dq-starshot",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "updatedAt": "2026-11-13T15:57:51Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Chord progression driver for Nintendo DS: strummed chords on DS speakers, chord events over WiFi to a Web Audio page (C++, libnds)",
+  "isPrivate": true,
+  "name": "dq-chord-drive",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "updatedAt": "2026-11-13T15:51:21Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "16-step sequencer for Nintendo DS: plays on DS speakers, sends notes over WiFi (C++, libnds)",
+  "isPrivate": true,
+  "name": "dq-beat",
+  "primaryLanguage": {
+   "name": "C"
+  },
+  "updatedAt": "2026-11-13T15:34:17Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Stylus theremin for Nintendo DS: pen X = pitch, Y = volume, sent over WiFi UDP to Pure Data on PC (C++, libnds + dswifi)",
+  "isPrivate": true,
+  "name": "dq-pentheremin",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "updatedAt": "2026-11-13T15:10:35Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Stylus drawing for Nintendo DS streamed live over WiFi UDP to a PC browser canvas (C++, libnds + dswifi)",
+  "isPrivate": true,
+  "name": "dq-oekaki",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "updatedAt": "2026-11-13T15:15:36Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Rotating 2048 for Nintendo DS: spin the board, gravity does the merging (C++, libnds)",
+  "isPrivate": true,
+  "name": "dq-2048",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "updatedAt": "2026-11-13T14:47:08Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Mic-reactive pixel flame for Nintendo DS: the louder the sound, the bigger the flame flickers (C++, libnds)",
+  "isPrivate": true,
+  "name": "dq-flame",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "updatedAt": "2026-11-13T14:48:25Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "DQ3-skinned music player for Nintendo DS (C++, libnds)",
+  "isPrivate": true,
+  "name": "dq-musiq",
+  "primaryLanguage": {
+   "name": "C++"
+  },
+  "updatedAt": "2026-11-13T14:39:42Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "The open source coding agent.",
+  "isPrivate": false,
+  "name": "dragoncode",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-13T13:28:27Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "agentic writing SaaS: seed x TYPE -> 400-800 char creation (CF/D1, NVIDIA NIM deepseek)",
+  "isPrivate": true,
+  "name": "write-hub",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-12T13:36:31Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "tsubame-agent",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-13T01:16:14Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "opentunnel-crx",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-13T09:26:58Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "SHITAGAKI",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-11T18:58:59Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "vim 風 TUI リーダ/エディタ — chira-ura の md メモを開く（Rust / ratatui）",
+  "isPrivate": false,
+  "name": "rum",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "updatedAt": "2026-11-12T16:32:44Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "sync-repos: Muse VM your_files/chira-ura-cloud (2026-11-12)",
+  "isPrivate": true,
+  "name": "chira-ura-cloud",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T16:13:02Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "Observability",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-13T01:10:15Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "みとちゃん — 行動予定管理エージェント (yotei.sqlite)",
+  "isPrivate": true,
+  "name": "mito",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-09T03:07:10Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "sync-repos: Muse VM your_files/work-router (2026-11-12)",
+  "isPrivate": true,
+  "name": "work-router",
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "updatedAt": "2026-11-11T17:34:37Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "dororo-project",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-13T00:23:43Z",
+  "cls": "core",
+  "score": 48,
+  "why": [
+   "+8 直近90日更新",
+   "+40 正本文書に構成要素として明記"
+  ],
+  "layers": [],
+  "new_cls": "peripheral"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "opencode-voice-bookmarklet",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-13T00:14:51Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "yukidaruma",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-12T16:38:43Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Combined repository for new and github-observatory",
+  "isPrivate": true,
+  "name": "repos-analyze",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T09:20:22Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "dev-recap",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-12T00:14:15Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "opencode-constitution",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:54:09Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "yt-audio",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:20:12Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "x2x",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-12T00:19:57Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wt-ime-off",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-11T23:19:48Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wsl3-update",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:19:39Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wsl3-simulation",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:19:31Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wsl3-setup",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:19:20Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wsl-qwen-link",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T23:19:04Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wsl-migrate",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:18:54Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wsh-startup-manager",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:18:44Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "writing",
+  "isPrivate": true,
+  "name": "writing",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:18:33Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "worldmodel project",
+  "isPrivate": true,
+  "name": "world-model",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-12T00:18:19Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "word-ontology",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-11T23:17:57Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "word-graph",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-12T00:17:46Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "win-prompt-vlm",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T23:17:26Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "win-disk-cleanup",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T23:17:17Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wifi-mac-rotate-skill",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:17:01Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "wf-audit",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:16:35Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "vram-lite-advisor",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:16:08Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "voodoo",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "updatedAt": "2026-11-12T00:15:59Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "voice-report",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:15:43Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "vocab-highlight",
+  "isPrivate": false,
+  "name": "vocab-highlight",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:15:31Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "vlm-screenshot-debug",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:15:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "vlm-eval",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:15:14Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "vlm-chain",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:15:04Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "video-pipeline",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-09-25T10:37:51Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "vault-manager",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:11:01Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "vanilla-web-dev",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:10:50Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "ux-guardian",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:10:41Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "update-opencode-by-scoop",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:10:30Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "tts-skill",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:10:19Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "tts-selector-skill",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:10:10Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "tsumete",
+  "isPrivate": true,
+  "name": "tsumete",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:09:57Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "triage-gh",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:09:44Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "tips-word",
+  "isPrivate": false,
+  "name": "tips-word",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:09:26Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "ticket-flow",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:09:17Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "thesis-docs",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:09:06Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "theme-select",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:08:56Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "task-skill",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:08:39Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "tabs-analysis",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:08:19Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "system-resources",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:08:05Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "SVN CLI 中心の AI 小説執筆スキル。status/diff/log/update/commit/revert/copy で原稿・章・設定・AIレビューを管理する運用ルール集。",
+  "isPrivate": true,
+  "name": "svn-skill",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:07:47Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "supervised-delegation",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:07:38Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "suno",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T23:07:13Z",
+  "cls": "peripheral",
+  "score": 23,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "startup-skill",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T23:07:00Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "speech-tts",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:06:32Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "soubi-ledger-integration",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:06:20Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "soubi-kit",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:06:11Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "soubi-fleet-skill",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:06:03Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "sorette-skills",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:05:55Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "songwriting-skill",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T23:05:46Z",
+  "cls": "peripheral",
+  "score": 23,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "skills-migrate",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:05:34Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "skillman-skill",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:05:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "skill-tools",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-11T23:05:16Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "skill-router",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:05:04Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "skill-crawler",
+  "isPrivate": false,
+  "name": "skill-crawler",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:04:55Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "skill-consolidator",
+  "isPrivate": false,
+  "name": "skill-consolidator",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:04:50Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "show-soubi",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:04:41Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "shizuka-skills",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:04:31Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "seminar",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:04:15Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "se-synth",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:04:03Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "screenshot-unifier",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:03:16Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "sakura-macros",
+  "primaryLanguage": {
+   "name": "TSQL"
+  },
+  "updatedAt": "2026-11-12T00:02:54Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "sakura-embed",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:02:45Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "sakura-bench",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:02:37Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "research-loop",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:02:14Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "research-by-bookmark",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:02:04Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "repoman",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:01:51Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "repo-tools",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:01:41Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "recover-tool",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:01:15Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "recommend-by-bookmarks",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:01:07Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "recap-mail",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:00:56Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "recap — 変更を .journal に追記する opencode CLI plugin (/recap /rc)",
+  "isPrivate": true,
+  "name": "recap",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-12T00:00:46Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "re-path",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T23:00:38Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "python-status",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T23:00:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "pyrojo-onboarding",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T23:00:12Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "project-cleanup",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:59:52Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "prepush-secret",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:59:37Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "portman",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T23:59:12Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "poll-runner",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T22:58:53Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "pman",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:58:42Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "play-mp4",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:58:33Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "pi-diagnostics",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T22:58:20Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "pi-config-memo",
+  "isPrivate": true,
+  "name": "pi-config-memo",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T22:58:11Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "photo-import",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T22:58:03Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "pdf-tools",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:57:44Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "parity",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T22:57:29Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "parallel-video-processing",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T22:57:16Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "paper-to-video",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T22:57:06Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "paper-reader",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T22:56:53Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "opencode skill: pain-sense",
+  "isPrivate": true,
+  "name": "pain-sense",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-11T23:56:44Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "oshare-uiux",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:55:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "orchestrator-skills",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-11T22:55:16Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "opencode-updater",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:55:05Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "opencode-tabs",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:54:53Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "opencode-kit-push",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T22:54:40Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "oc-mente",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:21:30Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "observe-session",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:21:21Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "observe",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:21:12Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "nwman",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:21:01Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "nvidia-key",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:20:50Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "nvidia-free-models",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:20:41Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "novel-400",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T19:20:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "notification-sound-off",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:20:12Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "network_speed_check",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:19:58Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "music-tag-skill",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:19:33Z",
+  "cls": "peripheral",
+  "score": 23,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mppdp5-debug",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:14:54Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mouse-survival-essay",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:14:41Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "opencode skill: model-picker",
+  "isPrivate": true,
+  "name": "model-picker",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T20:14:27Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "model-match-search",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:14:19Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mito-skills",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:14:01Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mise-update",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:13:51Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "metadata-maker",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:13:28Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "memory-manager",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:13:16Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mega-video-mux",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:13:02Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "manus-api",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:12:41Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "manga-ocr",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:12:30Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "mac-session",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-11T19:12:12Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "lost-skills-ledger",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T19:12:00Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "lmstudio-vulkan",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T19:11:42Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "lms-vram",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T19:11:33Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "lms-model-advisor",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:11:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "lms-bench",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:11:12Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "lm-hex-eval",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T19:11:04Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "linkify-open",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T19:10:52Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "life-design-skill",
+  "primaryLanguage": null,
+  "updatedAt": "2026-09-21T03:27:38Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "keymap",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "updatedAt": "2026-11-11T19:10:25Z",
+  "cls": "other",
+  "score": 18,
+  "why": [
+   "+10 疎結合対応(データ基盤)",
+   "+8 直近90日更新"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "keyman",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:10:15Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "kanalvideo_match",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-11T19:09:57Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "kagura",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:09:45Z",
+  "cls": "peripheral",
+  "score": 23,
+  "why": [
+   "+15 音楽・民俗文化系の名前",
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "jevgrep",
+  "primaryLanguage": {
+   "name": "Rust"
+  },
+  "updatedAt": "2026-11-11T19:09:32Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "jev-video-pipeline",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T19:09:25Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "jade-skills",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-11T19:09:13Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "issue2wf",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T19:09:03Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "img-prompt-eval",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:08:50Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "kimurasan-skill",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:08:35Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "hikkoshi-zamurai-skills",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:08:23Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "hf-infer-connect",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:08:15Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "hf-free-gen",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:08:03Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "hf-connect-diag",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:07:55Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "helloworld-whs",
+  "primaryLanguage": {
+   "name": "VBScript"
+  },
+  "updatedAt": "2026-11-11T19:07:40Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "health-check",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:07:31Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "hamachi",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T20:07:21Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "github-issues",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:06:47Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "git-author",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:06:28Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "gijiroku",
+  "primaryLanguage": {
+   "name": "Jupyter Notebook"
+  },
+  "updatedAt": "2026-11-11T19:06:19Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "gh-issue",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T19:06:08Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "getprocess",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:05:57Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "gamecenter-orphans",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:05:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "free-vlm",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:05:10Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "free_quota_check",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T19:05:00Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "opencode skill: footer",
+  "isPrivate": true,
+  "name": "footer",
+  "primaryLanguage": {
+   "name": "JavaScript"
+  },
+  "updatedAt": "2026-11-11T20:04:51Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "file-transfer",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:04:27Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Synced from local (2026-09-05)",
+  "isPrivate": true,
+  "name": "file-move-logger",
+  "primaryLanguage": {
+   "name": "C#"
+  },
+  "updatedAt": "2026-11-11T20:04:13Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "file-manager",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:04:05Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "fast-go",
+  "primaryLanguage": {
+   "name": "Go"
+  },
+  "updatedAt": "2026-11-11T20:03:52Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+  "isPrivate": false,
+  "name": "excalidraw",
+  "primaryLanguage": {
+   "name": "TypeScript"
+  },
+  "updatedAt": "2026-11-11T20:03:58Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": false,
+  "name": "evops",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T20:01:39Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "etax",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T18:38:48Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "en-in",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T18:38:24Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "earworm",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T18:38:05Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "dsml",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T18:37:55Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "dism-cleanup",
+  "primaryLanguage": {
+   "name": "Batchfile"
+  },
+  "updatedAt": "2026-11-11T18:35:45Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "deploy-check",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T18:35:05Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "delg-router",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T18:34:49Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "delegatable-agents",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T18:34:41Z",
+  "cls": "peripheral",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "dead-symlinks",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T18:34:26Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "db-loupe",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T18:34:17Z",
+  "cls": "other",
+  "score": 18,
+  "why": [
+   "+10 疎結合対応(データ基盤)",
+   "+8 直近90日更新"
+  ],
+  "layers": [
+   "データ基盤"
+  ],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "daihon",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T19:33:53Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "cron-manager",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T18:32:28Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "cost-management",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T18:32:17Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "command-checker",
+  "primaryLanguage": {
+   "name": "Shell"
+  },
+  "updatedAt": "2026-11-11T18:32:01Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "codebase-inspection",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T18:31:48Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "clip-eval",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T18:31:30Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "claude-design",
+  "primaryLanguage": {
+   "name": "HTML"
+  },
+  "updatedAt": "2026-11-11T19:31:20Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "check-all",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T18:31:09Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "build-on-cloud",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T18:30:55Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "blogwatcher",
+  "primaryLanguage": null,
+  "updatedAt": "2026-11-11T18:30:46Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "bin-tmp-video-match",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "updatedAt": "2026-11-11T18:30:37Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "bin-tmp-task-scan",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T18:30:28Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "bin-tmp-reg-scan",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T18:30:19Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ },
+ {
+  "description": "",
+  "isPrivate": true,
+  "name": "bin-tmp-lnk-scan",
+  "primaryLanguage": {
+   "name": "PowerShell"
+  },
+  "updatedAt": "2026-11-11T18:30:10Z",
+  "cls": "other",
+  "score": 8,
+  "why": [
+   "+8 直近90日更新"
+  ],
+  "layers": [],
+  "new_cls": "other"
+ }
+]
