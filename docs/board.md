@@ -13,7 +13,7 @@
 3. **repo 再編** ― ハブ bonsai/openMinyo、民謡レーダー分離 bonsai/minyo-radar、協力者 bonsai/openMinyo-collaborators を新設し、自治体基盤 bonsai/1919 を登録簿に接続
 4. **提案資料とプレゼン資料** ― md を正本に PDF まで作成（bonsai/openMinyo の `docs/proposal`、`docs/slides`）。※プレゼン内容は作業仮説として置き、進行にあわせて更新する
 5. **協力者説明資料と共有フォルダ** ― A4・4枚の説明資料を作成し、Dropbox /SUB/オープン民謡/ に共有資料を集約
-6. **自治体アンケートの設計** ― 質問12問の設計（docs/survey-design.md）と、AIチャット形式の UI/UX 提案＋触れるモック（docs/survey-uiux.md、docs/survey-prototype.html）
+6. **自治体アンケートの設計** ― 質問12問の設計（docs/survey/survey-design.md）と、AIチャット形式の UI/UX 提案＋触れるモック（docs/survey/survey-uiux.md、docs/survey/survey-prototype.html）
 7. **交換日記と進行ログの運用開始** ― 開発履歴を交換日記の形で残し（docs/dev-diary.md）、進行は docs/progress.md に記録
 
 ## 進行中（2件）
@@ -23,7 +23,7 @@
 
 ## やるべきこと（7件）― 作戦（docs/strategy.md）の次の一手
 
-1. **地元の人に海南デモを見せて、役場へつないでもらう** ― 作戦の第1段。紹介シート（docs/kainan-demo）はそのまま渡せる形で完成済み
+1. **地元の人に海南デモを見せて、役場へつないでもらう** ― 作戦の第1段。紹介シート（docs/external/kainan-demo）はそのまま渡せる形で完成済み
 2. **海南市に当たる** ― 作戦の第2段。海南文化協会（事務局 073-483-0822）と市 生涯学習課 文化振興班（073-492-0143）。アンケート＋データ提供の相談に、海南小唄の譜面の読み方と海南音頭の「要確認」箇所の確認も含める。窓口情報は bonsai/1919 へ追記
 3. **名義後援の依頼を送る** ― 候補：民謡協会・個人協力者・民謡クルセイダーズ。アンケートは名義が揃ってから送る
 4. **UDC事務局への質問を送る** ― 下書き完成（docs/udc-secretariat-question.md）、本人の確認待ち

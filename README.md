@@ -26,7 +26,7 @@
 計画・設計・登録簿の正本はここに置きます。**この repo は進行管理のハブ専用で、実装はしません。** 実装は各プロジェクトの repo で進め、後からここを中心につなぎます（マップ：repo-map）。
 
 - 提案書：docs/proposal.md（正本。html / pdf は書き出し）
-- プレゼン資料：docs/slides.md（正本。html / pdf は書き出し）
+- プレゼン資料：docs/presentations/（正本 openminyo-presentation.md。radar-presentation.md はミンヨウレーダー発表用）
 - 登録簿：docs/repo-map.json（人間用は docs/repo-map.md）
 - エコシステム設計図：docs/ecosystem.md（傘と5層、データの川4本。SVG図：docs/ecosystem.svg）
 - repo 間接続仕様：docs/related-spec.md（各repoの RELATED.md / related.json の形）
@@ -36,10 +36,10 @@
 - 成果物タイムライン：docs/timeline.md（全成果物を1本の時間軸に並べた索引。検索できる書き出しは docs/timeline.html）
 - アクションプラン：docs/action-plan.md
 - 進行ログ：docs/progress.md
-- アンケート設計：docs/survey-design.md
-- アンケート UI/UX 提案：docs/survey-uiux.md（触れるモック：docs/survey-prototype.html）
-- 名義後援の説明資料：docs/endorsement-brief.pdf
-- UDC事務局への質問（下書き）：docs/udc-secretariat-question.md
+- アンケート設計：docs/survey/survey-design.md
+- アンケート UI/UX 提案：docs/survey/survey-uiux.md（触れるモック：docs/survey/survey-prototype.html）
+- 名義後援の説明資料：docs/external/endorsement-brief.pdf
+- UDC事務局への質問（下書き）：docs/external/udc-secretariat-question.md
 
 ## つながる repo（正本はものごと単位で1つ）
 | repo | 役割 |

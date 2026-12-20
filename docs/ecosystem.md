@@ -43,7 +43,7 @@
 
 ### 川1：調査の川（調べる → 評価する）
 ```
-アンケート（docs/survey-design.md）
+アンケート（docs/survey/survey-design.md）
   → 1919: stakeholders / cultural_resources（回答の蓄積）
   → 所在目録（アンケート結果の公開物）
   → neo-minyo-land: docs/SCORECARD.md（自治体の成績表）

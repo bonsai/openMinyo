@@ -34,4 +34,4 @@
 - 5地域は 2026-12-02 本人指定：和歌山・奈良・滋賀・大阪・北海道
 - 奈良は協力者に担当を依頼予定（協力者 repo bonsai/openMinyo-collaborators に登録済み、未依頼）。公開資料に個人名は出さない
 - 連絡先が未確定のため、募集文の連絡先欄は空欄。決まり次第、海南デモ・企画メニューと合わせて差し替える
-- 関連文書：docs/survey-design.md（アンケート設計）、docs/endorsement-brief（名義後援の説明資料）、docs/strategy.md（作戦の正本）
+- 関連文書：docs/survey/survey-design.md（アンケート設計）、docs/external/endorsement-brief（名義後援の説明資料）、docs/strategy.md（作戦の正本）

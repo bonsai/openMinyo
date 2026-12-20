@@ -41,8 +41,8 @@
 
 ## 3週間のスケジュール（予備日つき）
 ### 第1週 12/1–12/7 ― デザイン確定と依頼
-- 企画プランのデザインを固める（この文書＋アンケート設計：docs/survey-design.md）
-- 名義後援の依頼を送る（資料：docs/endorsement-brief.pdf）
+- 企画プランのデザインを固める（この文書＋アンケート設計：docs/survey/survey-design.md）
+- 名義後援の依頼を送る（資料：docs/external/endorsement-brief.pdf）
 - アンケート送付の準備（送付先リスト、AIチャット入力の用意）
 - 12/6–7 は予備日
 
