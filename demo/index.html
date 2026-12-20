@@ -12,6 +12,9 @@
   header{ padding:10px 0 2px; text-align:center; flex-shrink:0; }
   header .pref{ font-size:12px; letter-spacing:.3em; opacity:.75; }
   header h1{ font-size:17px; margin:2px 0 0; letter-spacing:.15em; font-weight:600; }
+  #modeBar{ display:flex; gap:8px; margin-top:8px; flex-shrink:0; }
+  .modeBtn{ background:transparent; color:#9fd6a8; border:1px solid #2c5a36; border-radius:999px; padding:7px 18px; font-size:12.5px; font-family:inherit; cursor:pointer; }
+  .modeBtn.active{ background:#2c5a36; color:#eef4ea; border-color:#7be495; }
   #radarWrap{ position:relative; width:min(82vw,360px); aspect-ratio:1; margin-top:4px; flex-shrink:0; }
   svg{ width:100%; height:100%; display:block; }
   .ring{ fill:none; stroke:#2c5a36; stroke-width:1; opacity:.7; }
@@ -43,6 +46,27 @@
   button.sub{ background:transparent; color:#eef4ea; border:1px solid #2c5a36; border-radius:999px; padding:8px 16px; font-size:12px; font-family:sans-serif; cursor:pointer; }
   #audioHint{ font-size:11px; opacity:.65; margin-top:6px; }
   audio{ display:none; }
+  /* ── 旅双六 ── */
+  #sugorokuWrap{ display:none; width:min(92vw,420px); flex-shrink:0; }
+  #sugorokuWrap .sq{ stroke-width:1.5; }
+  #sugorokuWrap text{ pointer-events:none; }
+  .sqStart{ fill:#1c3a26; stroke:#eef4ea; }
+  .sqQ{ fill:#16281b; stroke:#3f7a4c; }
+  .sqRi{ fill:#241c12; stroke:#b08d57; }
+  .sqEki{ fill:#101c24; stroke:#5a8fa0; }
+  .sqSpot{ fill:#241f18; stroke:#a08b6d; }
+  .sqGoal{ fill:#3a2c12; stroke:#ffd166; stroke-width:2.5; }
+  .sqGlyph{ font-size:16px; fill:#eef4ea; font-family:inherit; }
+  .sqGoalGlyph{ fill:#ffd166; font-size:18px; }
+  .sqName{ font-size:8.5px; fill:#cfe6cf; font-family:sans-serif; }
+  #sugorokuBar{ margin-top:6px; text-align:center; }
+  #diceBtn{ background:#2c5a36; color:#eef4ea; border:1px solid #7be495; border-radius:999px; padding:11px 26px; font-size:14px; font-family:inherit; cursor:pointer; }
+  #riText{ margin-top:6px; font-size:11.5px; color:#9fd6a8; }
+  #stamp{ display:none; position:fixed; inset:0; z-index:20; align-items:center; justify-content:center; pointer-events:none; }
+  #stamp.show{ display:flex; }
+  #stampInner{ background:rgba(13,27,18,.92); border:3px solid #ffd166; color:#ffd166; border-radius:20px; padding:26px 34px; text-align:center; font-size:22px; font-weight:700; letter-spacing:.1em; animation:stampPop .5s ease-out; }
+  #stampInner small{ display:block; font-size:12px; color:#eef4ea; font-weight:400; margin-top:8px; letter-spacing:0; }
+  @keyframes stampPop{ from{ transform:scale(2.2); opacity:0;} to{ transform:scale(1); opacity:1;} }
 </style>
 </head>
 <body>
@@ -50,6 +74,11 @@
   <div class="pref">和歌山県</div>
   <h1>ミンヨウレーダー</h1>
 </header>
+
+<div id="modeBar">
+  <button class="modeBtn active" id="modeRadar">レーダー</button>
+  <button class="modeBtn" id="modeSugoroku">旅双六</button>
+</div>
 
 <div id="radarWrap">
   <svg viewBox="0 0 400 400" id="radar">
@@ -71,6 +100,16 @@
     <circle cx="200" cy="200" r="5" fill="#eef4ea"/>
   </svg>
 </div>
+
+<div id="sugorokuWrap">
+  <svg viewBox="0 0 400 400" id="board"></svg>
+  <div id="sugorokuBar">
+    <button id="diceBtn">サイコロを振る</button>
+    <div id="riText"></div>
+  </div>
+</div>
+
+<div id="stamp"><div id="stampInner">通信簿 ◎<small>輪に入った。歌は、人の口に戻った。</small></div></div>
 
 <div id="status">位置情報を待っています…</div>
 
@@ -156,7 +195,7 @@ const SPOTS = [
   }
 ];
 const RANGE_KM = 32, CX = 200, CY = 200, R = 190;
-let myPos = null, inRangeSpot = null;
+let myPos = null, inRangeSpot = null, mode = "radar";
 
 function haversineKm(a,b,c,d){
   const Rk=6371, rad=x=>x*Math.PI/180;
@@ -172,6 +211,7 @@ function bearingDeg(a,b,c,d){
 }
 
 function render(){
+  if(mode !== "radar") return;
   const g = document.getElementById("dots"); g.innerHTML = "";
   const status = document.getElementById("status");
   if(!myPos){ status.textContent = "位置情報を待っています…"; return; }
@@ -260,6 +300,143 @@ document.getElementById("simBtn").addEventListener("click", ()=>{
     render();
     document.getElementById("simBtn").textContent = "テスト中：" + best.s.name + " の圏内（再読込で解除）";
   }
+});
+
+/* ───────────── モード切替 ───────────── */
+function setMode(m){
+  mode = m;
+  const radar = document.getElementById("radarWrap");
+  const sug = document.getElementById("sugorokuWrap");
+  const simBar = document.getElementById("simBar");
+  const status = document.getElementById("status");
+  document.getElementById("modeRadar").classList.toggle("active", m==="radar");
+  document.getElementById("modeSugoroku").classList.toggle("active", m==="sugoroku");
+  if(m === "sugoroku"){
+    radar.style.display = "none";
+    simBar.style.display = "none";
+    sug.style.display = "block";
+    exitRange();
+    drawBoard();
+    sugorokuReset();
+  } else {
+    sug.style.display = "none";
+    radar.style.display = "block";
+    simBar.style.display = "block";
+    sugorokuClearFx();
+    exitRange();
+    if(myPos){ render(); } else { status.textContent = "位置情報を待っています…"; }
+  }
+}
+document.getElementById("modeRadar").addEventListener("click", ()=>setMode("radar"));
+document.getElementById("modeSugoroku").addEventListener("click", ()=>setMode("sugoroku"));
+
+/* ───────────── 旅双六 ───────────── */
+const PATH = [
+  { type:"start", x:50,  y:90,  glyph:"家" },
+  { type:"ri",    x:145, y:90,  glyph:"塚", text:"一里塚。ここまで1里。唄は道の距離を刻む" },
+  { type:"spot",  x:240, y:90,  glyph:"石", idx:0 },
+  { type:"eki",   x:335, y:90,  glyph:"宿", text:"宿場。旅人はここで唄を交換して、また歩く" },
+  { type:"spot",  x:335, y:200, glyph:"石", idx:1 },
+  { type:"q",     x:240, y:200, glyph:"？", text:"崩れかけた道標「右 くまの」。右は、今もくまの" },
+  { type:"spot",  x:145, y:200, glyph:"石", idx:2 },
+  { type:"q",     x:50,  y:200, glyph:"？", text:"石畳の一段だけ、昔の歩幅が残る" },
+  { type:"goal",  x:200, y:310, glyph:"祭" }
+];
+let sPos = 0, sDone = false, sBusy = false, boardBuilt = false;
+
+function drawBoard(){
+  if(boardBuilt) return;
+  boardBuilt = true;
+  const svg = document.getElementById("board");
+  const NS = "http://www.w3.org/2000/svg";
+  const mk = (tag, attrs)=>{
+    const el = document.createElementNS(NS, tag);
+    for(const k in attrs) el.setAttribute(k, attrs[k]);
+    svg.appendChild(el);
+    return el;
+  };
+  let d = "";
+  PATH.forEach((p,i)=>{ d += (i===0 ? "M" : "L") + p.x + " " + p.y + " "; });
+  mk("path", { d:d, fill:"none", stroke:"#3f7a4c", "stroke-width":"2", "stroke-dasharray":"5,6", opacity:".7" });
+  PATH.forEach((p,i)=>{
+    const cls = p.type==="start" ? "sqStart" : p.type==="spot" ? "sqSpot" : p.type==="ri" ? "sqRi" : p.type==="eki" ? "sqEki" : p.type==="goal" ? "sqGoal" : "sqQ";
+    const half = p.type==="goal" ? 34 : 24;
+    mk("rect", { x:p.x-half, y:p.y-half, width:half*2, height:half*2, rx:12, class:"sq " + cls });
+    mk("text", { x:p.x, y:p.y+6, "text-anchor":"middle", class:"sqGlyph" + (p.type==="goal" ? " sqGoalGlyph" : "") }).textContent = p.glyph;
+    if(p.type === "spot"){
+      const t = mk("text", { x:p.x, y:p.y+half+13, "text-anchor":"middle", class:"sqName" });
+      t.textContent = SPOTS[p.idx].name.replace("の石碑","");
+    }
+    if(p.type === "goal"){
+      const t = mk("text", { x:p.x, y:p.y+half+16, "text-anchor":"middle", class:"sqName" });
+      t.textContent = "輪踊り";
+    }
+  });
+  mk("circle", { id:"piece", cx:PATH[0].x, cy:PATH[0].y, r:9, fill:"#ffd166", stroke:"#0d1b12", "stroke-width":"2" });
+}
+
+function movePiece(i){
+  const p = document.getElementById("piece");
+  if(p){ p.setAttribute("cx", PATH[i].x); p.setAttribute("cy", PATH[i].y); }
+}
+function updateRi(){
+  const km = sPos * 4;
+  document.getElementById("riText").textContent = sPos + "里歩いた（" + km + "km ／ 昔の人の1日 8里32km）";
+}
+function stampHide(){
+  document.getElementById("stamp").classList.remove("show");
+}
+function sugorokuClearFx(){
+  stampHide();
+  sPos = 0; sDone = false; sBusy = false;
+}
+function sugorokuReset(){
+  sugorokuClearFx();
+  movePiece(0);
+  document.getElementById("diceBtn").textContent = "サイコロを振る";
+  document.getElementById("riText").textContent = "0里（スタート）";
+  document.getElementById("status").textContent = "サイコロを振って、古道を歩こう";
+}
+function walkTo(target, done){
+  let i = sPos;
+  const step = ()=>{
+    if(i >= target){ sPos = target; done(); return; }
+    i++;
+    movePiece(i);
+    const sq = PATH[i];
+    if(sq.type === "spot" && i < target){
+      document.getElementById("status").textContent = SPOTS[sq.idx].name + " を通り過ぎる…";
+    }
+    setTimeout(step, 380);
+  };
+  step();
+}
+function goalEvent(){
+  sDone = true;
+  document.getElementById("stamp").classList.add("show");
+  document.getElementById("status").textContent = "8里32km――昔の1日の旅。太鼓が入って、輪に入った";
+  if(navigator.vibrate) navigator.vibrate([120,60,120,60,240]);
+}
+document.getElementById("diceBtn").addEventListener("click", ()=>{
+  if(sBusy) return;
+  if(sDone){ sugorokuReset(); return; }
+  sBusy = true;
+  const r = 1 + Math.floor(Math.random()*2);
+  exitRange();
+  const target = Math.min(sPos + r, PATH.length - 1);
+  walkTo(target, ()=>{
+    sBusy = false;
+    const sq = PATH[target];
+    if(sq.type === "spot"){
+      enterRange(SPOTS[sq.idx]);
+    } else if(sq.type === "goal"){
+      goalEvent();
+      document.getElementById("diceBtn").textContent = "もう一度旅する";
+    } else {
+      document.getElementById("status").textContent = sq.text;
+    }
+    updateRi();
+  });
 });
 
 function startGeo(){
