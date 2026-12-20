@@ -1,79 +1,83 @@
 @startuml
-title Open Minyo Issue Structure
-left to right direction
+title Open Minyo Dependency Network
+top to bottom direction
 skinparam packageStyle rectangle
 skinparam shadowing false
 skinparam defaultFontName "Noto Sans CJK JP"
+skinparam linetype ortho
 
-rectangle "#75\nOpen Minyo 全体設計\nDATABASE × COLLECTION × UI/UX" as P75 #17324d
-
-package "DATABASE：文化情報をつなぐ" #EAF2FF {
-  rectangle "#78 地理データ\n曲・踊り・人・団体・場所" as I78
-  rectangle "#71 共通関係モデル\nrelation / evidence / confidence" as I71
-  rectangle "#74 分散情報の接続レイヤー" as I74
-  rectangle "#73 47都道府県・1,919自治体調査" as I73
+package "第1段：〜12/27 UDC一次｜出会って知る" #E0F2FE {
+  rectangle "UDC一次の成果\n曲ID・自治体コード・スポットIDを固定" as UDC
+  rectangle "動く証拠\n音声継続・GPSなし・PC表示・段階ヒント" as DEMO
 }
 
-package "COLLECTION：文化との関係を蓄積" #EAFBF0 {
-  rectangle "#76 コレクション設計\n聴く・見る・調べる・訪れる・踊る" as I76
-  rectangle "#67 レーダー × クエスト連携" as I67
+package "第2段：12/28〜2/20 最終｜深めて参る・つながる" {
+  rectangle "#75 全体構想\n知る → 解く → 参る → 仲間になる" as P75 #17324d
+
+  package "DATABASE：共通IDと文化情報" #EAF2FF {
+    rectangle "#82-A Core DB Schema & IDs\n曲・地域・祭り・人・スポット・メディア" as A82
+    rectangle "#71 relation / evidence / confidence" as D71
+    rectangle "#73 47都道府県・1,919自治体調査" as D73
+    rectangle "#74 分散情報の接続レイヤー" as D74
+  }
+
+  package "COLLECTION：体験履歴" #EAFBF0 {
+    rectangle "#83-A 6動詞 Event Schema\n聴く・知る・調べる・訪れる・踊る・つながる" as A83
+    rectangle "#83-B Privacy & Sync\n非公開既定・位置精度・export/delete" as B83
+  }
+
+  package "CGM：参加者の発見を文化データへ" #FCE7F3 {
+    rectangle "#84-A Submission / Draft Ingestion" as A84
+    rectangle "#84-B Rights / Moderation / Promotion" as B84
+  }
+
+  package "UI/UX：同じ階段を2つのモードで" #FFF3E8 {
+    rectangle "#85-A GUIDE MODE MVP\n地図・スポット・音声・テキスト" as A85
+    rectangle "#85-B GAME MODE\nクエスト・スタンプ・地域バッジ" as B85
+    rectangle "#85-C Geo-XR\n古層・古道・文化レイヤー" as C85
+  }
+
+  rectangle "#86-B Validation Gate\n非目標・依存・受入条件の確認" as G86 #F3E8FF
 }
 
-package "UI/UX：情報を行動に変える" #FFF3E8 {
-  rectangle "#77 CGM\n発見・記録・知識還元" as I77
-  rectangle "#79 GUIDE MODE\n歩く位置連動ガイド" as I79
-  rectangle "#80 GAME MODE\n移動せず地図探索" as I80
-  rectangle "#81 XR\n現在の風景に文化の古層" as I81
-}
+UDC --> A82 : 固定済みIDを引き継ぐ
+DEMO --> A85 : 第1段の体験を継承
+P75 --> A82
+P75 --> A83
+P75 --> A84
+P75 --> A85
 
-rectangle "#86\n第三者レビュー\n構想・Issue分割・PoC検証" as REV #F3E8FF
+A82 --> A83
+A83 --> B83
+A82 --> A84
+A84 --> B84
+B83 --> B84
+A82 --> A85
+A83 --> A85
+A85 --> B85
+A85 --> C85
 
-P75 --> I78
-P75 --> I76
-P75 --> I77
-P75 --> I79
-P75 --> I80
-P75 --> I81
-P75 --> REV
+D71 ..> A82 : 根拠・確度の共通仕様
+D73 ..> D74 : 自治体コード・公開状況
+D74 ..> A82 : 外部データ参照
+D71 ..> B84 : 投稿の検証情報
 
-I71 ..> I78 : 共通仕様
-I71 ..> I74 : 根拠・確度
-I74 ..> I78 : 外部情報接続
-I73 ..> I74 : 自治体データ
-I67 ..> I76 : クエスト連携
-I67 ..> I79 : 既存体験
-I67 ..> I80 : 既存体験
+B83 --> G86
+B84 --> G86
+B85 --> G86
+A83 --> G86
+A84 --> G86
+A85 --> G86
 
-I78 --> I76 : 共通ID・地理情報
-I78 --> I79 : 位置情報
-I78 --> I80 : 地図探索
-I78 --> I81 : 時代・場所レイヤー
-I76 --> I77 : 発見・記録
-I76 --> I79 : 訪問履歴
-I76 --> I80 : 遠隔探索履歴
-I77 --> I78 : 情報候補の還元
-I79 <--> I80 : モード切替
-I79 --> I81 : 現地XR
+C85 ..> G86 : 独立した後続マイルストーン\nv1の阻害要因にしない
 
-I76 ..> REV : review
-I77 ..> REV : review
-I78 ..> REV : review
-I79 ..> REV : review
-I80 ..> REV : review
-I81 ..> REV : review
-
-note bottom of P75
-Open Minyoは文化情報を独占せず、
-分散DBの構築・接続・相互利用を促す触媒。
+note bottom of A82
+第1段で曲ID・自治体コード・スポットIDを固定。
+第2段は同じIDに機能とデータを積み上げる。
 end note
 
-note bottom of I76
-コレクションはスタンプ数だけでなく、
-文化との関与の深まりを記録する。
-end note
-
-note bottom of I77
-投稿は正規データと分離。
-出典・確度・権利・確認状態を保持する。
+note bottom of G86
+#86-A相当のスキーマ作業は#82-Aへ配置。
+#86はレビュー／検証ゲートとして維持する。
 end note
 @enduml
