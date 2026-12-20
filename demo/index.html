@@ -84,6 +84,7 @@
 <div id="modeBar">
   <button class="modeBtn active" id="modeRadar">レーダー</button>
   <button class="modeBtn" id="modeSugoroku">旅双六</button>
+  <button class="modeBtn" id="voiceToggle">🔊 音声あり</button>
 </div>
 
 <div id="radarWrap">
@@ -249,12 +250,28 @@ function showHint(s, st){
   const changed = hintSpot !== s.id || hintStage !== st;
   hintSpot = s.id; hintStage = st;
   if(!changed){ box.classList.add(st === 1 ? "h1" : "h2", "show"); return; } /* 圏内から戻った直後の再表示 */
-  if(st === 2 && !s._hint2Shown){ s._hint2Shown = true; chime(); }
+  if(st === 2 && !s._hint2Shown){ s._hint2Shown = true; chime(); speakVerse(s); }
   txt.textContent = st === 1 ? s.hintWhisper : s.hintVerse;
   box.classList.remove("show"); box.classList.remove("h1","h2");
   void box.offsetWidth;
   box.classList.add(st === 1 ? "h1" : "h2", "show");
 }
+
+/* ── 音声読み上げ（refs #65 案A）── なんだか聞こえてくる: 遠いとかすかに、近づくとはっきり */
+let voiceOn = true;
+function speakVerse(s){
+  if(!voiceOn) return;
+  try{
+    if(!("speechSynthesis" in window)) return; /* 非対応は視覚のみで完結 */
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(s.hintVerse);
+    u.lang = "ja-JP"; u.rate = 0.9;
+    const km = s._dist;
+    u.volume = km > 3 ? 0.35 : km > 1.5 ? 0.6 : 0.85; /* 4kmを過ぎた一声は、かすかに聞こえてくる */
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function stopSpeak(){ try{ if("speechSynthesis" in window) speechSynthesis.cancel(); }catch(e){} }
 
 function haversineKm(a,b,c,d){
   const Rk=6371, rad=x=>x*Math.PI/180;
@@ -311,6 +328,7 @@ function enterRange(s){
   document.body.classList.add("inrange");
   document.getElementById("status").textContent = s.name + " の圏内だよ";
   if(navigator.vibrate) navigator.vibrate([120,60,120]);
+  stopSpeak(); /* 歌の再生と声を重ねない (#65) */
   const player = document.getElementById("player");
   player.src = s.audioUrl;
   player.load();
@@ -318,6 +336,7 @@ function enterRange(s){
 function exitRange(){
   inRangeSpot = null;
   document.body.classList.remove("inrange");
+  stopSpeak(); /* 離れたら声もやむ (#65) */
   const panel = document.getElementById("panel");
   if(panel.classList.contains("open")) closePanel();
 }
@@ -417,6 +436,11 @@ function setMode(m){
 }
 document.getElementById("modeRadar").addEventListener("click", ()=>setMode("radar"));
 document.getElementById("modeSugoroku").addEventListener("click", ()=>setMode("sugoroku"));
+document.getElementById("voiceToggle").addEventListener("click", ()=>{
+  voiceOn = !voiceOn;
+  document.getElementById("voiceToggle").textContent = voiceOn ? "🔊 音声あり" : "🔇 音声なし";
+  if(!voiceOn) stopSpeak();
+});
 
 /* ───────────── 旅双六 ───────────── */
 const PATH = [
