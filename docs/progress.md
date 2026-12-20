@@ -39,3 +39,9 @@
 ## 2026-12-03
 - UDC事務局への質問・相談文（docs/udc-secretariat-question.md、docs/udc-consultation-draft.md）の送信は、本日送った本多様への相談メールで代替したものとして「とりあえず済（完了扱い）」にする（2026-12-03 本人判断）
 - 海南市役所への再挑戦は、紹介動画のクオリティを上げてからにし、来週（2026-12-08 の週）へ持ち越しとする（2026-12-03 本人判断）
+
+## 2026-12-08
+- エコシステム構築：設計図 docs/ecosystem.md を作成（傘と5層、データの川4本 ― 調査・踊り・場所・出版 ―、構築状況と次の一手）
+- repo 間接続の標準形 docs/related-spec.md を作成（各repoの RELATED.md / related.json の仕様とテンプレ、記入例は zenkoku-seiha）
+- repo-map.json の契約節に related_spec / ecosystem_map を追加し、repo-map.md と README の索引に設計図2件を追記
+- 次の一手：RELATED.md を全12repoへ展開（各repoで1ファイル追加のみ、ハブの repo-map は触らない）

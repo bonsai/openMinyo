@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo',sans-serif">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e74c3c"/></marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9b59b6"/></marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#27ae60"/></marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f39c12"/></marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#adb5bd"/></marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="960" fill="#ffffff"/>
+
+  <!-- title -->
+  <text x="600" y="40" text-anchor="middle" font-size="28" font-weight="bold" fill="#333333">オープン民謡エコシステム</text>
+  <text x="600" y="66" text-anchor="middle" font-size="14" fill="#888888">傘と5層・データの川4本 ― 正本: docs/repo-map.json ／ 詳細: docs/ecosystem.md</text>
+
+  <!-- hub connector -->
+  <line x1="600" y1="175" x2="600" y2="205" stroke="#ff6b35" stroke-width="2"/>
+  <line x1="220" y1="205" x2="980" y2="205" stroke="#ff6b35" stroke-width="2"/>
+  <line x1="220" y1="205" x2="220" y2="222" stroke="#ff6b35" stroke-width="2"/>
+  <line x1="600" y1="205" x2="600" y2="222" stroke="#ff6b35" stroke-width="2"/>
+  <line x1="980" y1="205" x2="980" y2="222" stroke="#ff6b35" stroke-width="2"/>
+
+  <!-- hub -->
+  <rect x="420" y="95" width="360" height="80" rx="12" fill="#fff5f0" stroke="#ff6b35" stroke-width="3"/>
+  <text x="600" y="114" text-anchor="middle" font-size="11" fill="#ff6b35">傘・進行層（すべてのプロジェクトはここ配下）</text>
+  <text x="600" y="141" text-anchor="middle" font-size="19" font-weight="bold" fill="#333333">bonsai/openMinyo（ハブ）</text>
+  <text x="600" y="163" text-anchor="middle" font-size="12" fill="#777777">計画・設計・登録簿の正本（repo-map.json）</text>
+
+  <!-- column headers -->
+  <rect x="40" y="222" width="360" height="28" rx="6" fill="#45b7d1"/>
+  <text x="220" y="241" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">アプリ層</text>
+  <rect x="420" y="222" width="360" height="28" rx="6" fill="#4ecdc4"/>
+  <text x="600" y="241" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">データ層</text>
+  <rect x="800" y="222" width="360" height="28" rx="6" fill="#ff6b9d"/>
+  <text x="980" y="241" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">表現・出版層</text>
+
+  <!-- app layer boxes -->
+  <rect x="60" y="262" width="320" height="44" rx="8" fill="#f0fafd" stroke="#45b7d1" stroke-width="2"/>
+  <text x="220" y="280" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/minyo-radar</text>
+  <text x="220" y="297" text-anchor="middle" font-size="11" fill="#777777">民謡レーダー本体（公式ページあり）</text>
+  <rect x="60" y="314" width="320" height="44" rx="8" fill="#f0fafd" stroke="#45b7d1" stroke-width="2"/>
+  <text x="220" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/neo-minyo-land</text>
+  <text x="220" y="349" text-anchor="middle" font-size="11" fill="#777777">デプロイ特化 ― ツールと公開物・SCORECARD</text>
+  <rect x="60" y="366" width="320" height="44" rx="8" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="220" y="392" text-anchor="middle" font-size="11" fill="#999999">過程のもの（研究・素材・実験）はここへ</text>
+
+  <!-- data layer boxes -->
+  <rect x="440" y="262" width="320" height="44" rx="8" fill="#f0fcfb" stroke="#4ecdc4" stroke-width="2"/>
+  <text x="600" y="280" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/kaidou-minyou</text>
+  <text x="600" y="297" text-anchor="middle" font-size="11" fill="#777777">場所 ― スポット・ルート・音声ナビ</text>
+  <rect x="440" y="314" width="320" height="44" rx="8" fill="#f0fcfb" stroke="#4ecdc4" stroke-width="2"/>
+  <text x="600" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/zenkoku-seiha</text>
+  <text x="600" y="349" text-anchor="middle" font-size="11" fill="#777777">曲と動き ― ボーンの正本（poses.json）</text>
+  <rect x="440" y="366" width="320" height="44" rx="8" fill="#f0fcfb" stroke="#4ecdc4" stroke-width="2"/>
+  <text x="600" y="384" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/1919</text>
+  <text x="600" y="401" text-anchor="middle" font-size="11" fill="#777777">自治体データ基盤・窓口DB</text>
+  <rect x="440" y="418" width="320" height="44" rx="8" fill="#f0fcfb" stroke="#4ecdc4" stroke-width="2"/>
+  <text x="600" y="436" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/openMinyo-collaborators</text>
+  <text x="600" y="453" text-anchor="middle" font-size="11" fill="#777777">協力者マスター（private・団体と個人）</text>
+
+  <!-- expression / publishing boxes -->
+  <rect x="820" y="262" width="320" height="44" rx="8" fill="#fff0f5" stroke="#ff6b9d" stroke-width="2"/>
+  <text x="980" y="280" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/psyche-effect</text>
+  <text x="980" y="297" text-anchor="middle" font-size="11" fill="#777777">見る ― サイケ民謡</text>
+  <rect x="820" y="314" width="320" height="44" rx="8" fill="#fff0f5" stroke="#ff6b9d" stroke-width="2"/>
+  <text x="980" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/min-yoh-abc</text>
+  <text x="980" y="349" text-anchor="middle" font-size="11" fill="#777777">出版 ― ZINE MIN'YO ABC</text>
+  <rect x="820" y="366" width="320" height="44" rx="8" fill="#fff0f5" stroke="#ff6b9d" stroke-width="2"/>
+  <text x="980" y="384" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/azemichi</text>
+  <text x="980" y="401" text-anchor="middle" font-size="11" fill="#777777">出版 ― 畦道 azemichi（private）</text>
+  <rect x="820" y="418" width="320" height="44" rx="8" fill="#fff0f5" stroke="#ff6b9d" stroke-width="2"/>
+  <text x="980" y="436" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/takarabune</text>
+  <text x="980" y="453" text-anchor="middle" font-size="11" fill="#777777">出版 ― 宝船（private）</text>
+  <rect x="820" y="470" width="320" height="44" rx="8" fill="#fff0f5" stroke="#ff6b9d" stroke-width="2"/>
+  <text x="980" y="488" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">bonsai/minyou-de-yoisho</text>
+  <text x="980" y="505" text-anchor="middle" font-size="11" fill="#777777">聞く ― ポッドキャスト（private）</text>
+
+  <!-- cross-repo flows -->
+  <line x1="440" y1="284" x2="386" y2="284" stroke="#27ae60" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
+  <text x="410" y="276" text-anchor="middle" font-size="11" font-weight="bold" fill="#27ae60">③</text>
+  <line x1="440" y1="336" x2="386" y2="300" stroke="#27ae60" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-green)"/>
+  <text x="404" y="324" text-anchor="middle" font-size="11" font-weight="bold" fill="#27ae60">③</text>
+  <line x1="440" y1="390" x2="386" y2="348" stroke="#e74c3c" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+  <text x="404" y="378" text-anchor="middle" font-size="11" font-weight="bold" fill="#e74c3c">①</text>
+  <line x1="760" y1="330" x2="814" y2="294" stroke="#9b59b6" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-purple)"/>
+  <text x="790" y="306" text-anchor="middle" font-size="11" font-weight="bold" fill="#9b59b6">②</text>
+  <line x1="760" y1="344" x2="814" y2="336" stroke="#f39c12" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-orange)"/>
+  <text x="790" y="354" text-anchor="middle" font-size="11" font-weight="bold" fill="#f39c12">④</text>
+  <polyline points="760,392 790,392 790,539" fill="none" stroke="#e74c3c" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+  <text x="800" y="470" text-anchor="start" font-size="11" font-weight="bold" fill="#e74c3c">①</text>
+
+  <!-- external layer -->
+  <rect x="40" y="545" width="1120" height="80" rx="10" fill="#f8f9fa" stroke="#adb5bd" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="60" y="568" font-size="13" font-weight="bold" fill="#6c757d">外部層（エコシステムの外）</text>
+  <rect x="60" y="580" width="150" height="30" rx="15" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="135" y="599" text-anchor="middle" font-size="12" fill="#555555">UDC2026 応募</text>
+  <rect x="230" y="580" width="150" height="30" rx="15" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="305" y="599" text-anchor="middle" font-size="12" fill="#555555">自治体・図書館</text>
+  <rect x="400" y="580" width="140" height="30" rx="15" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="470" y="599" text-anchor="middle" font-size="12" fill="#555555">協力者・団体</text>
+  <rect x="560" y="580" width="160" height="30" rx="15" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="640" y="599" text-anchor="middle" font-size="12" fill="#555555">Dropbox（共有用）</text>
+  <rect x="740" y="580" width="170" height="30" rx="15" fill="#ffffff" stroke="#adb5bd" stroke-width="1.5"/>
+  <text x="825" y="599" text-anchor="middle" font-size="12" fill="#555555">審査員・UDC事務局</text>
+
+  <!-- rivers header -->
+  <text x="600" y="668" text-anchor="middle" font-size="16" font-weight="bold" fill="#333333">データの川 ― 4本の流れ（コピーせず『repo名:ID』で参照）</text>
+
+  <!-- river 1 -->
+  <rect x="40" y="686" width="140" height="32" rx="8" fill="#e74c3c"/>
+  <text x="110" y="707" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">① 調査の川</text>
+  <rect x="200" y="686" width="130" height="32" rx="16" fill="#fdf2f2" stroke="#e74c3c" stroke-width="2"/>
+  <text x="265" y="707" text-anchor="middle" font-size="12" fill="#333333">アンケート送付</text>
+  <text x="347" y="707" text-anchor="middle" font-size="16" font-weight="bold" fill="#e74c3c">→</text>
+  <rect x="364" y="686" width="160" height="32" rx="16" fill="#fdf2f2" stroke="#e74c3c" stroke-width="2"/>
+  <text x="444" y="707" text-anchor="middle" font-size="12" fill="#333333">1919: 回答の蓄積</text>
+  <text x="541" y="707" text-anchor="middle" font-size="16" font-weight="bold" fill="#e74c3c">→</text>
+  <rect x="556" y="686" width="110" height="32" rx="16" fill="#fdf2f2" stroke="#e74c3c" stroke-width="2"/>
+  <text x="611" y="707" text-anchor="middle" font-size="12" fill="#333333">所在目録</text>
+  <text x="682" y="707" text-anchor="middle" font-size="16" font-weight="bold" fill="#e74c3c">→</text>
+  <rect x="698" y="686" width="170" height="32" rx="16" fill="#fdf2f2" stroke="#e74c3c" stroke-width="2"/>
+  <text x="783" y="707" text-anchor="middle" font-size="12" fill="#333333">SCORECARD 成績表</text>
+
+  <!-- river 2 -->
+  <rect x="40" y="746" width="140" height="32" rx="8" fill="#9b59b6"/>
+  <text x="110" y="767" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">② 踊りの川</text>
+  <rect x="200" y="746" width="130" height="32" rx="16" fill="#f7eefb" stroke="#9b59b6" stroke-width="2"/>
+  <text x="265" y="767" text-anchor="middle" font-size="12" fill="#333333">紙の振付図</text>
+  <text x="347" y="767" text-anchor="middle" font-size="16" font-weight="bold" fill="#9b59b6">→</text>
+  <rect x="364" y="746" width="180" height="32" rx="16" fill="#f7eefb" stroke="#9b59b6" stroke-width="2"/>
+  <text x="454" y="767" text-anchor="middle" font-size="12" fill="#333333">ボーン化 poses.json</text>
+  <text x="561" y="767" text-anchor="middle" font-size="16" font-weight="bold" fill="#9b59b6">→</text>
+  <rect x="578" y="746" width="120" height="32" rx="16" fill="#f7eefb" stroke="#9b59b6" stroke-width="2"/>
+  <text x="638" y="767" text-anchor="middle" font-size="12" fill="#333333">3段階動画</text>
+  <text x="715" y="767" text-anchor="middle" font-size="16" font-weight="bold" fill="#9b59b6">→</text>
+  <rect x="732" y="746" width="130" height="32" rx="16" fill="#f7eefb" stroke="#9b59b6" stroke-width="2"/>
+  <text x="797" y="767" text-anchor="middle" font-size="12" fill="#333333">サイケ民謡</text>
+  <text x="879" y="767" text-anchor="middle" font-size="16" font-weight="bold" fill="#9b59b6">→</text>
+  <rect x="896" y="746" width="170" height="32" rx="16" fill="#f7eefb" stroke="#9b59b6" stroke-width="2"/>
+  <text x="981" y="767" text-anchor="middle" font-size="12" fill="#333333">紙面へ（QR→動画）</text>
+
+  <!-- river 3 -->
+  <rect x="40" y="806" width="140" height="32" rx="8" fill="#27ae60"/>
+  <text x="110" y="827" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">③ 場所の川</text>
+  <rect x="200" y="806" width="160" height="32" rx="16" fill="#eef9f1" stroke="#27ae60" stroke-width="2"/>
+  <text x="280" y="827" text-anchor="middle" font-size="12" fill="#333333">スポット36件・5県</text>
+  <text x="377" y="827" text-anchor="middle" font-size="16" font-weight="bold" fill="#27ae60">→</text>
+  <rect x="394" y="806" width="170" height="32" rx="16" fill="#eef9f1" stroke="#27ae60" stroke-width="2"/>
+  <text x="479" y="827" text-anchor="middle" font-size="12" fill="#333333">レーダー app.html</text>
+  <text x="581" y="827" text-anchor="middle" font-size="16" font-weight="bold" fill="#27ae60">→</text>
+  <rect x="598" y="806" width="180" height="32" rx="16" fill="#eef9f1" stroke="#27ae60" stroke-width="2"/>
+  <text x="688" y="827" text-anchor="middle" font-size="12" fill="#333333">ご当地ソング songs.json</text>
+  <text x="795" y="827" text-anchor="middle" font-size="16" font-weight="bold" fill="#27ae60">→</text>
+  <rect x="812" y="806" width="180" height="32" rx="16" fill="#eef9f1" stroke="#27ae60" stroke-width="2"/>
+  <text x="902" y="827" text-anchor="middle" font-size="12" fill="#333333">spot-songs 接続 19/36</text>
+
+  <!-- river 4 -->
+  <rect x="40" y="866" width="140" height="32" rx="8" fill="#f39c12"/>
+  <text x="110" y="887" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">④ 出版の川</text>
+  <rect x="200" y="866" width="180" height="32" rx="16" fill="#fef7ea" stroke="#f39c12" stroke-width="2"/>
+  <text x="290" y="887" text-anchor="middle" font-size="12" fill="#333333">毎朝1県プレイリスト</text>
+  <text x="397" y="887" text-anchor="middle" font-size="16" font-weight="bold" fill="#f39c12">→</text>
+  <rect x="414" y="866" width="150" height="32" rx="16" fill="#fef7ea" stroke="#f39c12" stroke-width="2"/>
+  <text x="489" y="887" text-anchor="middle" font-size="12" fill="#333333">songs.json 蓄積</text>
+  <text x="581" y="887" text-anchor="middle" font-size="16" font-weight="bold" fill="#f39c12">→</text>
+  <rect x="598" y="866" width="140" height="32" rx="16" fill="#fef7ea" stroke="#f39c12" stroke-width="2"/>
+  <text x="668" y="887" text-anchor="middle" font-size="12" fill="#333333">ZINE・紙面</text>
+  <text x="755" y="887" text-anchor="middle" font-size="16" font-weight="bold" fill="#f39c12">→</text>
+  <rect x="772" y="866" width="190" height="32" rx="16" fill="#fef7ea" stroke="#f39c12" stroke-width="2"/>
+  <text x="867" y="887" text-anchor="middle" font-size="12" fill="#333333">民謡フリーペーパー（新）</text>
+
+  <!-- footer -->
+  <text x="600" y="940" text-anchor="middle" font-size="12" fill="#999999">契約：コードはimportしない ／ 正本はものごと単位で1つ ／ 参照は『repo名:ID』形式 ― docs/ecosystem.md ・ docs/related-spec.md</text>
+</svg>

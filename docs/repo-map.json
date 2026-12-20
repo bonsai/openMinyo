@@ -3,6 +3,8 @@
  "updated": "2026-12-08",
  "about": "オープン民謡プロジェクトの登録簿と共有契約の正本（2026-12-01 に bonsai/neo-minyo-land から bonsai/openMinyo へ移転）。疎結合：repo同士はコードをimportせず、契約とリンクだけでつながる。オープン民謡（bonsai/openMinyo）が全体のハブ（傘）であり、この登録簿に載る repo・プロジェクト（街道民謡、民謡レーダー、全国制覇、サイケ民謡 等）はすべてその配下にある。",
  "contract": {
+  "related_spec": "docs/related-spec.md（各repoの RELATED.md / related.json の仕様）",
+  "ecosystem_map": "docs/ecosystem.md（レイヤーとデータの川の設計図）",
   "principles": [
    "コードは import し合わない。サブモジュール化もしない。共有するのは契約（キーと形式の取り決め）とリンクだけ。",
    "都道府県キー：JISコード（JIS X 0401、2桁ゼロ詰め文字列）＋都道府県名。repo内のファイル名・ID接頭辞は各repoの既存流儀（ローマ字スラッグ）を変えず、対応は repo-map の prefectures 表で引く。",

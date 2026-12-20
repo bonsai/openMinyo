@@ -2,6 +2,7 @@
 
 各repoは疎結合でつながる。コードはimportし合わず、共有するのはこの契約とリンクだけ。
 この文書と `repo-map.json` が登録簿と共有契約の正本。各repoの `RELATED.md` / `related.json` はここを参照する。
+レイヤー構造とデータの川の俯瞰は [ecosystem.md](ecosystem.md)、RELATED の形式は [related-spec.md](related-spec.md)。
 
 ## 役割分担
 
