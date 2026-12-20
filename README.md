@@ -58,6 +58,18 @@
 
 自治体の評価基盤は bonsai/neo-minyo-land の docs/SCORECARD.md（自治体の成績表）と連結します。
 
+## UDC2026 デモ
+- 公開URL: https://openminyo-radar-demo.pages.dev/
+- 体験: 石碑の圏内に入ると「粒」が出現。タップ1回で音源再生＋深度4層パネルが開く。
+- 実装場所: `demo/index.html`
+
+### プレースホルダの差し替え箇所
+| 項目 | 現在の値 | 差し替え方法 |
+|---|---|---|
+| 音源 | `demo/audio/sample.mp3` | 同パスまたは各 `SPOTS[*].audioUrl` を実際の音源ファイルへ置き換え |
+| 石碑座標 | `demo/index.html` 内の `SPOTS` 配列 | `lat`, `lng`, `radius_m` を実測値に更新 |
+| 深度4層の内容 | `layerKnow` / `layerUnderstand` / `layerVisit` / `layerJoin` | 各スポットの4フィールドを実データに更新 |
+
 ## 対外の触れ込み（広報用の言い方）
 **「ITに詳しくない人のために、オープン民謡データベースを作る」**
 一般向け・協力者向けの文章ではこの触れ込みを使う。審査員向けの文章では、ボーン（骨格データ）やデータ基盤などの IT 用語をそのまま使ってよい、という使い分けにする（2026-12-01 本人方針）。
