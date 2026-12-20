@@ -27,6 +27,11 @@
   body.inrange #radarWrap{ animation:pulse .6s ease-in-out infinite alternate; }
   @keyframes pulse{ from{ filter:brightness(1);} to{ filter:brightness(1.45);} }
   #status{ margin-top:6px; font-size:13px; min-height:1.5em; text-align:center; opacity:.9; padding:0 16px; flex-shrink:0; }
+  #hintBox{ margin-top:2px; min-height:2.4em; display:flex; align-items:center; justify-content:center; padding:0 20px; flex-shrink:0; opacity:0; transition:opacity .9s ease; }
+  #hintBox.show{ opacity:1; }
+  #hintText{ font-size:12.5px; color:#cfe6cf; text-align:center; line-height:1.5; }
+  #hintBox.h1 #hintText{ opacity:.72; }
+  #hintBox.h2 #hintText{ color:#ffe9a8; }
   #grainWrap{ display:none; margin-top:8px; text-align:center; flex-shrink:0; }
   body.inrange #grainWrap{ display:block; }
   #grainBtn{ background:none; border:none; padding:0; cursor:pointer; outline:none; }
@@ -43,6 +48,7 @@
   .layer h3{ margin:0 0 6px; font-size:14px; color:#9fd6a8; }
   .layer p{ margin:0; font-size:12.5px; line-height:1.55; overflow:hidden; }
   #simBar{ margin-top:auto; padding:10px 0 14px; text-align:center; flex-shrink:0; }
+  #simBtns{ display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
   button.sub{ background:transparent; color:#eef4ea; border:1px solid #2c5a36; border-radius:999px; padding:8px 16px; font-size:12px; font-family:sans-serif; cursor:pointer; }
   #audioHint{ font-size:11px; opacity:.65; margin-top:6px; }
   audio{ display:none; }
@@ -113,6 +119,8 @@
 
 <div id="status">位置情報を待っています…</div>
 
+<div id="hintBox"><span id="hintText"></span></div>
+
 <div id="grainWrap">
   <button id="grainBtn" aria-label="粒をタップして再生">
     <div id="grain">🪨</div>
@@ -148,7 +156,10 @@
 <audio id="player" preload="auto" controlslist="nodownload" src="audio/sample.mp3"></audio>
 
 <div id="simBar">
-  <button class="sub" id="simBtn">テスト：最寄りの石碑に仮想移動</button>
+  <div id="simBtns">
+    <button class="sub" id="simBtn">テスト：最寄りの石碑に仮想移動</button>
+    <button class="sub" id="simStepBtn">テスト：段階を追って近づく</button>
+  </div>
   <div id="audioHint">※ スピーカー音量を上げてお試しください</div>
 </div>
 
@@ -162,6 +173,8 @@ const SPOTS = [
     lng:135.7869,
     radius_m:500,
     audioUrl:"audio/sample.mp3",
+    hintWhisper:"潮風の中に、港の唄の気配がする",
+    hintVerse:"昔、この港で網を引く声があったんだ",
     layerKnow:"串本節は本州最南端の港町で歌われた漁師の唄。港に集う人々の声が残る。",
     layerUnderstand:"歌詞には漁船と灯台、潮風の匂いが詰まっている。子守唄から労働唄へと姿を変えた。",
     layerVisit:"串本駅から海側へ徒歩10分。港の見える小高い公園に石碑が立つ。",
@@ -175,6 +188,8 @@ const SPOTS = [
     lng:135.9411,
     radius_m:500,
     audioUrl:"audio/sample.mp3",
+    hintWhisper:"賑やかな掛け声の唄の気配",
+    hintVerse:"『ヨイヤサ』の掛け声が、聞こえてきそうだよ",
     layerKnow:"勝浦節は鮪の港町で生まれた唄。遠く海外の民謡ユニットにも影響を与えた。",
     layerUnderstand:"「ヨイヤサ」に乗せて網を引く所作が歌に刻まれている。",
     layerVisit:"勝浦漁港の近く、那智山勝浦線沿いの石碑前。バス停「勝浦港」からすぐ。",
@@ -188,6 +203,8 @@ const SPOTS = [
     lng:135.17,
     radius_m:500,
     audioUrl:"audio/sample.mp3",
+    hintWhisper:"土を搗く音が重なる唄の気配",
+    hintVerse:"昔、ここで土を搗いていたんだ",
     layerKnow:"大窪の地搗唄は、土を固める労働の唄。和歌山県文化情報アーカイブに音源が残る。",
     layerUnderstand:"リズムは杵の打ち下ろしと踏みしめる足音。その拍が現代の曲にも息づいている。",
     layerVisit:"海南市下津町大窪の集落入り口。田んぼと古民家の間にある石碑が目印。",
@@ -196,6 +213,48 @@ const SPOTS = [
 ];
 const RANGE_KM = 32, CX = 200, CY = 200, R = 190;
 let myPos = null, inRangeSpot = null, mode = "radar";
+
+/* ── 接近ヒント（段階開示: refs #64）── 0=探知 1=匂わせ(〜2里) 2=一節(〜1里) 3=圏内 */
+const HINT1_KM = 8, HINT2_KM = 4, HYST_KM = 0.1;
+let hintSpot = null, hintStage = 0;
+
+function computeStage(s){
+  const d = s._dist;
+  if(d * 1000 <= s.radius_m) return 3;
+  let st = d <= HINT2_KM ? 2 : d <= HINT1_KM ? 1 : 0;
+  if(hintSpot === s.id && (hintStage === 1 || hintStage === 2) && st < hintStage){
+    const th = hintStage === 2 ? HINT2_KM : HINT1_KM;
+    if(d <= th + HYST_KM) st = hintStage; /* GPSブレで段階が往復しない */
+  }
+  return st;
+}
+function chime(){
+  try{
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    if(ctx.state === "suspended") ctx.resume().catch(()=>{});
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = "sine"; o.frequency.value = 1320;
+    g.gain.setValueAtTime(0.12, ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.9);
+    o.connect(g); g.connect(ctx.destination);
+    o.start(); o.stop(ctx.currentTime + 1);
+  }catch(e){}
+  if(navigator.vibrate) navigator.vibrate([60,50,60]);
+}
+function showHint(s, st){
+  const box = document.getElementById("hintBox");
+  if(!s || st === 0){ box.classList.remove("show"); return; }
+  if(st === 3) return; /* 圏内は render() の圏内処理に任せる */
+  const txt = document.getElementById("hintText");
+  const changed = hintSpot !== s.id || hintStage !== st;
+  hintSpot = s.id; hintStage = st;
+  if(!changed){ box.classList.add(st === 1 ? "h1" : "h2", "show"); return; } /* 圏内から戻った直後の再表示 */
+  if(st === 2 && !s._hint2Shown){ s._hint2Shown = true; chime(); }
+  txt.textContent = st === 1 ? s.hintWhisper : s.hintVerse;
+  box.classList.remove("show"); box.classList.remove("h1","h2");
+  void box.offsetWidth;
+  box.classList.add(st === 1 ? "h1" : "h2", "show");
+}
 
 function haversineKm(a,b,c,d){
   const Rk=6371, rad=x=>x*Math.PI/180;
@@ -242,6 +301,9 @@ function render(){
       ? best.name + " まで " + (best._dist < 1 ? Math.round(best._dist*1000)+"m" : best._dist.toFixed(1)+"km")
       : "レーダーの輪（8里）の外。もっと近づくと何か出てくる";
   }
+  if(newIn){ document.getElementById("hintBox").classList.remove("show"); }
+  else if(best && best._dist <= RANGE_KM){ showHint(best, computeStage(best)); }
+  else { document.getElementById("hintBox").classList.remove("show"); }
 }
 
 function enterRange(s){
@@ -302,6 +364,31 @@ document.getElementById("simBtn").addEventListener("click", ()=>{
   }
 });
 
+/* 段階を追って近づくテスト（refs #64 受け入れ条件） */
+function destinationKm(lat, lng, brgDeg, km){
+  const rad = x=>x*Math.PI/180, deg = x=>x*180/Math.PI;
+  const Rk = 6371, br = rad(brgDeg), la1 = rad(lat), lo1 = rad(lng), dr = km / Rk;
+  const la2 = Math.asin(Math.sin(la1)*Math.cos(dr) + Math.cos(la1)*Math.sin(dr)*Math.cos(br));
+  const lo2 = lo1 + Math.atan2(Math.sin(br)*Math.sin(dr)*Math.cos(la1), Math.cos(dr) - Math.sin(la1)*Math.sin(la2));
+  return { lat: deg(la2), lng: deg(lo2) };
+}
+const SIM_STEPS_KM = [12, 8, 4, 1.2, 0.4];
+let simStepIdx = 0, simStepSpot = null;
+document.getElementById("simStepBtn").addEventListener("click", ()=>{
+  if(!myPos){ alert("先に位置情報が来るのを待ってください"); return; }
+  let best = null;
+  for(const s of SPOTS){ const d = haversineKm(myPos.lat, myPos.lng, s.lat, s.lng); if(!best || d < best.d) best = {s, d}; }
+  if(!best) return;
+  if(simStepSpot !== best.s.id){ simStepSpot = best.s.id; simStepIdx = 0; }
+  if(simStepIdx >= SIM_STEPS_KM.length) simStepIdx = 0;
+  const km = SIM_STEPS_KM[simStepIdx++];
+  const brg = bearingDeg(best.s.lat, best.s.lng, myPos.lat, myPos.lng);
+  myPos = destinationKm(best.s.lat, best.s.lng, brg, km);
+  render();
+  document.getElementById("simBtn").textContent = "テスト：最寄りの石碑に仮想移動";
+  document.getElementById("simStepBtn").textContent = "テスト中：" + km + "km 地点（次へ）";
+});
+
 /* ───────────── モード切替 ───────────── */
 function setMode(m){
   mode = m;
@@ -316,6 +403,7 @@ function setMode(m){
     simBar.style.display = "none";
     sug.style.display = "block";
     exitRange();
+    document.getElementById("hintBox").classList.remove("show");
     drawBoard();
     sugorokuReset();
   } else {
