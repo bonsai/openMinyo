@@ -1,13 +1,13 @@
 # コンセプト文書
 
-2026-12-03 に固まったコンセプト一式の正本。関連文書：[strategy.md](strategy.md)／[kikakusho.md](kikakusho.md)／登録簿 [repo-map.json](repo-map.json)
+2026-12-03 に固まったコンセプト一式の正本。関連文書：[strategy.md](strategy.md)／[kikakusho.md](../proposal/kikakusho.md)／登録簿 [repo-map.json](../registry/repo-map.json)
 
 本書と既存文書（strategy.md、kikakusho.md 等）の内容が食い違う場合は、**本書（2026-12-03 の確定）を正とする**。
 
 ## 1. 傘：すべてはオープン民謡の配下
 
 - すべてのプロジェクトは **オープン民謡（bonsai/openMinyo）の配下**にある。
-- ハブは open-minyo。プロジェクトと repo の登録簿は [docs/repo-map.json](repo-map.json) が正本。
+- ハブは open-minyo。プロジェクトと repo の登録簿は [docs/registry/repo-map.json](../registry/repo-map.json) が正本。
 - 街道民謡、民謡レーダー、全国制覇、サイケ民謡などは、この傘の下のプロジェクトとして位置づける。
 
 ## 2. 民謡レーダー（bonsai/minyo-radar）

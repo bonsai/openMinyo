@@ -1,6 +1,6 @@
 # エコシステム構成 ― オープン民謡
 
-> エコシステム全体の設計図。正本は docs/repo-map.json（登録簿＋契約）、本書はレイヤーとデータの流れを俯瞰する図面。
+> エコシステム全体の設計図。正本は docs/registry/repo-map.json（登録簿＋契約）、本書はレイヤーとデータの流れを俯瞰する図面。
 > 図示：[ecosystem.svg](ecosystem.svg)（本書の1枚絵）
 > 更新：2026-12-08
 
@@ -84,7 +84,7 @@ kaidou-minyou: data/<県>.json（スポット36件・5県）
 
 ## 4. repo 間の接続仕様（RELATED.md）
 
-各 repo は `RELATED.md`（人間用）と `related.json`（機械可読）を置き、このハブの repo-map を参照する。仕様は **docs/related-spec.md**。全12repoへの展開が構築の次の一手。
+各 repo は `RELATED.md`（人間用）と `related.json`（機械可読）を置き、このハブの repo-map を参照する。仕様は **docs/registry/related-spec.md**。全12repoへの展開が構築の次の一手。
 
 ## 5. 構築状況と次の一手
 
@@ -93,12 +93,12 @@ kaidou-minyou: data/<県>.json（スポット36件・5県）
 | 1 | 登録簿（repo-map.json/md）12repo 登録 | 済（2026-12-07 現行化） |
 | 2 | 共有契約5か条 | 済 |
 | 3 | エコシステム設計図（本書） | 済（2026-12-08） |
-| 4 | RELATED.md 仕様（docs/related-spec.md） | 済（2026-12-08） |
+| 4 | RELATED.md 仕様（docs/registry/related-spec.md） | 済（2026-12-08） |
 | 5 | RELATED.md を全12repoへ展開 | 未着手 ― 各repoで1ファイル追加のみ |
 | 6 | 川3の残り接続（spot-songs 17件の曲あて） | 進行中 ― 徳島・三重の曲リスト作成から |
 | 7 | 川1の実働（アンケート送付 → 1919 蓄積） | 進行中 ― 名義後援が揃ってから送付 |
 
 ### 展開の手順（#5 のやり方）
-1. docs/related-spec.md のテンプレを各repoの `RELATED.md` / `related.json` として保存
+1. docs/registry/related-spec.md のテンプレを各repoの `RELATED.md` / `related.json` として保存
 2. 各repoの `canon` と `depends_on` を埋める（参照はすべて『<repo>:<ID>』形式）
 3. このハブの repo-map は触らない（各repoからの参照が集約されるだけ）

@@ -59,4 +59,4 @@
 - 12/21–22 は予備日 → **12/27 本応募**
 
 ## 進行管理
-進行はこの repo（bonsai/openMinyo）の docs/progress.md に記録する。関連 repo の地図は docs/repo-map.json。
+進行はこの repo（bonsai/openMinyo）の docs/plan/progress.md に記録する。関連 repo の地図は docs/registry/repo-map.json。

@@ -1,23 +1,42 @@
-# docs/ 目次（2026-12-21 整理）
+# docs/ 目次（2026-12-21 クラスタリング完成）
 
-## 直下（正本・契約パス。他repoや目録から参照されるため移動しない）
+ルートはこの目記のみ。資料はすべてサブフォルダ。
 
-- `proposal.md` / `.html` / `.pdf` — 提案書（正本）
-- `repo-map.json` / `repo-map.md` — 登録簿。各repoが参照する契約パス
-- `related-spec.md` — repo 間接続仕様
-- `concept.md` / `kikakusho.md` / `strategy.md` / `action-plan.md` / `calendar.md` / `timeline.md`+`timeline.html` / `progress.md` / `connections.md` / `dev-diary.md` / `collaborator-recruit.md` / `board.md`+`board.html` — 企画・進行管理
-- `ecosystem.md` / `ecosystem.svg` — エコシステム設計図
-- `structure-clusters-2026-12-07.*` / `poc-clusters.*` — 構造目録（日付入りスナップショット。動かすと記録が壊れる）
-- `box-open-minyo-catalog.*` / `box-openminyou-catalog.*` — Box 目録
-- `minyo-project-dashboard.html` — プロジェクトダッシュボード
+## plan/ — 企画・進行の正本
+
+- `concept.md`（コンセプト一式）/ `strategy.md`（作戦）/ `progress.md`（進行ログ）/ `connections.md` / `dev-diary.md`
+
+## kanban/ — 進行ビュー（派生）
+
+- `board.md` + `board.html`（かんばん）/ `calendar.md` / `timeline.md` + `timeline.html`（成果物タイムライン）/ `action-plan.md` / `minyo-project-dashboard.html`（ダッシュボード）
+- 注意: かんばんは派生ビュー。正は issues と plan/
+
+## design/ — 設計図
+
+- `ecosystem.md` + `ecosystem.svg`（エコシステム設計図。傘と5層、データの川4本）
+
+## proposal/ — 提案書
+
+- `proposal.md` + `proposal.pdf` / `proposal.html`（UDC2026 提案書・正本）/ `kikakusho.md`（企画書・公開URL反映済み）
+
+## registry/ — 登録簿・目録（他repoが参照する契約パス）
+
+- `repo-map.json`（登録簿正本・機械可読）/ `repo-map.md`（人間用）
+- `related-spec.md`（repo 間接続仕様。各repoの RELATED.md / related.json の形）
+- `box-open-minyo-catalog.*` / `box-openminyou-catalog.*`（Box 目録）
+- `structure-clusters-2026-12-07.*` / `poc-clusters.*`（構造目録・日付入りスナップショット）
+
+## team/ — チーム・募集
+
+- `collaborator-recruit.md`（担い手募集）/ `release-schedule-2026-12-20.md` / `scrum-swarm-2026-12-20.md` / `relevance-formula.md` / `three-loose-couplings.md`
+- `scoring/` — repo スコアリング（score.py・repos-scored.json）
 
 ## presentations/ — プレゼン資料・ナレーション
 
 - `openminyo-presentation.md`（正本）+ `.html` / `.pdf` 書き出し
-- `radar-presentation.md` — ミンヨウレーダー発表用（正本）
-- `openminyo-narration.txt` / `radar-narration.txt` — ナレーション台本
-- `presentation-5min.md` + `presentation-5min-script.txt` — 5分版
-- `presentation-minyou-memo.md` — レーダー設計プレゼン本文メモ
+- `radar-presentation.md`（ミンヨウレーダー発表用正本）
+- `openminyo-narration.txt` / `radar-narration.txt`
+- `presentation-5min.md` + `presentation-5min-script.txt` / `presentation-minyou-memo.md`
 
 ## survey/ — 所在アンケート
 
@@ -26,17 +45,15 @@
 
 ## external/ — 外部向け資料
 
-- `endorsement-brief.html` + `.pdf` — 名義後援の説明資料
-- `kainan-demo.html` + `.pdf` — 海南デモ紹介シート
-- `essay-genpatsu-minyo.md` — エッセイ
-- `udc-consultation-draft.md` / `udc-secretariat-question.md` — UDC事務局関連
+- `endorsement-brief.html` + `.pdf`（名義後援）/ `kainan-demo.html` + `.pdf`（海南デモ紹介）/ `essay-genpatsu-minyo.md`
+- `udc-consultation-draft.md` / `udc-secretariat-question.md`（UDC事務局）
 
 ## research/ — 調査・文献
 
-- `bon-odori-re-vernacularization-literature-survey.md` — 文献サーベイ
-- `results_民謡.*` / `results_民踊.*` — 文献検索結果（CSV/JSON）
+- `bon-odori-re-vernacularization-literature-survey.md`（文献サーベイ）
+- `results_民謡.*` / `results_民踊.*`（文献検索結果）
 
-## udc2026/ — UDC2026 提案書・レビュー
+## udc2026/ — UDC2026 提案・レビュー
 
 - `proposal-*.md`（日付版 + bone-data / radar-demo / report-card）
-- `review/` — 各AIレビュー
+- `review/`（各AIレビュー）/ `three-loose-couplings.png`

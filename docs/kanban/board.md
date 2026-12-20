@@ -2,8 +2,8 @@
 
 > 本書（board.md）が正本です。board.html は同じ内容の書き出しです。
 > 各リストは最大7件まで。デプロイは将来 Cloudflare を予定し、今は GitHub に正本を置き、Space と Dropbox で見られるようにしています。
-> 作戦の全体像は docs/strategy.md（正本）、週次計画は docs/action-plan.md。
-> 成果物の時系列索引は docs/timeline.md（検索できる書き出しは docs/timeline.html）。
+> 作戦の全体像は docs/plan/strategy.md（正本）、週次計画は docs/kanban/action-plan.md。
+> 成果物の時系列索引は docs/kanban/timeline.md（検索できる書き出しは docs/kanban/timeline.html）。
 > 更新：2026-12-01
 
 ## できたこと（7件）
@@ -14,14 +14,14 @@
 4. **提案資料とプレゼン資料** ― md を正本に PDF まで作成（bonsai/openMinyo の `docs/proposal`、`docs/slides`）。※プレゼン内容は作業仮説として置き、進行にあわせて更新する
 5. **協力者説明資料と共有フォルダ** ― A4・4枚の説明資料を作成し、Dropbox /SUB/オープン民謡/ に共有資料を集約
 6. **自治体アンケートの設計** ― 質問12問の設計（docs/survey/survey-design.md）と、AIチャット形式の UI/UX 提案＋触れるモック（docs/survey/survey-uiux.md、docs/survey/survey-prototype.html）
-7. **交換日記と進行ログの運用開始** ― 開発履歴を交換日記の形で残し（docs/dev-diary.md）、進行は docs/progress.md に記録
+7. **交換日記と進行ログの運用開始** ― 開発履歴を交換日記の形で残し（docs/dev-diary.md）、進行は docs/plan/progress.md に記録
 
 ## 進行中（2件）
 
 1. **Blender＋three-vrm でアバターの段を作り直し中** ― ボーンデータからアバターが踊る段を、本格的な3Dで作り直している
 2. **ご当地ソングの毎朝プレイリスト** ― 名曲じゃんけん（ご当地ソング dig）の蓄積として、1日1県ずつ作成中
 
-## やるべきこと（7件）― 作戦（docs/strategy.md）の次の一手
+## やるべきこと（7件）― 作戦（docs/plan/strategy.md）の次の一手
 
 1. **地元の人に海南デモを見せて、役場へつないでもらう** ― 作戦の第1段。紹介シート（docs/external/kainan-demo）はそのまま渡せる形で完成済み
 2. **海南市に当たる** ― 作戦の第2段。海南文化協会（事務局 073-483-0822）と市 生涯学習課 文化振興班（073-492-0143）。アンケート＋データ提供の相談に、海南小唄の譜面の読み方と海南音頭の「要確認」箇所の確認も含める。窓口情報は bonsai/1919 へ追記
@@ -38,7 +38,7 @@
   - 12/13（日）名古屋イベント ― **あと12日**
   - 12/27（日）UDC本応募 ― **あと26日**
   - 2027/2/20（土）最終審査 ― **あと81日**
-- **3週間の週次計画**（正本は docs/action-plan.md）
+- **3週間の週次計画**（正本は docs/kanban/action-plan.md）
   - 第1週（12/1–7）デザイン確定と後援依頼
   - 第2週（12/8–14）アンケート送付と名古屋の現地調査
   - 第3週（12/15–22）目録整形と応募文書の完成

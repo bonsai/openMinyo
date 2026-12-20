@@ -2,13 +2,13 @@
 
 各repoは疎結合でつながる。コードはimportし合わず、共有するのはこの契約とリンクだけ。
 この文書と `repo-map.json` が登録簿と共有契約の正本。各repoの `RELATED.md` / `related.json` はここを参照する。
-レイヤー構造とデータの川の俯瞰は [ecosystem.md](ecosystem.md)、RELATED の形式は [related-spec.md](related-spec.md)。
+レイヤー構造とデータの川の俯瞰は [ecosystem.md](../design/ecosystem.md)、RELATED の形式は [related-spec.md](related-spec.md)。
 
 ## 役割分担
 
 | repo | 役割 | 公開データの所在 |
 |---|---|---|
-| [bonsai/openMinyo](https://github.com/bonsai/openMinyo) | ハブ ― 計画・設計・登録簿（この repo）。登録簿と共有契約の正本置き場 | docs/repo-map.json（登録簿＋契約の正本）、docs/（企画・設計ドキュメント群） |
+| [bonsai/openMinyo](https://github.com/bonsai/openMinyo) | ハブ ― 計画・設計・登録簿（この repo）。登録簿と共有契約の正本置き場 | docs/registry/repo-map.json（登録簿＋契約の正本）、docs/（企画・設計ドキュメント群） |
 | [bonsai/neo-minyo-land](https://github.com/bonsai/neo-minyo-land) | デプロイ特化 ― ツールと公開物の実働置き場 | docs/contents.md（モノレポ目録） |
 | [bonsai/kaidou-minyou](https://github.com/bonsai/kaidou-minyou) | 場所 ― 民謡スポットと街道ルートのデータ（データの正本）、音声ナビ | data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes） |
 | [bonsai/minyo-radar](https://github.com/bonsai/minyo-radar) | アプリ ― 民謡レーダー本体（公式）。レーダー表示のアプリ | 公式ページ https://bonsai.github.io/minyo-radar/ 、アプリはスポットデータを kaidou-minyou の data/*.json 参照 |

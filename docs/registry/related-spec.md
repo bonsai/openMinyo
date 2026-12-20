@@ -1,6 +1,6 @@
 # RELATED.md / related.json 仕様 ― repo 間接続の標準形
 
-> エコシステムの各 repo が置く「つながりの宣言ファイル」の仕様。正本の登録簿は bonsai/openMinyo の docs/repo-map.json。本書は各repoがそれを参照するための形を定める。
+> エコシステムの各 repo が置く「つながりの宣言ファイル」の仕様。正本の登録簿は bonsai/openMinyo の docs/registry/repo-map.json。本書は各repoがそれを参照するための形を定める。
 > 更新：2026-12-08
 
 ## 原則
@@ -17,7 +17,7 @@
   "version": 1,
   "repo": "bonsai/<repo名>",
   "hub": "bonsai/openMinyo",
-  "hub_map": "https://github.com/bonsai/openMinyo/blob/main/docs/repo-map.json",
+  "hub_map": "https://github.com/bonsai/openMinyo/blob/main/docs/registry/repo-map.json",
   "role": "repo-map の role 行と同じ1行",
   "canon": [
     "このrepoが正本を持つものごと（例: bone/<曲スラッグ>/poses.json）"
@@ -47,7 +47,7 @@
 ```markdown
 # RELATED ― <repo名>
 
-ハブ: bonsai/openMinyo（登録簿: docs/repo-map.json）
+ハブ: bonsai/openMinyo（登録簿: docs/registry/repo-map.json）
 役割: <role の1行>
 
 ## このrepoの正本
@@ -70,7 +70,7 @@
   "version": 1,
   "repo": "bonsai/zenkoku-seiha",
   "hub": "bonsai/openMinyo",
-  "hub_map": "https://github.com/bonsai/openMinyo/blob/main/docs/repo-map.json",
+  "hub_map": "https://github.com/bonsai/openMinyo/blob/main/docs/registry/repo-map.json",
   "role": "曲と動き ― 県ごとの民謡プレイリスト・音源、紙の振付図から起こすボーンデータ",
   "canon": [
     "prefectures/<県スラッグ>/songs.json",
