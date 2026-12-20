@@ -522,11 +522,6 @@
    "project": null
   },
   {
-   "slug": "yokoutirisati",
-   "name": "ヨコウチリサーチ",
-   "project": null
-  },
-  {
    "slug": "yu-ding-zhang",
    "name": "予定帳",
    "project": null
@@ -677,7 +672,6 @@
   "yaoya",
   "yaoya-proposal",
   "yojijukugo-test",
-  "yokouchi-research",
   "ytshort",
   "ytshort-essay-series",
   "zenkoku-seiha"
