@@ -1,0 +1,72 @@
+---
+title: Open Minyo Issue Structure
+---
+flowchart TB
+  P75["#75 全体設計<br/>DATABASE × COLLECTION × UI/UX"]
+
+  subgraph DB["DATABASE：文化情報をつなぐ"]
+    I78["#78 地理データ<br/>曲・踊り・人・団体・場所"]
+    I71["#71 共通関係モデル<br/>relation / evidence / confidence"]
+    I74["#74 分散情報の接続レイヤー"]
+    I73["#73 47都道府県・1,919自治体調査"]
+  end
+
+  subgraph COL["COLLECTION：文化との関係を蓄積"]
+    I76["#76 コレクション設計<br/>聴く・見る・調べる・訪れる・踊る"]
+    I67["#67 レーダー × クエスト連携"]
+  end
+
+  subgraph UX["UI/UX：情報を行動に変える"]
+    I77["#77 CGM<br/>発見・記録・知識還元"]
+    I79["#79 GUIDE MODE<br/>歩く位置連動ガイド"]
+    I80["#80 GAME MODE<br/>移動せず地図探索"]
+    I81["#81 XR<br/>現在の風景に文化の古層"]
+  end
+
+  REVIEW["#86 第三者レビュー<br/>構想・Issue分割・PoC検証"]
+
+  P75 --> I78
+  P75 --> I76
+  P75 --> I77
+  P75 --> I79
+  P75 --> I80
+  P75 --> I81
+
+  I78 --> I79
+  I78 --> I80
+  I78 --> I81
+  I78 --> I76
+  I76 --> I79
+  I76 --> I80
+  I76 --> I77
+  I77 --> I78
+  I77 --> I76
+  I79 <--> I80
+  I79 --> I81
+
+  I71 -. 共通仕様 .-> I78
+  I71 -. 根拠・確度 .-> I74
+  I74 -. 外部情報接続 .-> I78
+  I73 -. 自治体データ .-> I74
+  I67 -. クエスト連携 .-> I76
+  I67 -. 既存体験 .-> I79
+  I67 -. 既存体験 .-> I80
+
+  P75 --> REVIEW
+  I76 -. review .-> REVIEW
+  I77 -. review .-> REVIEW
+  I78 -. review .-> REVIEW
+  I79 -. review .-> REVIEW
+  I80 -. review .-> REVIEW
+  I81 -. review .-> REVIEW
+
+  classDef parent fill:#17324d,color:#fff,stroke:#17324d
+  classDef db fill:#dbeafe,stroke:#2563eb,color:#172554
+  classDef col fill:#dcfce7,stroke:#16a34a,color:#14532d
+  classDef ux fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+  classDef review fill:#f3e8ff,stroke:#9333ea,color:#581c87
+  class P75 parent
+  class I78,I71,I74,I73 db
+  class I76,I67 col
+  class I77,I79,I80,I81 ux
+  class REVIEW review
