@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>民謡プロジェクト ダッシュボード</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0f4;--panel:#fff;--ink:#1b2333;--sub:#5b6577;--line:#d8dde8;--ai:#1d3a6e;--ai2:#2c55a0;--shu:#c73e2c;--amber:#b97a12;--green:#1e7a4f;--chip:#e8ecf4;--head:#16294f;--headink:#f2f5fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10141d;--panel:#1a2030;--ink:#e8ecf5;--sub:#9aa6bc;--line:#2c364c;--ai:#8fb0e8;--ai2:#a9c2ef;--shu:#ff7a63;--amber:#e0a83e;--green:#4cc38a;--chip:#242e44;--head:#0d1830;--headink:#eef2fa}}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"Zen Kaku Gothic New",system-ui,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+header{background:var(--head);color:var(--headink);padding:10px 14px 0}
+.hrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h1{font-family:"Shippori Mincho B1",serif;font-size:19px;letter-spacing:.04em}
+.hdate{font-size:12px;opacity:.75}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 12px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:8px 10px 7px;min-width:0}
+.stat b{font-family:"Shippori Mincho B1",serif;font-size:clamp(26px,6vw,40px);line-height:1;display:block}
+.stat span{font-size:11.5px;opacity:.85;display:block;margin-top:3px;line-height:1.35}
+.stat small{font-size:10.5px;opacity:.6;display:block;line-height:1.35}
+.stat.warn b{color:#ffb59d}.stat.amber b{color:#ffd27a}
+nav{display:flex;gap:6px;padding:8px 14px 0;background:var(--head)}
+nav button{flex:1;min-height:42px;border:0;border-radius:10px 10px 0 0;background:rgba(255,255,255,.12);color:var(--headink);font:inherit;font-weight:700;font-size:14px;cursor:pointer;padding:8px 2px}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+main{flex:1;min-height:0;position:relative}
+.panel{position:absolute;inset:0;overflow-y:auto;padding:12px 14px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;-webkit-overflow-scrolling:touch}
+.panel.on{display:block}
+.wrap{max-width:1080px;margin:0 auto}
+.note{font-size:12.5px;color:var(--sub);line-height:1.6;margin-bottom:10px}
+.note b{color:var(--shu)}
+.note a{color:var(--ai2);font-weight:700}
+h2{font-family:"Shippori Mincho B1",serif;font-size:16px;margin:14px 0 8px}
+h2:first-child{margin-top:0}
+.teams{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.team{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--ai2);border-radius:12px;padding:12px}
+.team:nth-child(2){border-top-color:var(--shu)}.team:nth-child(3){border-top-color:var(--green)}
+.team h3{font-size:15px;margin-bottom:2px}.team .sub{font-size:11.5px;color:var(--sub);margin-bottom:8px}
+.team ul{list-style:none;font-size:13px;line-height:1.75}
+.team li::before{content:"・";color:var(--sub)}
+.team .out{margin-top:8px;font-size:12px;background:var(--chip);border-radius:8px;padding:7px 9px;line-height:1.55}
+.repos3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.repo3{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.repo3 .rn{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:900;font-size:14px;word-break:break-all}
+.repo3 .rr{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--shu);margin-bottom:3px}
+.repo3:nth-child(2) .rr{color:var(--ai2)}.repo3:nth-child(3) .rr{color:var(--amber)}
+.repo3 p{font-size:12.5px;color:var(--sub);line-height:1.65;margin:6px 0}
+.repo3 .canon{font-size:12px;font-weight:900;background:var(--chip);border-radius:8px;padding:6px 9px}
+.repo3 .iss{font-size:12.5px;line-height:1.7;margin-top:8px}
+.repo3 a{color:var(--ai2);font-weight:700}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.role{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.role .r{font-size:11px;font-weight:900;letter-spacing:.08em;color:var(--ai2)}
+.role .n{font-weight:900;font-size:15px;margin:2px 0 4px}
+.role p{font-size:12.5px;color:var(--sub);line-height:1.6}
+.sprint{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.sprint ol{margin-left:20px;font-size:14px;line-height:1.9}
+.sprint .due{font-weight:900;color:var(--shu)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rules .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:13px;line-height:1.8}
+.rules ul{margin-left:18px}
+.controls{position:sticky;top:-12px;background:var(--bg);padding:12px 0 8px;z-index:2}
+.search{width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;font-size:15px;padding:10px 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chips button{min-height:38px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;font:inherit;font-size:13px;font-weight:700;padding:6px 13px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ai);border-color:var(--ai);color:#fff}
+@media(prefers-color-scheme:dark){.chips button[aria-pressed=true]{color:#0d1830}}
+.count{font-size:12.5px;color:var(--sub);margin:2px 0 8px}
+.list{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.rwrap{border-bottom:1px solid var(--line)}
+.rwrap:last-child{border-bottom:0}
+.row{display:flex;gap:9px;align-items:center;padding:9px 12px;font-size:13.5px;width:100%;background:none;border:0;color:var(--ink);font-family:inherit;text-align:left;cursor:pointer;min-height:46px}
+.score{text-align:right;min-width:56px}
+.score b{font-family:"Shippori Mincho B1",serif;font-size:18px;line-height:1}
+.score small{font-size:10px;color:var(--sub)}
+.s-core{color:var(--shu)}.s-peripheral{color:var(--ai2)}.s-other{color:var(--sub)}
+.sbar{height:4px;border-radius:2px;margin-top:4px;background:linear-gradient(to right,transparent calc(31.6% - .5px),var(--sub) 31.6%,transparent calc(31.6% + .5px)),var(--chip)}
+.sbar i{display:block;height:100%;border-radius:2px;background:currentColor}
+.chev{color:var(--sub);font-size:12px;transition:transform .15s}
+.row[aria-expanded=true] .chev{transform:rotate(90deg)}
+.why{padding:4px 14px 12px 44px;background:var(--chip);font-size:13px}
+.why ul{list-style:none}
+.why li{display:flex;gap:10px;padding:2.5px 0;line-height:1.5}
+.why .pts{font-weight:900;min-width:44px;text-align:right;font-variant-numeric:tabular-nums}
+.why .tot{font-weight:900;margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+.why .lay{margin-top:6px;font-size:12px;color:var(--sub)}
+.why .lay span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-right:5px;font-weight:700;color:var(--ink)}
+.sortrow{display:flex;gap:6px;align-items:center;margin-top:8px;font-size:12.5px;color:var(--sub)}
+.sortrow button{min-height:34px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;font:inherit;font-size:12.5px;font-weight:700;padding:4px 12px;cursor:pointer}
+.sortrow button[aria-pressed=true]{background:var(--ai);border-color:var(--ai);color:#fff}
+@media(prefers-color-scheme:dark){.sortrow button[aria-pressed=true]{color:#0d1830}}
+.formula{background:var(--head);color:var(--headink);border-radius:12px;padding:14px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;line-height:1.9;overflow-wrap:anywhere}
+.scale{display:flex;border-radius:8px;overflow:hidden;margin:10px 0 4px;font-size:12.5px;font-weight:900;color:#fff;text-align:center}
+.scale div{flex:1;padding:8px 4px;line-height:1.45}
+.scale .sc-o{background:#7c8698}.scale .sc-p{background:var(--ai2)}.scale .sc-c{background:var(--shu)}
+@media(prefers-color-scheme:dark){.scale .sc-p{color:#0d1830}.scale .sc-c{color:#2a0d07}}
+.scale small{display:block;font-weight:700;opacity:.85}
+.weights{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.wrow{display:grid;grid-template-columns:76px 250px 1fr;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);align-items:baseline}
+.wrow:last-child{border-bottom:0}
+.wrow .wp{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:17px;color:var(--shu);white-space:nowrap}
+.wrow .wt{font-weight:900;font-size:13.5px;line-height:1.55}
+.wrow .wr{font-size:13px;color:var(--sub);line-height:1.65}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.diff .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:13px;line-height:1.75}
+.diff ul{margin-left:18px}
+.diff .up{color:var(--green);font-weight:900}.diff .dn{color:var(--shu);font-weight:900}
+.limits{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:13.5px;line-height:1.8}
+.limits ul{margin-left:18px}
+.st-warn{background:var(--amber)}
+.row .nm{font-weight:900;word-break:break-all}
+.row .ds{color:var(--sub);font-size:12.5px;flex:1;min-width:120px;line-height:1.45}
+.row .mt{color:var(--sub);font-size:11.5px;white-space:nowrap;text-align:right}
+.badge{font-size:10.5px;font-weight:900;border-radius:5px;padding:2px 6px;white-space:nowrap;color:#fff}
+.b-core{background:var(--shu)}.b-peripheral{background:var(--ai2)}.b-other{background:#7c8698}
+@media(prefers-color-scheme:dark){.b-core{color:#2a0d07}.b-peripheral{color:#0d1830}}
+.empty{padding:22px;text-align:center;color:var(--sub);font-size:13.5px}
+.bar{display:flex;height:26px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:900;color:#fff;margin-bottom:6px}
+.bar div{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap}
+.bar .m{background:var(--green);flex:51}.bar .o{background:var(--amber);flex:94}
+.cols{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;align-items:start}
+.colbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.colbox h3{font-size:14px;margin-bottom:8px}
+.names{list-style:none;font-size:13px;line-height:1.5;columns:2;column-gap:16px}
+.names li{break-inside:avoid;padding:2.5px 0;word-break:break-all}
+.cols .colbox:first-child .names{columns:1}
+.msum{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.msum span{background:var(--chip);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+table{width:100%;table-layout:fixed;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.5px}
+th:nth-child(1),td:nth-child(1){width:34%}th:nth-child(2),td:nth-child(2){width:44%}th:nth-child(3),td:nth-child(3){width:22%}
+td{word-break:break-word}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+th{font-size:11.5px;color:var(--sub);letter-spacing:.06em}
+tr:last-child td{border-bottom:0}
+.st{font-size:11px;font-weight:900;border-radius:5px;padding:2.5px 7px;display:inline-block;line-height:1.45;color:#fff;background:#7c8698}
+.st-ok{background:var(--green)}.st-plan{background:var(--ai2)}.st-no{background:var(--shu)}
+@media(prefers-color-scheme:dark){.st{color:#10141d}}
+.src{font-size:11.5px;color:var(--sub);margin-top:14px;line-height:1.7}
+
+.sdstats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:10px}
+.sdstat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.sdstat b{font-family:"Shippori Mincho B1",serif;font-size:30px;line-height:1;display:block}
+.sdstat span{font-size:11.5px;color:var(--sub);display:block;margin-top:4px;line-height:1.4}
+.sdstat.hl{border-top:4px solid var(--green)}.sdstat.warn2{border-top:4px solid var(--amber)}.sdstat.warn3{border-top:4px solid var(--shu)}
+.venn{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.venn .vrow{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:12.5px}
+.venn .vlab{min-width:118px;font-weight:900}
+.venn .vbar{flex:1;display:flex;height:24px;border-radius:7px;overflow:hidden;color:#fff;font-weight:900;font-size:12px}
+.venn .vbar div{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;padding:0 4px}
+.venn .vb{background:var(--green);min-width:58px}.venn .vs{background:var(--amber)}.venn .vp{background:var(--ai2)}
+@media(prefers-color-scheme:dark){.venn .vp{color:#0d1830}.venn .vb{color:#07231a}.venn .vs{color:#2a1c02}}
+.zones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:4px}
+.zone{border-radius:12px;padding:12px 14px;border:1.5px solid var(--line);background:var(--panel)}
+.zone.vm{border-color:var(--green)}.zone.ext{border-style:dashed}
+.zone h3{font-size:14.5px;margin-bottom:6px}
+.zone ul{list-style:none;font-size:13px;line-height:1.85}
+.zone .zn{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:17px}
+.zone p{font-size:12.5px;color:var(--sub);line-height:1.6;margin-top:6px}
+.sdgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;list-style:none}
+.sdgrid li{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-size:13px;line-height:1.45;min-width:0}
+.sdgrid .sn{font-weight:900;word-break:break-word}
+.sdgrid .ss{color:var(--sub);font-size:11.5px;word-break:break-all;display:block}
+.sdgrid li.r-core{border-left:5px solid var(--shu)}
+.sdgrid li.r-peripheral{border-left:5px solid var(--ai2)}
+.sdgrid li.r-other{border-left:5px solid #7c8698}
+.sdgrid .arr{color:var(--green);font-weight:900}
+.legend{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 2px}
+.recent{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.recent ol{margin-left:20px;font-size:13.5px;line-height:1.9;word-break:break-all}
+.recent .rd{color:var(--sub);font-size:12px}
+@media(max-width:680px){
+ .sdstats{grid-template-columns:repeat(3,1fr)}.zones{grid-template-columns:1fr}.venn .vlab{min-width:86px}
+ .stats{grid-template-columns:repeat(4,1fr);gap:5px;margin:8px 0 10px}
+ .stat{padding:6px 7px}.stat b{font-size:24px}.stat span{font-size:10px}.stat small{display:none}
+ header{padding:8px 10px 0}nav{padding:6px 10px 0}.panel{padding:10px 10px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ .teams,.roles,.rules,.cols,.diff,.repos3{grid-template-columns:1fr}
+ .wrow{grid-template-columns:60px 1fr}.wrow .wr{grid-column:2}
+ .why{padding-left:14px}
+ nav button{font-size:11.5px;white-space:nowrap;padding:8px 1px}
+ .names{columns:2}.cols .colbox:first-child .names{columns:2}
+ .row{flex-wrap:wrap}.row .mt{margin-left:auto}
+ h1{font-size:17px}
+}
+@media print{
+ @page{size:A4;margin:12mm}
+ body{height:auto;overflow:visible;background:#fff;color:#111}
+ header{background:#fff;color:#111;padding:0}
+ .stat{border-color:#bbb;background:#fff}.stat.warn b,.stat.amber b{color:#111}
+ nav,.controls,.sortrow{display:none!important}
+ main{position:static}
+ .panel{position:static;display:block;overflow:visible;padding:10px 0;page-break-before:always}
+ .panel:first-child{page-break-before:auto}
+ .panel::before{content:attr(data-title);font-family:"Shippori Mincho B1",serif;font-size:17px;font-weight:800;display:block;margin-bottom:8px}
+ .list,.team,.role,.sprint,.rules .box,.colbox,table{border-color:#bbb}
+ .row{padding:4px 8px;font-size:11px;min-height:0}
+ .chev{display:none}
+ .why{display:none;padding:2px 8px 6px 30px;font-size:11px;background:#fff}
+ .rwrap.rel .why{display:block}
+ .badge,.bar,.scale,.sbar{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .weights,.formula,.diff .box,.limits{border-color:#bbb}
+ .wrow{break-inside:avoid}
+ .names{font-size:11px;columns:3}
+}
+</style></head><body>
+<header>
+ <div class="hrow"><h1>民謡プロジェクト 一覧</h1><span class="hdate">更新 2026-12-20夜 ／ openMinyo最新コミット（旅双六・公開URL稼働）を反映</span></div>
+ <div class="stats">
+  <div class="stat"><b>300</b><span>repo調査数（上限到達）</span><small>公開repoだけで1,190件。総数は1,000件超・未確定</small></div>
+  <div class="stat warn"><b>35</b><span>民謡関連 repo</span><small>コア25 ＋ 周辺10（数式で再評価・調査300件の中）</small></div>
+  <div class="stat amber"><b>94</b><span>ローカルのみ project</span><small>ローカル145件中、同名repoが調査範囲に無い</small></div>
+  <div class="stat warn"><b>8</b><span>未依頼メンバー</span><small>候補17名中。確定は3名だけ、発表担当は依頼状況未確認</small></div>
+ </div>
+</header>
+<nav role="tablist" aria-label="表示切替">
+ <button role="tab" aria-selected="true" data-tab="taisei">体制</button>
+ <button role="tab" aria-selected="false" data-tab="repos">repo一覧</button>
+ <button role="tab" aria-selected="false" data-tab="projects">project対応</button>
+ <button role="tab" aria-selected="false" data-tab="members">メンバー</button>
+ <button role="tab" aria-selected="false" data-tab="formula">数式・根拠</button>
+ <button role="tab" aria-selected="false" data-tab="spacediff">Space diff</button>
+</nav>
+<main>
+<section class="panel on" id="p-taisei" data-title="体制（スクラム＋SWARM）"><div class="wrap">
+ <p class="note">芯は<b>3つの疎結合＝3チーム</b>。人は少なく、エージェント群（SWARM）が実働。人間は判断と現場だけ。中央（任意団体オープンミンヨウ）は名前と定義だけ持ち、進捗管理は <b>bonsai/openMinyo</b> の Issue とカンバン。結合は契約（JSON・自治体コード・曲ID）だけ、チーム間は Issue で渡す。実装は<b>本人とAI（SWARM）</b>で担い、<b>外部の実装担当者は置かない</b>。</p>
+ <div class="teams">
+  <div class="team"><h3>1. 入口チーム</h3><div class="sub">体験 ― 民謡8入口</div>
+   <ul><li>読む（ジン）</li><li>貼る（スタンプ）</li><li>聞く（ポッドキャスト）</li><li>集める（クエスト）</li><li>探す（レーダー）</li><li>見る（サイケ／踊りの棋譜）</li><li>話す（和田の井戸）</li><li>選ぶ（名曲じゃんけん）</li></ul>
+   <div class="out">成果物：触れる入口そのもの。中身は変えず入口に糖衣をつける。</div></div>
+  <div class="team"><h3>2. データ基盤チーム</h3><div class="sub">公開・流通</div>
+   <ul><li>民謡通信簿（自治体）</li><li>曲DB（2,500曲目標）</li><li>ネオ民謡マップ</li><li>レーダー仕様（30km・filter）</li></ul>
+   <div class="out">成果物：JSON契約。正本は1つずつ、JSONで流通させる。</div></div>
+  <div class="team"><h3>3. 担い手チーム</h3><div class="sub">参加・継承</div>
+   <ul><li>ミンヨウクエスト（旅双六モード追加）</li><li>踊りの棋譜（盆ボーン）</li><li>担い手募集掲示板</li></ul>
+   <div class="out">階段：知ろう → 教えてもらう → お手伝いしよう</div></div>
+ </div>
+ <h2>openMinyo 最新コミット（2026-12-20）</h2>
+ <p class="note">デモが<b>公開URLで稼働中</b>：<a href="https://openminyo-udc2026.pages.dev" target="_blank" rel="noopener">openminyo-udc2026.pages.dev</a>。openMinyo の最終更新は <b>2026-12-20</b>（repo一覧タブにも反映）。</p>
+ <div class="recent"><ol>
+  <li><b>efd2139</b> 旅双六モード追加 ― GPS不要・審査員デモ用。マスは一里塚・宿場・石碑・祭り、8里32km</li>
+  <li><b>72fd404</b> 企画書に公開URL反映 ― openminyo-udc2026.pages.dev 稼働中</li>
+  <li><b>3720a51</b> UDC2026デモ動作 ― 石碑で出会う → 深度4層（#19・#50）</li>
+  <li><b>6d7523a</b> 個人名は出さない決定</li>
+  <li><b>6517c9f</b> 企画書最終稿（12/21）</li>
+ </ol></div>
+ <h2>3リポジトリ連携（正本の分担）</h2>
+ <p class="note">企画の主体はあくまで<b>オープンミンヨウ</b>。研究とUDC分析は、それぞれ別の正本を持ちながら企画を支える。<b>データの二重管理はしない。</b>openMinyo側はデモ実装・公開まで進んだ。3リポジトリ間の連携そのものはIssue作成までで、連携のためのファイル変更・実装はこれから。</p>
+ <div class="repos3">
+  <div class="repo3"><div class="rr">① 団体・企画の主体</div><div class="rn">bonsai/openMinyo</div>
+   <p>任意団体オープンミンヨウ。理念、活動方針、企画を保有し、実施を判断する。</p>
+   <div class="canon">企画と活動の正本</div>
+   <div class="iss">状態：最終更新 <b>2026-12-20</b>／公開URL <a href="https://openminyo-udc2026.pages.dev" target="_blank" rel="noopener">openminyo-udc2026.pages.dev</a> 稼働中／デモ動作（石碑で出会う→深度4層、旅双六モード追加）<br>
+   連携Issue：#45（研究連携）／<a href="https://github.com/bonsai/openMinyo/issues/46?utm_source=chatgpt.com" target="_blank" rel="noopener">#46 udc-analysisを外部環境分析として接続</a></div></div>
+  <div class="repo3"><div class="rr">② 学術・文献の研究基盤</div><div class="rn">bonsai/minyo-paper-survey</div>
+   <p>民謡・盆踊りの論文、書籍、研究成果、理論的な裏付け。</p>
+   <div class="canon">研究データの正本</div>
+   <div class="iss">連携Issue：#5（既存の研究連携）</div></div>
+  <div class="repo3"><div class="rr">③ UDCの外部環境分析</div><div class="rn">bonsai/udc-analysis</div>
+   <p>過去の受賞作、審査傾向、評価の力学を分析する。</p>
+   <div class="canon">受賞作DB・分析結果の正本</div>
+   <div class="iss">連携Issue：<a href="https://github.com/bonsai/udc-analysis/issues/3?utm_source=chatgpt.com" target="_blank" rel="noopener">#3 openMinyoとの接続宣言</a></div></div>
+ </div>
+ <h2>役割</h2>
+ <div class="roles">
+  <div class="role"><div class="r">プロダクトオーナー</div><div class="n">どろちゃん（本人）</div><p>優先順位の最終判断、現場（自治体・祭り・人）</p></div>
+  <div class="role"><div class="r">スクラムマスター</div><div class="n">Muse（メイン）</div><p>整理・提案・進捗管理・報告。実装は抱え込まない</p></div>
+  <div class="role"><div class="r">SWARM（AI実働）</div><div class="n">サブエージェント群＋Codex / Gemini / Claude</div><p>調査・実装・文書・検証を並列実行。実装は本人とAIのみで、外部の実装担当者は置かない</p></div>
+  <div class="role"><div class="r">現場パートナー</div><div class="n">サブちゃん、竹村千夏（発表担当）</div><p>紹介・現場情報。発表担当は竹村千夏（依頼状況は未確認、メンバー欄参照）</p></div>
+  <div class="role"><div class="r">監修者</div><div class="n">和田の井戸／AGORAの2名（協力希望）</div><p>学術・資料面の監修。名前貸しから入り、節目（企画書確定・提出・発表前）に確認を依頼する。実働・地域調査は求めない。個人特定は未確認</p></div>
+ </div>
+ <h2>直近スプリント（〜2026-12-27 UDC締切）</h2>
+ <div class="sprint"><ol>
+  <li>UDC本応募の完成・提出 <span class="due">12/27 23:59</span>（主役は通信簿＋レーダーの一組）。デモは公開URL稼働中・旅双六モード追加済み、企画書は最終稿（12/21）をコミット済み</li>
+  <li>ヒアリング回答回収（<span class="due">12/25期限</span>）と通信簿DB反映</li>
+  <li>テーマ選択の判断（openMinyo #24）：教育・政治で重点優遇を狙うか、生活・文化・地域アーカイブでいくか。交通は主題にしない</li>
+  <li>核の言語化：古代と外部に開くツール（#25）／小説風謎解きとクイズと選択して進む民踊レーダー（#26）。企画書最終稿（12/21）に反映しコミット済み（6517c9f）。個人名は出さない決定（6d7523a）</li>
+  <li>3リポジトリ連携（openMinyo #45・#46／minyo-paper-survey #5／udc-analysis #3）はIssue作成まで。連携のためのファイル変更・実装はこれから（openMinyo単体のデモ実装・公開は完了）</li>
+ </ol></div>
+ <h2>運用</h2>
+ <div class="rules">
+  <div class="box"><b>1週間スプリント</b><ul>
+   <li>月曜：計画。Museが3チーム分の候補を提案、本人が最大3つ選ぶ</li>
+   <li>毎朝：デイリー報告（交換日記＋朝リマインダーに統合）。詰まりだけ上げる</li>
+   <li>金曜：レビュー。動くもの・数字（曲数・自治体数・回答数）で確認</li>
+   <li>随時：レトロはメモ1行。ルール変更は wiki / memory に書き戻す</li></ul></div>
+  <div class="box"><b>SWARMの回し方</b><ul>
+   <li>タスクは Ticket 単位（発券→担当→提案→判断→閉じる）</li>
+   <li>並列に投げ、結果は検証してから報告（未検証を完了と言わない）</li>
+   <li>push は本人が言ったときだけ。承認カードは一括で</li>
+   <li>担当分け：Muse＝整理・指揮、Codex＝実装主力、Gemini＝設計・長文、Claude＝重いレビュー</li>
+   <li>実装は本人とAIのみ。外部の実装担当者は置かない（2026-12-20 本人明言）</li></ul></div>
+ </div>
+ <p class="src">出典：scrum-swarm-2026-12-20.md／three-loose-couplings.md（2026-12-19〜20 本人確認）。監修者枠・実装体制（本人とAI）・発表担当は2026-12-20 本人明言。3リポジトリ連携とIssue #45・#46／#5／#3 は2026-12-20 共有分。openMinyo最新コミット（efd2139／72fd404／3720a51／6d7523a／6517c9f）と公開URL稼働は2026-12-20夜 反映。</p>
+</div></section>
+
+<section class="panel" id="p-repos" data-title="repo一覧（調査300件）"><div class="wrap">
+ <p class="note">調査は <b>gh repo list 上限300件</b>まで。アカウント公開repoは1,190件あり、<b>総数は1,000件超・上限到達のため未確定</b>。ここに無いrepoが存在しないとは言えない。分類は<b>関連度スコア</b>（数式・根拠タブ）で再評価済み：<b>60点以上＝コア、30〜59点＝周辺、30点未満＝その他</b>。各行をタップすると点数の内訳（根拠）が開く。説明が空のものは「説明なし（不明）」と表示。</p>
+ <div class="controls">
+  <input class="search" id="repo-q" type="search" placeholder="repo名・説明・言語で検索" aria-label="repo検索">
+  <div class="chips" id="repo-chips">
+   <button data-cls="all" aria-pressed="true">すべて 300</button>
+   <button data-cls="core" aria-pressed="false">民謡コア 25</button>
+   <button data-cls="peripheral" aria-pressed="false">民謡周辺 10</button>
+   <button data-cls="other" aria-pressed="false">その他 265</button>
+   <button data-cls="public" aria-pressed="false">公開のみ 42</button>
+  </div>
+  <div class="sortrow">並び
+   <button data-sort="score" aria-pressed="true">スコア順</button>
+   <button data-sort="date" aria-pressed="false">更新日順</button>
+  </div>
+ </div>
+ <div class="count" id="repo-count"></div>
+ <div class="list" id="repo-list"></div>
+</div></section>
+
+<section class="panel" id="p-projects" data-title="project対応（ローカル145件）"><div class="wrap">
+ <p class="note">ローカル project <b>145件</b>のうち、同名repoが調査300件の中にあったのは <b>51件</b>、無かったのが <b>94件</b>。ただし調査は上限300件で打ち切りのため、「ローカルのみ」は<b>repoが無いことの証明にはならない</b>（300件の外にある可能性＝不明）。同名でも中身が同じとは限らない。</p>
+ <div class="bar"><div class="m">同名repoあり 51</div><div class="o">ローカルのみ（調査範囲に無し）94</div></div>
+ <div class="controls"><input class="search" id="proj-q" type="search" placeholder="project名で検索" aria-label="project検索"></div>
+ <div class="count" id="proj-count"></div>
+ <div class="cols">
+  <div class="colbox"><h3>同名repoあり（51）</h3><ul class="names" id="matched-list"></ul></div>
+  <div class="colbox"><h3>ローカルのみ（94）― 要確認</h3><ul class="names" id="only-list"></ul></div>
+ </div>
+</div></section>
+
+<section class="panel" id="p-members" data-title="メンバー（候補17名＋監修者枠）"><div class="wrap">
+ <p class="note">確定しているのは<b>3名だけ</b>。<b>未依頼が8名</b>いて、ここが体制の一番の詰まり。発表担当は<b>竹村千夏</b>だが<b>依頼状況は未確認</b>。監修者枠は和田の井戸／AGORAの2名（協力希望・個人特定未確認）で、監修のみ・地域調査担当ではない。状態が「候補」「未接触」の人はメンバーではなく候補・参照先。依頼済みかどうか不明なものは不明のまま書く。</p>
+ <div class="msum"><span>確定 3</span><span>予定 1</span><span>発表担当 1（依頼状況未確認）</span><span>未依頼 8</span><span>候補・未接触 4</span><span>監修者枠 2名（協力希望）</span></div>
+ <table><thead><tr><th>名前（仕事表記）</th><th>役割</th><th>状態</th></tr></thead><tbody id="member-body"></tbody></table>
+ <p class="src">出典：調査データ data.json（2026-12-20夜）。発表担当・監修者枠は2026-12-20 本人明言（依頼状況・個人特定は未確認のまま明記）。連絡先などの私的情報は載せていない。</p>
+</div></section>
+
+<section class="panel" id="p-formula" data-title="関連度スコア 数式と根拠"><div class="wrap">
+ <p class="note">前回の分類（コア27／周辺23）は感覚寄りでざっくりしすぎていたため、<b>シグナル×重みの数式</b>で300件すべてを再評価した。結果は<b>コア25／周辺10／その他265</b>。100点満点ではなく、最高は openMinyo の190点。各repoの内訳は repo一覧タブの行をタップすると見える。</p>
+ <div class="formula">score ＝ Σ（名前シグナル）＋ Σ（説明シグナル）＋ 疎結合対応 ＋ 更新鮮度 ＋ ローカル対応 ＋ 正本明記</div>
+ <div class="scale">
+  <div class="sc-o">その他<small>30点未満 ／ 265件</small></div>
+  <div class="sc-p">周辺<small>30〜59点 ／ 10件</small></div>
+  <div class="sc-c">コア<small>60点以上 ／ 25件</small></div>
+ </div>
+ <p class="note">閾値の根拠：<b>コア60</b>は「強いシグナル40＋裏付け20」または「中シグナル複数＋活動」で届く水準で、名前だけ・活動だけでは届かない。<b>周辺30</b>は「中シグナル15〜20＋活動10〜15」で届く水準で、活動だけ（最大25）では届かない＝最近触っただけのrepoを周辺にしない。</p>
+ <h2>各項の重みと根拠</h2>
+ <div class="weights">
+  <div class="wrow"><div class="wp">+40</div><div class="wt">名前に民謡（minyo / min-yoh / 民謡）</div><div class="wr">名前は作者の自己申告で最も強いシグナル。単独ではコア（60）に届かず、裏付け1つでコアになる重み。</div></div>
+  <div class="wrow"><div class="wp">+40</div><div class="wt">民謡プロジェクト固有名（openMinyo / azemichi / takarabune 等）</div><div class="wr">固有名は民謡プロジェクトであることの自己申告。名前に民謡も含めば合算される（openMinyo は両方で+80）。</div></div>
+  <div class="wrow"><div class="wp">+35</div><div class="wt">名前に音頭／盆踊り</div><div class="wr">民謡の中心ジャンルだが一般語でもあるため、民謡より少し低く。</div></div>
+  <div class="wrow"><div class="wp">+30</div><div class="wt">説明に民謡語彙</div><div class="wr">説明は名前より更新されにくく、空欄も多い（300件中240件が説明なし）。名前と揃えばコア確定。</div></div>
+  <div class="wrow"><div class="wp">+20</div><div class="wt">名前に入口／担い手の道具名（zine / stamp / quest / radar / 通信簿 等）</div><div class="wr">民謡8入口・担い手の道具だが、他分野でも使う一般語。単独では周辺（30）にも届かない。</div></div>
+  <div class="wrow"><div class="wp">+15</div><div class="wt">名前に対象地域（和歌山／奈良／海南／紀州 等）</div><div class="wr">活動圏ではあるが、民謡以外も含む。</div></div>
+  <div class="wrow"><div class="wp">+15</div><div class="wt">名前に音楽・民俗文化系（music / suno / kagura / showa 等）</div><div class="wr">周辺の候補。活動シグナルと合わさって周辺入りする。</div></div>
+  <div class="wrow"><div class="wp">各+15</div><div class="wt">説明に入口／担い手語彙・データ基盤語彙</div><div class="wr">3つの疎結合（入口／データ基盤／担い手）のどこに効くかを示す。</div></div>
+  <div class="wrow"><div class="wp">+10〜20</div><div class="wt">疎結合対応（入口／データ基盤／担い手）</div><div class="wr">1層+10、最大+20。橋渡しrepo（クエスト・レーダー）を評価する。ただし上限を置き、語彙の多さだけでコア化させない。</div></div>
+  <div class="wrow"><div class="wp">+15/+8/−10</div><div class="wt">更新鮮度（直近30日／90日／1年以上未更新）</div><div class="wr">「今動いているか」。関連度そのものではないので重みは中程度。</div></div>
+  <div class="wrow"><div class="wp">+10</div><div class="wt">ローカルproject対応あり</div><div class="wr">VM側に同名projectがあり、作業実体がある証拠。</div></div>
+  <div class="wrow"><div class="wp">+40</div><div class="wt">正本文書に構成要素として明記</div><div class="wr">名前・説明が不透明な正本（47・1919・dororo-project 等）を救う。出典は open-minyo.md／three-loose-couplings.md／MEMORY.md。対象リストは実装（score.py）の REGISTRY に明示し、追加は文書根拠がある場合のみ。</div></div>
+ </div>
+ <h2>前回分類との差分</h2>
+ <div class="diff">
+  <div class="box"><span class="up">昇格（周辺→コア）2件</span><ul>
+   <li><b>wakayama-subcul-radar</b>（85）：地域名＋radar＋説明＋直近更新＋ローカル対応が揃った</li>
+   <li><b>voice-genre-clusters</b>（65）：正本文書明記＋直近更新＋ローカル対応</li></ul></div>
+  <div class="box"><span class="dn">降格（コア→周辺）3件</span><ul>
+   <li><b>47</b>（58）：正本明記はあるが名前・説明シグナルなし。境界事例で、通信簿の母艦なので実質コア。説明欄を書けば+30で即コア</li>
+   <li><b>minyo-go</b>（48）：名前だけが根拠。説明・ローカル対応なし</li>
+   <li><b>dororo-project</b>（48）：正本明記のみ。UDCチームrepoだが説明が空欄。説明を書けばコア</li></ul></div>
+  <div class="box"><span class="dn">降格（コア→その他）1件</span><ul>
+   <li><b>bon-go</b>（8）：名前の bon は盆と判定していない（一般名詞の可能性）。盆踊り系なら説明欄で救える</li></ul></div>
+  <div class="box"><span class="dn">降格（周辺→その他）14件</span><ul>
+   <li>活動シグナルのみ（各25）：storage-ledger、sd-production、ozawa-sources、paper-search、psyche-effect</li>
+   <li>文化系の名前のみで活動が弱い（各23）：jazz-men、suno、songwriting-skill、music-tag-skill、kagura</li>
+   <li>hobo-weekly-subchan（18）、wiki・workspace・delegatable-agents（各8）</li></ul></div>
+ </div>
+ <h2>限界</h2>
+ <div class="limits"><ul>
+  <li>説明欄が空のrepoが多いため、判定は名前と正本明記に寄る。説明欄を書くことが最も効く改善。</li>
+  <li>README／Issue本文の言及は未使用（300件の取得コストのため）。境界事例だけ個別確認する運用が現実的。</li>
+  <li>調査は300件まで。アカウント総数は1,000件超で、未調査repoにコアが眠っている可能性は残る。</li>
+ </ul></div>
+ <p class="src">出典：relevance-formula.md／score.py／repos-scored.json（2026-12-20 再評価）。</p>
+</div></section>
+
+<section class="panel" id="p-spacediff" data-title="Space diff（VM内 Space 108 ／ project 147）"><div class="wrap">
+ <p class="note">VM内にある<b>Space 108件</b>と<b>project 147件</b>の対応diff（調査 2026-12-20）。両方あるのは<b>14件だけ</b>で、Spaceのみ94件・projectのみ133件と、ほとんどが片側だけに存在する。対応付けは調査データの判定によるもので、同名でなくても対応ありと判定された組を含む（例：azemichi-editor ↔ azemichi）。判定漏れの可能性は残る。</p>
+ <div class="sdstats">
+  <div class="sdstat"><b>108</b><span>Space 総数（VM内）</span></div>
+  <div class="sdstat"><b>147</b><span>project 総数（VM内）</span></div>
+  <div class="sdstat hl"><b>14</b><span>両方あり（対応あり）</span></div>
+  <div class="sdstat warn2"><b>94</b><span>Spaceのみ（対応projectなし）</span></div>
+  <div class="sdstat warn3"><b>133</b><span>projectのみ（対応Spaceなし）</span></div>
+ </div>
+ <div class="venn" aria-label="対応の割合">
+  <div class="vrow"><span class="vlab">Space 108</span><div class="vbar"><div class="vb" style="flex:14">両方 14</div><div class="vs" style="flex:94">Spaceのみ 94</div></div></div>
+  <div class="vrow"><span class="vlab">project 147</span><div class="vbar"><div class="vb" style="flex:14">両方 14</div><div class="vp" style="flex:133">projectのみ 133</div></div></div>
+ </div>
+ <h2>置き場の切り分け：VM内と外部ドライブ</h2>
+ <div class="zones">
+  <div class="zone vm"><h3>VM内（このdiffの対象）</h3>
+   <ul><li>Space <span class="zn">108</span> 件</li><li>project <span class="zn">147</span> 件</li><li>両方あり <span class="zn">14</span> ／ Spaceのみ 94 ／ projectのみ 133</li></ul>
+   <p>このタブの件数はすべてVM内のもの。Spaceは確認・表示用、projectは作業実体という役割分担に対して、対応が付いているのは14組だけ。</p></div>
+  <div class="zone ext"><h3>外部ドライブ（このdiffの対象外）</h3>
+   <ul><li><b>Box</b> ― 外部ドライブ</li><li><b>GitHub</b> ― 外部ドライブ（repo・Issue。調査300件は「repo一覧」タブ）</li><li><b>Dropbox</b> ― 外部ドライブ</li></ul>
+   <p>Box・GitHub・Dropboxはすべて外部ドライブとして扱い、VM内のSpace／project件数には含めない。外部ドライブ側の件数はこのタブでは未集計。</p></div>
+ </div>
+ <h2>民謡関連度（Space 108件の内訳）</h2>
+ <p class="note">コア<b>15</b>（民謡そのものが主題）／周辺<b>23</b>（サブちゃん・地域・ジン／スタンプ等の隣接題材）／その他<b>70</b>。名前と題材からの目安分類で、下のリストでは左の色帯とバッジで示す。</p>
+ <div class="legend"><span class="badge b-core">コア 15</span><span class="badge b-peripheral">周辺 23</span><span class="badge b-other">その他 70</span></div>
+ <div class="controls">
+  <input class="search" id="sd-q" type="search" placeholder="Space名・slug・project名で検索" aria-label="Space diff検索">
+  <div class="chips" id="sd-chips">
+   <button data-cat="all" aria-pressed="true">すべて</button>
+   <button data-cat="both" aria-pressed="false">両方あり 14</button>
+   <button data-cat="spaceOnly" aria-pressed="false">Spaceのみ 94</button>
+   <button data-cat="projectOnly" aria-pressed="false">projectのみ 133</button>
+   <button data-cat="core" aria-pressed="false">民謡コア 15</button>
+   <button data-cat="peripheral" aria-pressed="false">民謡周辺 23</button>
+  </div>
+ </div>
+ <div class="count" id="sd-count"></div>
+ <div id="sd-both-wrap"><h2>両方あり（14）― Space ↔ project</h2><ul class="sdgrid" id="sd-both"></ul></div>
+ <div id="sd-space-wrap"><h2>Spaceのみ（94）― 対応projectなし</h2><ul class="sdgrid" id="sd-space"></ul></div>
+ <div id="sd-proj-wrap"><h2>projectのみ（133）― 対応Spaceなし</h2><ul class="sdgrid" id="sd-proj"></ul></div>
+ <h2>最新Space（既知の最近分）</h2>
+ <div class="recent"><ol id="sd-recent"></ol>
+ <p class="note" style="margin:8px 0 0">Space一覧の取得元（artifact.list）は slug／name／placement のみを返し、<b>更新日時・共有状態は取得できない</b>。そのため全108件の最新順は作れず、ここは既知の最近作成分だけを別記したもの。日付が書かれていないものは作成日不明。</p></div>
+ <p class="src">出典：space-diff.json（2026-12-20 調査）。私的情報は載せていない。再共有・公開はしていない。</p>
+</div></section>
+</main>
+<script>
+var DATA={"repos":[["wiki","other",1,"HTML","2026-11-11","second brain",8,["+8 直近90日更新"],[]],["furipe-crx","other",0,"HTML","2026-11-07","",8,["+8 直近90日更新"],[]],["minyo-paper-survey","core",1,"Python","2026-12-18","",105,["+40 名前に民謡","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["openMinyo","core",1,"HTML","2026-12-20","オープン民謡 ― 民謡の歌と踊りのオープンデータ基盤（ハブ repo）",190,["+40 名前に民謡","+40 民謡プロジェクト固有名","+30 説明に民謡語彙","+15 説明にデータ基盤語彙","+10 疎結合対応(担い手)","+15 直近30日更新","+40 正本文書に構成要素として明記"],["担い手"]],["minyo-report-card-db","core",1,"","2026-12-17","",135,["+40 名前に民謡","+20 入口/担い手の道具名","+10 疎結合対応(データ基盤)","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],["データ基盤"]],["azemichi","core",1,"HTML","2026-12-07","",105,["+40 民謡プロジェクト固有名","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["47","peripheral",1,"Python","2026-11-11","",58,["+8 直近90日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["wakayama-minyo-report-card","core",1,"HTML","2026-12-17","",150,["+40 名前に民謡","+20 入口/担い手の道具名","+15 対象地域名","+10 疎結合対応(データ基盤)","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],["データ基盤"]],["osaka-minyo-report-card","core",1,"","2026-12-17","",150,["+40 名前に民謡","+20 入口/担い手の道具名","+15 対象地域名","+10 疎結合対応(データ基盤)","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],["データ基盤"]],["nara-minyo-report-card","core",1,"","2026-12-17","",150,["+40 名前に民謡","+20 入口/担い手の道具名","+15 対象地域名","+10 疎結合対応(データ基盤)","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],["データ基盤"]],["neo-minyo-survey","core",1,"","2026-12-16","",145,["+40 名前に民謡","+40 民謡プロジェクト固有名","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["life-plan","other",1,"","2026-12-16","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["koten-60","other",1,"Python","2026-12-16","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["mss","other",1,"Python","2026-12-13","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["voice-genre-clusters","core",1,"Python","2026-12-15","",65,["+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["ml-repos-analyze","other",0,"Python","2026-11-11","Kaggle-first rebuild of repos-analyze: repo health scoring + clustering (sklearn stand-in for BQML). Template-applied from kaggle-bqml-core.",8,["+8 直近90日更新"],[]],["bons","other",0,"","2026-11-18","",8,["+8 直近90日更新"],[]],["explore-muse-home-linux","other",1,"Python","2026-12-13","",15,["+15 直近30日更新"],[]],["workspace","other",1,"HTML","2026-11-16","",8,["+8 直近90日更新"],[]],["mikan-stamp","peripheral",1,"HTML","2026-12-10","",55,["+20 入口/担い手の道具名","+10 疎結合対応(入口)","+15 直近30日更新","+10 ローカルproject対応あり"],["入口"]],["takarabune","core",1,"HTML","2026-12-08","",105,["+40 民謡プロジェクト固有名","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["wakayama-subcul-radar","core",0,"HTML","2026-12-03","和歌山サブカルレーダー ― 和歌山のサブカルスポット16件をレーダーで見せるページ",85,["+20 入口/担い手の道具名","+15 対象地域名","+15 説明に入口/担い手語彙","+10 疎結合対応(入口)","+15 直近30日更新","+10 ローカルproject対応あり"],["入口"]],["mikka-kan","other",1,"HTML","2026-12-08","",15,["+15 直近30日更新"],[]],["yose-db","peripheral",1,"Ruby","2026-11-05","",33,["+15 音楽・民俗文化系の名前","+10 疎結合対応(データ基盤)","+8 直近90日更新"],["データ基盤"]],["carma64","other",0,"HTML","2026-12-08","ヨガとカーマ・スートラの8x8=64の世界観",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["hyottoco","peripheral",1,"","2026-12-07","",30,["+15 音楽・民俗文化系の名前","+15 直近30日更新"],[]],["yaoya","other",1,"Python","2026-12-07","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["minyou","core",1,"","2026-12-06","民謡系プロジェクトの目録・リンク集",95,["+40 名前に民謡","+30 説明に民謡語彙","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["minyo-brand","core",1,"","2026-12-05","",65,["+40 名前に民謡","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["1919","core",0,"HTML","2026-11-30","",75,["+10 疎結合対応(データ基盤)","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],["データ基盤"]],["open-minyo-private","core",1,"HTML","2026-12-07","Box open-minyo private snapshot (excluding .git)",95,["+40 名前に民謡","+30 説明に民謡語彙","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["minyou-de-yoisho","core",1,"","2026-12-06","",65,["+40 名前に民謡","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["dope-reduced","other",0,"","2026-12-06","",15,["+15 直近30日更新"],[]],["min-yoh-abc","core",0,"HTML","2026-11-08","",98,["+40 名前に民謡","+8 直近90日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["storage-ledger","other",1,"Python","2026-12-05","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["round-dot-editor","other",1,"HTML","2026-12-06","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["paseri-256","other",1,"HTML","2026-12-06","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["bonsai64","other",1,"Python","2026-12-06","bonsai64 — base64みたいに使う、文化を64文字で運ぶ符号化ブランド／ドットアニメーション",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["sd-production","other",1,"","2026-12-06","SDプロダクション関係プロジェクトのイシュー管理",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["ozawa-sources","other",1,"","2026-12-06","小沢健二 元ネタリストとシッカショ節の近さ計算",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["wamono","peripheral",1,"","2026-12-06","",40,["+15 音楽・民俗文化系の名前","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["heisei","peripheral",1,"","2026-12-06","",40,["+15 音楽・民俗文化系の名前","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["showa","peripheral",1,"HTML","2026-12-06","",40,["+15 音楽・民俗文化系の名前","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["paper-search","other",1,"Python","2026-12-05","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["psyche-effect","other",0,"HTML","2026-12-03","虹の橋動画エディター - single-file browser video editor",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["minyo-radar","core",0,"HTML","2026-12-03","民謡レーダー：位置情報と音声で民謡スポットへ案内するアプリ（kaidou-minyouから分離）",180,["+40 名前に民謡","+20 入口/担い手の道具名","+30 説明に民謡語彙","+15 説明に入口/担い手語彙","+10 疎結合対応(入口)","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],["入口"]],["udc-analysis","core",0,"HTML","2026-12-03","",65,["+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["kaidou-minyou","core",0,"HTML","2026-12-13","",105,["+40 名前に民謡","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["wakayama-radar","core",0,"","2026-12-03","和歌山レーダー ― 和歌山の民謡スポット7件（熊野古道・紀伊路）をレーダーで見せるページ。データの正本は bonsai/kaidou-minyou",115,["+20 入口/担い手の道具名","+15 対象地域名","+30 説明に民謡語彙","+15 説明に入口/担い手語彙","+10 疎結合対応(入口)","+15 直近30日更新","+10 ローカルproject対応あり"],["入口"]],["zenkoku-seiha","core",1,"HTML","2026-11-30","全国制覇 ― 行脚行商：県ごとの民謡・ニュー民謡プレイリストと月刊ジンの行脚企画",120,["+30 説明に民謡語彙","+15 説明に入口/担い手語彙","+10 疎結合対応(入口)","+15 直近30日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],["入口"]],["otsukimi","other",1,"HTML","2026-12-02","月齢カレンダーPWA（月の満ち欠け・月齢・月占い）",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["osanpo-japan","other",0,"HTML","2026-09-05","散歩ジャパン - 各地のオーディオ・ライブ・グルメ・サウナ spots",0,[],[]],["open-minyo-collaborators","core",1,"","2026-11-30","オープン民謡の協力者データ（団体・個人）。bonsai/1919 の構成を真似たデータ基盤",105,["+40 名前に民謡","+30 説明に民謡語彙","+10 疎結合対応(データ基盤)","+15 直近30日更新","+10 ローカルproject対応あり"],["データ基盤"]],["neo-minyo-land","core",1,"HTML","2026-11-11","",138,["+40 名前に民謡","+40 民謡プロジェクト固有名","+8 直近90日更新","+40 正本文書に構成要素として明記","+10 ローカルproject対応あり"],[]],["VEEP","other",1,"HTML","2026-11-30","",15,["+15 直近30日更新"],[]],["SAVON","other",1,"Java","2026-06-19","SAVON project",0,[],[]],["worddigandroid","other",1,"","2026-11-30","",15,["+15 直近30日更新"],[]],["mycar-management","other",1,"Kotlin","2026-06-19","",0,[],[]],["car-rte","other",1,"","2026-11-30","",15,["+15 直近30日更新"],[]],["ARCAMPFIRE","other",1,"Java","2026-06-19","",0,[],[]],["voicememoandroid","other",1,"Java","2026-11-30","",15,["+15 直近30日更新"],[]],["minyo-abc-receipt","core",1,"HTML","2026-11-26","",65,["+40 名前に民謡","+15 直近30日更新","+10 ローカルproject対応あり"],[]],["ddts","other",1,"","2026-11-25","",15,["+15 直近30日更新"],[]],["hobo-weekly-subchan","other",1,"HTML","2026-11-09","",18,["+8 直近90日更新","+10 ローカルproject対応あり"],[]],["yojijukugo-test","other",0,"HTML","2026-11-24","四字熟語専門の漢字テスト（穴埋めクイズ）",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["chira-ura","other",0,"HTML","2026-11-25","",15,["+15 直近30日更新"],[]],["chira-ura-pwa","other",1,"HTML","2026-11-24","chira-ura PWA（紙と箱のメモ相談）— Space から移行、Cloudflare デプロイ予定",15,["+15 直近30日更新"],[]],["ngrok-mcp","other",0,"PowerShell","2026-11-18","Ledger + CLI helpers for the official ngrok remote MCP server and agent auth (dashboard-free token check)",8,["+8 直近90日更新"],[]],["reizouko","other",1,"","2026-11-20","",15,["+15 直近30日更新"],[]],["best-ten","other",1,"HTML","2026-11-10","ベストテン発表ボード（パタパタパネル＋埋め込みJSON正本方式）の雛形と実例",8,["+8 直近90日更新"],[]],["best10-movie","other",1,"Python","2026-11-21","",25,["+15 直近30日更新","+10 ローカルproject対応あり"],[]],["minyo-go","peripheral",0,"HTML","2026-11-16","",48,["+40 名前に民謡","+8 直近90日更新"],[]],["bon-go","other",0,"HTML","2026-11-19","",8,["+8 直近90日更新"],[]],["emoji-shiritori","other",1,"TypeScript","2026-09-29","",8,["+8 直近90日更新"],[]],["tasq","other",1,"TypeScript","2026-10-19","抱き込み統合台帳 tasq — plugin + MCP (view: todo/task/issue/mission)",8,["+8 直近90日更新"],[]],["tasque-mcp","other",1,"Python","2026-11-18","",8,["+8 直近90日更新"],[]],["opentunnel-mcp","other",0,"JavaScript","2026-11-18","MCP server for OpenTunnel - expose local ports through a blind TLS tunnel (wraps @opentunnel/client, native on Windows)",8,["+8 直近90日更新"],[]],["orochi","other",0,"TypeScript","2026-11-12","",8,["+8 直近90日更新"],[]],["hashi","other",1,"Python","2026-11-18","橋 hashi — WebSocket bridge between a Chrome extension and CLI controllers",18,["+8 直近90日更新","+10 ローカルproject対応あり"],[]],["muse-crx","other",1,"JavaScript","2026-11-18","",8,["+8 直近90日更新"],[]],["line-official-account-webhook","other",1,"JavaScript","2026-11-18","LINE Official Account の Webhook を GAS で受けて Muse に通知するブリッジ",18,["+8 直近90日更新","+10 ローカルproject対応あり"],[]],["naxos-scrobbler","other",0,"","2026-11-18","",8,["+8 直近90日更新"],[]],["github-start","other",0,"CSS","2026-11-17","",8,["+8 直近90日更新"],[]],["kingyo-sukui","other",0,"HTML","2026-11-16","",8,["+8 直近90日更新"],[]],["unesco-inventory","other",0,"","2026-11-16","",8,["+8 直近90日更新"],[]],["amanatto-game","other",1,"JavaScript","2026-11-16","",18,["+8 直近90日更新","+10 ローカルproject対応あり"],[]],["shazam-win11","other",1,"JavaScript","2026-11-16","",18,["+8 直近90日更新","+10 ローカルproject対応あり"],[]],["nts-radio-mcp","peripheral",0,"TypeScript","2026-11-14","",33,["+15 音楽・民俗文化系の名前","+8 直近90日更新","+10 ローカルproject対応あり"],[]],["jazz-men","other",0,"HTML","2026-11-14","",23,["+15 音楽・民俗文化系の名前","+8 直近90日更新"],[]],["mac-monorepo","other",1,"JavaScript","2026-11-12","",8,["+8 直近90日更新"],[]],["dq-nds-bundle","other",1,"Python","2026-11-13","Distribution bundle for the DQ-style Nintendo DS homebrew series: manifest (apps.json), page generator, Pd patches, PC tools",8,["+8 直近90日更新"],[]],["dq-spiro","other",1,"C++","2026-11-14","",8,["+8 直近90日更新"],[]],["majicon-boo","other",0,"Python","2026-11-14","Majicon Boo project",8,["+8 直近90日更新"],[]],["dq-two-ten-jack","other",1,"C++","2026-11-13","Two-Ten-Jack (Japanese point-trick card game) for Nintendo DS: 3 players vs 2 CPUs, rotating trump, joker and spade-ace rules (C++, libnds)",8,["+8 直近90日更新"],[]],["dq-super-othello","other",1,"C","2026-11-13","Super Othello for Nintendo DS: 8x8 and 10x10 boards, CPU opponent and 2P pass-and-play (C++, libnds)",8,["+8 直近90日更新"],[]],["dq-starshot","other",1,"C","2026-11-13","Low-poly 3D space shooter for Nintendo DS using the hardware 3D engine (C++, libnds videoGL)",8,["+8 直近90日更新"],[]],["dq-chord-drive","other",1,"C","2026-11-13","Chord progression driver for Nintendo DS: strummed chords on DS speakers, chord events over WiFi to a Web Audio page (C++, libnds)",8,["+8 直近90日更新"],[]],["dq-beat","other",1,"C","2026-11-13","16-step sequencer for Nintendo DS: plays on DS speakers, sends notes over WiFi (C++, libnds)",8,["+8 直近90日更新"],[]],["dq-pentheremin","other",1,"C++","2026-11-13","Stylus theremin for Nintendo DS: pen X = pitch, Y = volume, sent over WiFi UDP to Pure Data on PC (C++, libnds + dswifi)",8,["+8 直近90日更新"],[]],["dq-oekaki","other",1,"C++","2026-11-13","Stylus drawing for Nintendo DS streamed live over WiFi UDP to a PC browser canvas (C++, libnds + dswifi)",8,["+8 直近90日更新"],[]],["dq-2048","other",1,"C++","2026-11-13","Rotating 2048 for Nintendo DS: spin the board, gravity does the merging (C++, libnds)",8,["+8 直近90日更新"],[]],["dq-flame","other",1,"C++","2026-11-13","Mic-reactive pixel flame for Nintendo DS: the louder the sound, the bigger the flame flickers (C++, libnds)",8,["+8 直近90日更新"],[]],["dq-musiq","other",1,"C++","2026-11-13","DQ3-skinned music player for Nintendo DS (C++, libnds)",8,["+8 直近90日更新"],[]],["dragoncode","other",0,"TypeScript","2026-11-13","The open source coding agent.",8,["+8 直近90日更新"],[]],["write-hub","other",1,"JavaScript","2026-11-12","agentic writing SaaS: seed x TYPE -> 400-800 char creation (CF/D1, NVIDIA NIM deepseek)",8,["+8 直近90日更新"],[]],["tsubame-agent","other",1,"JavaScript","2026-11-13","",8,["+8 直近90日更新"],[]],["opentunnel-crx","other",1,"JavaScript","2026-11-13","",8,["+8 直近90日更新"],[]],["SHITAGAKI","other",1,"HTML","2026-11-11","",8,["+8 直近90日更新"],[]],["rum","other",0,"Rust","2026-11-12","vim 風 TUI リーダ/エディタ — chira-ura の md メモを開く（Rust / ratatui）",8,["+8 直近90日更新"],[]],["chira-ura-cloud","other",1,"","2026-11-11","sync-repos: Muse VM your_files/chira-ura-cloud (2026-11-12)",8,["+8 直近90日更新"],[]],["Observability","other",0,"PowerShell","2026-11-13","",8,["+8 直近90日更新"],[]],["mito","other",1,"Python","2026-11-09","みとちゃん — 行動予定管理エージェント (yotei.sqlite)",8,["+8 直近90日更新"],[]],["work-router","other",1,"Jupyter Notebook","2026-11-11","sync-repos: Muse VM your_files/work-router (2026-11-12)",8,["+8 直近90日更新"],[]],["dororo-project","peripheral",1,"","2026-11-13","",48,["+8 直近90日更新","+40 正本文書に構成要素として明記"],[]],["opencode-voice-bookmarklet","other",1,"JavaScript","2026-11-13","",8,["+8 直近90日更新"],[]],["yukidaruma","other",0,"HTML","2026-11-12","",8,["+8 直近90日更新"],[]],["repos-analyze","other",1,"Python","2026-11-11","Combined repository for new and github-observatory",8,["+8 直近90日更新"],[]],["dev-recap","other",1,"","2026-11-12","",8,["+8 直近90日更新"],[]],["opencode-constitution","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["yt-audio","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["x2x","other",0,"TypeScript","2026-11-12","",8,["+8 直近90日更新"],[]],["wt-ime-off","other",1,"HTML","2026-11-11","",8,["+8 直近90日更新"],[]],["wsl3-update","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["wsl3-simulation","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["wsl3-setup","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["wsl-qwen-link","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["wsl-migrate","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["wsh-startup-manager","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["writing","other",1,"","2026-11-11","writing",8,["+8 直近90日更新"],[]],["world-model","other",1,"Python","2026-11-12","worldmodel project",8,["+8 直近90日更新"],[]],["word-ontology","other",1,"JavaScript","2026-11-11","",8,["+8 直近90日更新"],[]],["word-graph","other",0,"Python","2026-11-12","",8,["+8 直近90日更新"],[]],["win-prompt-vlm","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["win-disk-cleanup","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["wifi-mac-rotate-skill","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["wf-audit","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["vram-lite-advisor","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["voodoo","other",1,"Go","2026-11-12","",8,["+8 直近90日更新"],[]],["voice-report","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["vocab-highlight","other",0,"","2026-11-11","vocab-highlight",8,["+8 直近90日更新"],[]],["vlm-screenshot-debug","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["vlm-eval","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["vlm-chain","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["video-pipeline","other",0,"Shell","2026-09-25","",8,["+8 直近90日更新"],[]],["vault-manager","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["vanilla-web-dev","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["ux-guardian","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["update-opencode-by-scoop","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["tts-skill","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["tts-selector-skill","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["tsumete","other",1,"","2026-11-11","tsumete",8,["+8 直近90日更新"],[]],["triage-gh","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["tips-word","other",0,"","2026-11-11","tips-word",8,["+8 直近90日更新"],[]],["ticket-flow","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["thesis-docs","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["theme-select","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["task-skill","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["tabs-analysis","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["system-resources","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["svn-skill","other",1,"Shell","2026-11-11","SVN CLI 中心の AI 小説執筆スキル。status/diff/log/update/commit/revert/copy で原稿・章・設定・AIレビューを管理する運用ルール集。",8,["+8 直近90日更新"],[]],["supervised-delegation","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["suno","other",1,"PowerShell","2026-11-11","",23,["+15 音楽・民俗文化系の名前","+8 直近90日更新"],[]],["startup-skill","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["speech-tts","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["soubi-ledger-integration","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["soubi-kit","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["soubi-fleet-skill","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["sorette-skills","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["songwriting-skill","other",1,"PowerShell","2026-11-11","",23,["+15 音楽・民俗文化系の名前","+8 直近90日更新"],[]],["skills-migrate","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["skillman-skill","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["skill-tools","other",1,"JavaScript","2026-11-11","",8,["+8 直近90日更新"],[]],["skill-router","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["skill-crawler","other",0,"","2026-11-11","skill-crawler",8,["+8 直近90日更新"],[]],["skill-consolidator","other",0,"Python","2026-11-11","skill-consolidator",8,["+8 直近90日更新"],[]],["show-soubi","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["shizuka-skills","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["seminar","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["se-synth","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["screenshot-unifier","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["sakura-macros","other",1,"TSQL","2026-11-12","",8,["+8 直近90日更新"],[]],["sakura-embed","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["sakura-bench","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["research-loop","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["research-by-bookmark","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["repoman","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["repo-tools","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["recover-tool","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["recommend-by-bookmarks","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["recap-mail","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["recap","other",1,"TypeScript","2026-11-12","recap — 変更を .journal に追記する opencode CLI plugin (/recap /rc)",8,["+8 直近90日更新"],[]],["re-path","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["python-status","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["pyrojo-onboarding","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["project-cleanup","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["prepush-secret","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["portman","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["poll-runner","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["pman","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["play-mp4","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["pi-diagnostics","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["pi-config-memo","other",1,"Python","2026-11-11","pi-config-memo",8,["+8 直近90日更新"],[]],["photo-import","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["pdf-tools","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["parity","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["parallel-video-processing","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["paper-to-video","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["paper-reader","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["pain-sense","other",1,"JavaScript","2026-11-11","opencode skill: pain-sense",8,["+8 直近90日更新"],[]],["oshare-uiux","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["orchestrator-skills","other",1,"TypeScript","2026-11-11","",8,["+8 直近90日更新"],[]],["opencode-updater","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["opencode-tabs","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["opencode-kit-push","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["oc-mente","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["observe-session","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["observe","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["nwman","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["nvidia-key","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["nvidia-free-models","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["novel-400","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["notification-sound-off","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["network_speed_check","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["music-tag-skill","other",1,"Python","2026-11-11","",23,["+15 音楽・民俗文化系の名前","+8 直近90日更新"],[]],["mppdp5-debug","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["mouse-survival-essay","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["model-picker","other",1,"Python","2026-11-11","opencode skill: model-picker",8,["+8 直近90日更新"],[]],["model-match-search","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["mito-skills","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["mise-update","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["metadata-maker","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["memory-manager","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["mega-video-mux","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["manus-api","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["manga-ocr","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["mac-session","other",1,"JavaScript","2026-11-11","",8,["+8 直近90日更新"],[]],["lost-skills-ledger","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["lmstudio-vulkan","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["lms-vram","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["lms-model-advisor","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["lms-bench","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["lm-hex-eval","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["linkify-open","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["life-design-skill","other",1,"","2026-09-21","",8,["+8 直近90日更新"],[]],["keymap","other",1,"C#","2026-11-11","",18,["+10 疎結合対応(データ基盤)","+8 直近90日更新"],["データ基盤"]],["keyman","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["kanalvideo_match","other",1,"HTML","2026-11-11","",8,["+8 直近90日更新"],[]],["kagura","other",1,"","2026-11-11","",23,["+15 音楽・民俗文化系の名前","+8 直近90日更新"],[]],["jevgrep","other",1,"Rust","2026-11-11","",8,["+8 直近90日更新"],[]],["jev-video-pipeline","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["jade-skills","other",1,"TypeScript","2026-11-11","",8,["+8 直近90日更新"],[]],["issue2wf","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["img-prompt-eval","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["kimurasan-skill","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["hikkoshi-zamurai-skills","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["hf-infer-connect","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["hf-free-gen","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["hf-connect-diag","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["helloworld-whs","other",1,"VBScript","2026-11-11","",8,["+8 直近90日更新"],[]],["health-check","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["hamachi","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["github-issues","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["git-author","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["gijiroku","other",1,"Jupyter Notebook","2026-11-11","",8,["+8 直近90日更新"],[]],["gh-issue","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["getprocess","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["gamecenter-orphans","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["free-vlm","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["free_quota_check","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["footer","other",1,"JavaScript","2026-11-11","opencode skill: footer",8,["+8 直近90日更新"],[]],["file-transfer","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["file-move-logger","other",1,"C#","2026-11-11","Synced from local (2026-09-05)",8,["+8 直近90日更新"],[]],["file-manager","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["fast-go","other",0,"Go","2026-11-11","",8,["+8 直近90日更新"],[]],["excalidraw","other",0,"TypeScript","2026-11-11","Virtual whiteboard for sketching hand-drawn like diagrams",8,["+8 直近90日更新"],[]],["evops","other",0,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["etax","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["en-in","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["earworm","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["dsml","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["dism-cleanup","other",1,"Batchfile","2026-11-11","",8,["+8 直近90日更新"],[]],["deploy-check","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["delg-router","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["delegatable-agents","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["dead-symlinks","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["db-loupe","other",1,"Python","2026-11-11","",18,["+10 疎結合対応(データ基盤)","+8 直近90日更新"],["データ基盤"]],["daihon","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["cron-manager","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["cost-management","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["command-checker","other",1,"Shell","2026-11-11","",8,["+8 直近90日更新"],[]],["codebase-inspection","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["clip-eval","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["claude-design","other",1,"HTML","2026-11-11","",8,["+8 直近90日更新"],[]],["check-all","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["build-on-cloud","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["blogwatcher","other",1,"","2026-11-11","",8,["+8 直近90日更新"],[]],["bin-tmp-video-match","other",1,"Python","2026-11-11","",8,["+8 直近90日更新"],[]],["bin-tmp-task-scan","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["bin-tmp-reg-scan","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]],["bin-tmp-lnk-scan","other",1,"PowerShell","2026-11-11","",8,["+8 直近90日更新"],[]]],"matched":["1919","47","amanatto-game","azemichi","best10-movie","bonsai64","carma64","hashi","heisei","hobo-weekly-subchan","kaidou-minyou","koten-60","life-plan","line-official-account-webhook","mikan-stamp","min-yoh-abc","minyo-abc-receipt","minyo-brand","minyo-paper-survey","minyo-radar","minyo-report-card-db","minyou","minyou-de-yoisho","mss","nara-minyo-report-card","neo-minyo-land","neo-minyo-survey","nts-radio-mcp","open-minyo-collaborators","open-minyo-private","osaka-minyo-report-card","otsukimi","ozawa-sources","paper-search","paseri-256","psyche-effect","round-dot-editor","sd-production","shazam-win11","showa","storage-ledger","takarabune","udc-analysis","voice-genre-clusters","wakayama-minyo-report-card","wakayama-radar","wakayama-subcul-radar","wamono","yaoya","yojijukugo-test","zenkoku-seiha"],"only":["agent-roster","agora","ai-zatsudankai-neo-minyo","azemichi-en-src","azemichi-english","azemichi-work","best10-movie-repo","bonsai-workspace-mirror","box-workspace-share","box-ws-wiki","carma64-web","chatgpt-import","cosplay-album","data-clustering","europe-residency","everybodyDance","home-tree-youtube","instagram-saved-organize","intent-cloud","kainan-ondo","kanban-3days","kanban-diff","kindle-exchange-diary","koukan-nikki","lastfm-taste","life-plan-repo","line-notify-bridge","line-stamp-giphy","mikan-sales","mini-album","minyo-academic-survey","minyo-dashboard","minyo-hearing","minyo-paper-survey-repo","minyo-progress","minyo-taxonomy","minyo-yoisho","muse-agent","muse-company-animation","mystery-event","neo-minyo-land-linkage","okome-samba-oimo-mambo","ondo-permission","onichan-editor","open-minyo","open-minyo-box","open-minyo-lp","openMinyo-lp","osaka-it-education","osaka-options","perl-libs","prompt-top3","psyche-minyo","psyche-movie","psyche-video-edit","psyche-wave-editor","rag","ruiko-bookshelf","share","short-short-voice-clone","showa-dope","solyanka-song","space-gate","space-structure","sub-diary","sub-movie-club","sub-stamp-tosa","sub-treca","subchan-samba","subchan-sofubi","subchan-voice","takarabune-mock","takarabune-photo","takarabune-zine","tanka","task-appsheet","task-appsheet-storage","task-mandala","topology-map","udc-awards","udc-presentation","udc-recruit","voice-clone-yasugi","voice-survey-cloudflare","wakayama-subcul-radar-src","web-claude-handoff","wiki-kanban-format","wiki-merge","wiki-merge-work","wiki-session-muse","yaoya-proposal","yokouchi-research","ytshort","ytshort-essay-series"],"members":[{"name":"どろちゃん（本人）","role":"プロダクトオーナー／申請・データ・自治体連絡","status":"確定"},{"name":"Muse","role":"スクラムマスター（整理・提案・報告）","status":"確定"},{"name":"SWARM（サブエージェント群＋Codex/Gemini/Claude）","role":"調査・実装・文書・検証","status":"確定"},{"name":"サブちゃん（イタこ）","role":"現場パートナー：紹介・現場情報・発表予定","status":"予定"},{"name":"竹村千夏","role":"発表担当（奈良担当・最終審査発表）","status":"発表担当（依頼状況未確認）"},{"name":"小倉剛","role":"協力者候補（滋賀）","status":"候補"},{"name":"岸野雄一","role":"後援・研究協力候補","status":"未依頼"},{"name":"中西レモン","role":"後援・研究協力候補","status":"未依頼"},{"name":"田中克海","role":"研究協力候補","status":"未依頼"},{"name":"フレディ塚本","role":"研究協力候補","status":"未依頼"},{"name":"竹ノ子みどり","role":"研究協力候補","status":"未依頼"},{"name":"大石始","role":"研究協力候補","status":"未依頼"},{"name":"珍盤亭娯楽師匠","role":"研究協力候補","status":"未依頼"},{"name":"玉本英夫","role":"先行研究（舞踊符）関係者","status":"候補・連絡方法未定"},{"name":"刀根浩志","role":"相談・後援候補","status":"候補・未決定"},{"name":"金岩さん","role":"協力者候補","status":"未依頼"},{"name":"輪島裕介","role":"先行研究の参照先（メンバーではない）","status":"未接触"},{"name":"監修者枠（和田の井戸／AGORAの2名）","role":"学術・資料面の監修。名前貸しから入り、節目（企画書確定・提出・発表前）に確認依頼。地域調査担当ではない","status":"協力希望・個人特定未確認"}]};
+var CLS={core:'コア',peripheral:'周辺',other:'その他'};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var tabs=document.querySelectorAll('nav button');
+tabs.forEach(function(b){b.addEventListener('click',function(){
+ tabs.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+ document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id==='p-'+b.dataset.tab)});
+})});
+var repoCls='all',repoSort='score';
+function whyHtml(r){
+ var items=r[7].length?r[7].map(function(w){
+  var m=w.match(/^([+-]?\d+)\s+(.*)$/);
+  return '<li><span class="pts">'+(m?esc(m[1]):'')+'</span><span>'+esc(m?m[2]:w)+'</span></li>'
+ }).join(''):'<li><span class="pts">0</span><span>加算シグナルなし</span></li>';
+ var lay=r[8].length?'<div class="lay">疎結合：'+r[8].map(function(l){return '<span>'+esc(l)+'</span>'}).join('')+'</div>':'';
+ return '<ul>'+items+'</ul><div class="tot">合計 '+r[6]+'点 → '+CLS[r[1]]+'（'+(r[1]==='core'?'60点以上':(r[1]==='peripheral'?'30〜59点':'30点未満'))+'）</div>'+lay;
+}
+function renderRepos(){
+ var q=document.getElementById('repo-q').value.trim().toLowerCase();
+ var rows=DATA.repos.filter(function(r){
+  if(repoCls==='public'){if(r[2])return false}
+  else if(repoCls!=='all'&&r[1]!==repoCls)return false;
+  if(q&&(r[0]+' '+r[3]+' '+r[5]+' '+r[7].join(' ')+' '+r[8].join(' ')).toLowerCase().indexOf(q)<0)return false;
+  return true});
+ rows.sort(function(a,b){
+  if(repoSort==='date')return a[4]<b[4]?1:(a[4]>b[4]?-1:b[6]-a[6]);
+  return b[6]-a[6]||(a[4]<b[4]?1:-1)});
+ document.getElementById('repo-count').textContent=rows.length+' 件を表示中（調査300件中）・行をタップで点数の内訳';
+ document.getElementById('repo-list').innerHTML=rows.length?rows.map(function(r){
+  var pct=Math.min(100,Math.round(r[6]/190*100));
+  return '<div class="rwrap'+(r[1]!=='other'?' rel':'')+'"><button class="row" aria-expanded="false" aria-label="'+esc(r[0])+' のスコア内訳を開く">'
+   +'<span class="badge b-'+r[1]+'">'+CLS[r[1]]+'</span><span class="nm">'+esc(r[0])+'</span>'
+   +'<span class="ds">'+(r[5]?esc(r[5]):'説明なし（不明）')+'</span>'
+   +'<span class="score s-'+r[1]+'"><b>'+r[6]+'</b><small>点</small><span class="sbar" style="display:block"><i style="width:'+pct+'%"></i></span></span>'
+   +'<span class="mt">'+(r[2]?'非公開':'公開')+(r[3]?' ・ '+esc(r[3]):' ・ 言語不明')+'<br>'+r[4]+' 更新</span>'
+   +'<span class="chev" aria-hidden="true">▸</span></button>'
+   +'<div class="why" hidden>'+whyHtml(r)+'</div></div>'
+ }).join(''):'<div class="empty">該当なし。検索語か分類を変えてください。</div>';
+ document.querySelectorAll('#repo-list .row').forEach(function(b){b.addEventListener('click',function(){
+  var w=b.nextElementSibling,open=b.getAttribute('aria-expanded')==='true';
+  b.setAttribute('aria-expanded',open?'false':'true');w.hidden=open;
+ })});
+}
+document.querySelectorAll('.sortrow button').forEach(function(b){b.addEventListener('click',function(){
+ repoSort=b.dataset.sort;
+ document.querySelectorAll('.sortrow button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+ renderRepos();
+})});
+document.getElementById('repo-q').addEventListener('input',renderRepos);
+document.querySelectorAll('#repo-chips button').forEach(function(b){b.addEventListener('click',function(){
+ repoCls=b.dataset.cls;
+ document.querySelectorAll('#repo-chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+ renderRepos();
+})});
+function renderProjects(){
+ var q=document.getElementById('proj-q').value.trim().toLowerCase();
+ function fill(id,arr){var f=arr.filter(function(n){return !q||n.toLowerCase().indexOf(q)>=0});
+  document.getElementById(id).innerHTML=f.length?f.map(function(n){return '<li>'+esc(n)+'</li>'}).join(''):'<li>該当なし</li>';
+  return f.length}
+ var a=fill('matched-list',DATA.matched),b=fill('only-list',DATA.only);
+ document.getElementById('proj-count').textContent='同名repoあり '+a+' 件 ／ ローカルのみ '+b+' 件を表示中（全145件中）';
+}
+document.getElementById('proj-q').addEventListener('input',renderProjects);
+document.getElementById('member-body').innerHTML=DATA.members.map(function(m){
+ var c=m.status==='確定'?'st-ok':(m.status==='予定'?'st-plan':(m.status==='未依頼'?'st-no':((m.status.indexOf('未確認')>=0||m.status.indexOf('協力希望')>=0)?'st-warn':'')));
+ return '<tr><td><b>'+esc(m.name)+'</b></td><td>'+esc(m.role)+'</td><td><span class="st '+c+'">'+esc(m.status)+'</span></td></tr>'
+}).join('');
+renderRepos();renderProjects();
+var SDATA={"both":[["azemichi-editor","Azemichi Editor","azemichi","core"],["bonsai64-dot-animation","Bonsai64 Dot Animation","bonsai64","other"],["carma64-grid","carma64 Grid","carma64","other"],["intent-cloud","Intent Cloud","intent-cloud","other"],["midnight-tanka","Midnight Tanka","tanka","other"],["mini-album-teaser","Mini Album Teaser","mini-album","other"],["minyo-abc-receipt-zine","Minyo ABC Receipt Zine","minyo-abc-receipt","core"],["minyo-paper-survey","Minyo Paper Survey","minyo-paper-survey","core"],["open-minyo-board","Open Minyo Board","open-minyo","core"],["podcast-minyo-yoisho","Podcast Minyo Yoisho","minyo-yoisho","core"],["round-dot-editor","dots","round-dot-editor","other"],["ruiko-bookshelf","Ruiko Bookshelf","ruiko-bookshelf","core"],["task-mandala","Task Mandala","task-mandala","other"],["voice-genre-clusters","Voice Genre Clusters","voice-genre-clusters","core"]],"spaceOnly":[["7se-tobai-hei-noan-nei-ban","7色の案内板","other"],["address-book","Address Book","other"],["ai-chat-summary","AI Chat Summary","other"],["bath-tile-editor","Bath Tile Editor","other"],["bing-fa-san-shi-liu-ji","兵法三十六計","other"],["bu-shi-dong","部室棟","other"],["bu-shi-dong-4x4","部室棟 4×4","other"],["bu-toxing-zuo-rezisutori","部と星座レジストリ","other"],["chira-ura-kuizu","chira-ura クイズ","other"],["chira-ura-pwa","chira-ura-pwa","other"],["cloud-topology","Cloud Topology","other"],["da-ban-jie-he-ge-shan-di-dian-matupu","大阪・堺・和歌山 地点マップ","peripheral"],["daily-topology","Daily Topology","other"],["dbboard","DBBoard","other"],["djdu-miwu","DJ読み物","peripheral"],["dq-nds-apps","DQ NDS APPS","other"],["fei-tong-qi-de-she-hui-he-etusei","非同期的社会へ","other"],["files-explorer","Files Explorer","other"],["gan-na-dou-gemu","甘納豆ゲーム","other"],["gatiyahui-zhuan-shou-si","ガチャ回転寿司","other"],["gurabiaui","グラビアUI","other"],["handoverbodo","handoverボード","other"],["hatch-spaceship-monitor","Hatch Spaceship Monitor","other"],["he-ge-shan-nomadomatupu","和歌山ノマドマップ","peripheral"],["he-ge-shan-sabukarumatupu","和歌山サブカルマップ","peripheral"],["he-yan-xie-geto","合言葉ゲート","other"],["hui-zhuan-shou-si-bao-dao","回転寿司 宝島","other"],["isiyushi-jian-biyu","イシュー時間ビュー","other"],["jazz-men-nts-radio","jazz-men NTS RADIO","peripheral"],["job-map","job-map","other"],["kaidou-scouter","kaidou-scouter","other"],["kanban","Kanban","other"],["kasetutotepu-inf-mebiusu","カセットテープ ∞ メビウス","other"],["kosupurekarenda","コスプレカレンダー","other"],["kuraudozheng-li","クラウド整理","other"],["letter-36b06e040368","Sticker Maker Album Import","other"],["letter-8fab0ebbdc2b","LINE Workshop Take-Home Promise","other"],["letter-c55d15c0c24c","LINE Sticker Maker Rule","other"],["mdbiyua","MDビューア","other"],["mikka-kan","mikka-kan","other"],["min-yao-nopezi","民謡のページ","core"],["ming-gu-wu-nolv-nosiori","名古屋の旅のしおり","other"],["ming-gu-wu-reda","名古屋レーダー","peripheral"],["minyo-kakegoe-vote","Minyo Kakegoe Vote","core"],["minyo-project-dashboard","Minyo Project Dashboard","core"],["minyo-quest-radar","Minyo Quest Radar","core"],["minyo-seven-invitation","Minyo Seven Invitation","core"],["minyo-stamp","Minyo Stamp","core"],["nai-liang-min-yao-min-wu-matupu","奈良民謡・民舞マップ","core"],["nan-zi-gayan-waretemitaiyan-xie-besutotenrankingu","男子が言われてみたい言葉ベストテン","other"],["neo-minyo-map","Neo Minyo Map","core"],["niyuxing-zuo","ニュー星座","other"],["obanzainihe-uwainnokona","おばんざいに合うワイン","other"],["progress-dashboard","Progress Dashboard","other"],["receipt-shopping-list","Receipt Shopping List","other"],["receipt-zine-char-control","Receipt Zine Char Control","other"],["resitozin-edeita","レシートジン エディター","peripheral"],["resitozinbian-ji-bodo","レシートジン編集ボード","peripheral"],["rice-cook-timer","Rice Cook Timer","other"],["sabutiyan-huansaito","サブちゃん ファンサイト","peripheral"],["sabutiyanniwen-kitai20nozhi-wen","サブちゃんに聞きたい20の質問","peripheral"],["sabutiyannoye-wang-quan-guo-zhi-ba-bian","サブちゃんの野望 全国制覇編","peripheral"],["sabutiyanqi-hua-ji","サブちゃん企画集","peripheral"],["sabutiyanqi-hua-shu","サブちゃん企画書","peripheral"],["sabutiyansupesumatome","サブちゃんスペースまとめ","peripheral"],["sabutiyansutanpu","サブちゃんスタンプ","peripheral"],["saikebo-dong-edeita","サイケ波動エディター","other"],["she-yuan-ming-bo","社員名簿","other"],["shipping-cost-simulation","Shipping Cost Simulation","other"],["sohubi3dbiyua","ソフビ3Dビューア","other"],["space","現在地の緯度経度","other"],["spacesmatomerisuto","Spacesまとめリスト","other"],["sub-trading-card-album","SUB Trading Card Album","peripheral"],["subchan-best-10-flip","Subchan Best 10 Flip","peripheral"],["subtoreka-sutatuku","SUBトレカ スタック","peripheral"],["takarabune-photo-mock","Takarabune Photo Mock","peripheral"],["threads-pains-and-issues","Threads Pains and Issues","other"],["three-day-kanban","Three Day Kanban","other"],["tu-bu-radar","徒歩RADAR","other"],["tumamidakenorazio","つまみだけのラジオ","other"],["udcshou-shang-zuo-dbrepoto","UDC受賞作DBレポート","peripheral"],["vmnozhuang-bei-soubi","VMの装備 soubi","other"],["voice-navi","Voice Navi","other"],["wakayama-club","Wakayama Club","peripheral"],["wakayama-trip-shiori","Wakayama Trip Shiori","peripheral"],["working","Working","other"],["xie-li-dui-matupu","協力隊マップ","other"],["yaritaikotoxqi-hua-gou-zao-matupu","やりたいこと×企画 構造マップ","other"],["ying-hua-bu-ying-hua-shao-jie","映画部 映画紹介","peripheral"],["yokoutirisati","ヨコウチリサーチ","other"],["yu-ding-zhang","予定帳","other"],["yue-ling-karenda","月齢カレンダー","other"],["yunitutoming-gatiya-2","ユニット名ガチャ","other"],["storage-dashboard","Storage Dashboard","other"]],"projectOnly":["1919","47","agent-roster","agora","ai-zatsudankai-neo-minyo","amanatto-game","azemichi-en-src","azemichi-english","azemichi-work","best10-movie","best10-movie-repo","bonsai-workspace-mirror","box-workspace-share","box-ws-wiki","carma64-web","chatgpt-import","cosplay-album","data-clustering","europe-residency","everybodyDance","hashi","heisei","hobo-weekly-subchan","home-tree-youtube","instagram-saved-organize","kaidou-minyou","kainan-ondo","kanban-3days","kanban-diff","kindle-exchange-diary","koten-60","koukan-nikki","lastfm-taste","life-plan","life-plan-repo","line-notify-bridge","line-official-account-webhook","line-stamp-giphy","mikan-sales","mikan-stamp","min-yoh-abc","minyo-academic-survey","minyo-brand","minyo-dashboard","minyo-hearing","minyo-paper-survey-repo","minyo-progress","minyo-radar","minyo-report-card-db","minyo-taxonomy","minyou","minyou-de-yoisho","mss","muse-agent","muse-company-animation","mystery-event","nara-minyo-report-card","neo-minyo-land","neo-minyo-land-linkage","neo-minyo-survey","nts-radio-mcp","okome-samba-oimo-mambo","ondo-permission","onichan-editor","open-minyo-box","open-minyo-collaborators","open-minyo-lp","open-minyo-private","open-minyo-push","openMinyo-lp","osaka-it-education","osaka-minyo-report-card","osaka-options","otsukimi","ozawa-sources","paper-search","paseri-256","perl-libs","prompt-top3","psyche-effect","psyche-minyo","psyche-movie","psyche-video-edit","psyche-wave-editor","rag","sakura-models","sd-production","share","shazam-win11","short-short-voice-clone","showa","showa-dope","solyanka-song","space-gate","space-structure","storage-ledger","sub-diary","sub-movie-club","sub-stamp-tosa","sub-treca","subchan-samba","subchan-sofubi","subchan-voice","takarabune","takarabune-mock","takarabune-photo","takarabune-zine","task-appsheet","task-appsheet-storage","topology-map","udc-analysis","udc-awards","udc-presentation","udc-recruit","voice-clone-yasugi","voice-survey-cloudflare","wakayama-minyo-report-card","wakayama-radar","wakayama-subcul-radar","wakayama-subcul-radar-src","wamono","web-claude-handoff","wiki-kanban-format","wiki-merge","wiki-merge-work","wiki-session-muse","yaoya","yaoya-proposal","yojijukugo-test","yokouchi-research","ytshort","ytshort-essay-series","zenkoku-seiha"],"recent":["minyo-project-dashboard (2026-12-20)","storage-dashboard (2026-12-18)","ying-hua-bu-ying-hua-shao-jie (2026-12-19)","ruiko-bookshelf","minyo-paper-survey","neo-minyo-map"]};
+var sdCat='all';
+function sdBadge(r){return '<span class="badge b-'+r+'">'+CLS[r]+'</span> '}
+function renderSpaceDiff(){
+ var q=document.getElementById('sd-q').value.trim().toLowerCase();
+ function hit(s){return !q||s.toLowerCase().indexOf(q)>=0}
+ var showBoth=(sdCat==='all'||sdCat==='both'||sdCat==='core'||sdCat==='peripheral');
+ var showSpace=(sdCat==='all'||sdCat==='spaceOnly'||sdCat==='core'||sdCat==='peripheral');
+ var showProj=(sdCat==='all'||sdCat==='projectOnly');
+ var both=SDATA.both.filter(function(x){return (sdCat!=='core'&&sdCat!=='peripheral'||x[3]===sdCat)&&hit(x[0]+' '+x[1]+' '+x[2])});
+ var sp=SDATA.spaceOnly.filter(function(x){return (sdCat!=='core'&&sdCat!=='peripheral'||x[2]===sdCat)&&hit(x[0]+' '+x[1])});
+ var pj=SDATA.projectOnly.filter(function(n){return hit(n)});
+ document.getElementById('sd-both-wrap').style.display=showBoth?'':'none';
+ document.getElementById('sd-space-wrap').style.display=showSpace?'':'none';
+ document.getElementById('sd-proj-wrap').style.display=showProj?'':'none';
+ document.getElementById('sd-both').innerHTML=both.length?both.map(function(x){
+  return '<li class="r-'+x[3]+'">'+sdBadge(x[3])+'<span class="sn">'+esc(x[1])+'</span><span class="ss">'+esc(x[0])+' <span class="arr">↔</span> project: '+esc(x[2])+'</span></li>'}).join(''):'<li>該当なし</li>';
+ document.getElementById('sd-space').innerHTML=sp.length?sp.map(function(x){
+  return '<li class="r-'+x[2]+'">'+sdBadge(x[2])+'<span class="sn">'+esc(x[1])+'</span><span class="ss">'+esc(x[0])+'</span></li>'}).join(''):'<li>該当なし</li>';
+ document.getElementById('sd-proj').innerHTML=pj.length?pj.map(function(n){
+  return '<li><span class="sn">'+esc(n)+'</span></li>'}).join(''):'<li>該当なし</li>';
+ var parts=[];
+ if(showBoth)parts.push('両方あり '+both.length+' 件');
+ if(showSpace)parts.push('Spaceのみ '+sp.length+' 件');
+ if(showProj)parts.push('projectのみ '+pj.length+' 件');
+ document.getElementById('sd-count').textContent=parts.join(' ／ ')+'を表示中';
+}
+document.getElementById('sd-q').addEventListener('input',renderSpaceDiff);
+document.querySelectorAll('#sd-chips button').forEach(function(b){b.addEventListener('click',function(){
+ sdCat=b.dataset.cat;
+ document.querySelectorAll('#sd-chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+ renderSpaceDiff();
+})});
+document.getElementById('sd-recent').innerHTML=SDATA.recent.map(function(s){
+ var m=s.match(/^(.*?) \((\d{4}-\d{2}-\d{2})\)$/);
+ return '<li><b>'+esc(m?m[1]:s)+'</b> <span class="rd">'+(m?m[2]:'作成日不明（既知の最近分）')+'</span></li>'}).join('');
+renderSpaceDiff();
+
+</script></body></html>
