@@ -2,6 +2,13 @@
 
 ルートはこの目記のみ。資料はすべてサブフォルダ。
 
+## architecture/ — 技術設計・スタック
+
+- `stack.html`（技術スタック・Geo-XRの閲覧ページ）
+- `stack.svg` / `stack.yml` / `stack.puml` / `stack.mmd` / `stack.ts`（図・機械可読仕様・UML・Mermaid・型契約）
+- `geo-xr.md`（XR段階計画・安全・受入条件）
+- 既存 `openminyo-issue-graph.mmd/.puml` / `openminyo-issue-mindmap.*`
+
 ## plan/ — 企画・進行の正本
 
 - `concept.md`（コンセプト一式）/ `strategy.md`（作戦）/ `progress.md`（進行ログ）/ `connections.md` / `dev-diary.md`
