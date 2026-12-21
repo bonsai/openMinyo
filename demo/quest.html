@@ -32,15 +32,15 @@
   .ringLabel{ fill:#9fd6a8; font-size:9px; font-family:sans-serif; }
   #sweep{ transform-origin:200px 200px; animation:spin 8s linear infinite; }
   @keyframes spin{ to{ transform:rotate(360deg); } }
-  #stoneG{ transform-origin:200px 200px; transition:transform 1.2s cubic-bezier(.2,.8,.2,1), filter 1.2s ease; }
+  #stoneG{ transform-origin:200px 200px; transition:transform 1.2s cubic-bezier(.2,.8,.2,1), filter 1.2s ease; transform:scale(var(--s,1)); }
   #stoneTxt{ font-size:34px; }
   #walker circle{ fill:#ffd166; }
   #walker text{ fill:#ffd166; font-size:13px; }
   #walker{ transition:transform 1.2s cubic-bezier(.2,.8,.2,1); }
-  /* 3D時の浮遊 */
+  /* 3D時の浮遊（接近スケールはCSS変数 --s で維持） */
   body.v3d #stoneG{ animation:float 3s ease-in-out infinite; }
   body.v25d #stoneG{ animation:none; }
-  @keyframes float{ 0%,100%{ transform:translateZ(0) scale(var(--s,1)); } 50%{ transform:translateZ(46px) scale(var(--s,1)); } }
+  @keyframes float{ 0%,100%{ transform:scale(var(--s,1)) translateZ(0); } 50%{ transform:scale(var(--s,1)) translateZ(46px); } }
   #stageShadow{ opacity:0; transition:opacity .9s ease; }
   body.v25d #stageShadow, body.v3d #stageShadow{ opacity:.55; }
 

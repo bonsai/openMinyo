@@ -121,7 +121,7 @@ function render() {
     const stoneG = document.getElementById("stoneG");
     if (stoneG) {
         const scale = 0.55 + near * 0.85;
-        stoneG.style.transform = "scale(" + scale.toFixed(3) + ")";
+        stoneG.style.setProperty("--s", scale.toFixed(3));
         stoneG.style.filter = "brightness(" + (0.8 + near * 0.7).toFixed(2) + ")";
     }
     // 歩き手の点（外周→中心へ）
