@@ -1,4 +1,4 @@
-# 進行ボード ― オープン民謡
+# 進行ボード ― オープンミンヨウ
 
 > 本書（board.md）が正本です。board.html は同じ内容の書き出しです。
 > 各リストは最大7件まで。デプロイは将来 Cloudflare を予定し、今は GitHub に正本を置き、Space と Dropbox で見られるようにしています。
@@ -12,7 +12,7 @@
 2. **5県の曲リストと音源収集** ― 和歌山・愛知・大阪・北海道・奈良、各県10曲以上のリストと音源を収集中（bonsai/zenkoku-seiha の `prefectures/`）
 3. **repo 再編** ― ハブ bonsai/openMinyo、民謡レーダー分離 bonsai/minyo-radar、協力者 bonsai/openMinyo-collaborators を新設し、自治体基盤 bonsai/1919 を登録簿に接続
 4. **提案資料とプレゼン資料** ― md を正本に PDF まで作成（bonsai/openMinyo の `docs/proposal`、`docs/slides`）。※プレゼン内容は作業仮説として置き、進行にあわせて更新する
-5. **協力者説明資料と共有フォルダ** ― A4・4枚の説明資料を作成し、Dropbox /SUB/オープン民謡/ に共有資料を集約
+5. **協力者説明資料と共有フォルダ** ― A4・4枚の説明資料を作成し、Dropbox /SUB/オープンミンヨウ/ に共有資料を集約
 6. **自治体アンケートの設計** ― 質問12問の設計（docs/survey/survey-design.md）と、AIチャット形式の UI/UX 提案＋触れるモック（docs/survey/survey-uiux.md、docs/survey/survey-prototype.html）
 7. **交換日記と進行ログの運用開始** ― 開発履歴を交換日記の形で残し（docs/dev-diary.md）、進行は docs/plan/progress.md に記録
 

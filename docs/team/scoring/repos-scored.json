@@ -51,7 +51,7 @@
   "new_cls": "core"
  },
  {
-  "description": "オープン民謡 ― 民謡の歌と踊りのオープンデータ基盤（ハブ repo）",
+  "description": "オープンミンヨウ ― 民謡の歌と踊りのオープンデータ基盤（ハブ repo）",
   "isPrivate": true,
   "name": "openMinyo",
   "primaryLanguage": {
@@ -938,7 +938,7 @@
   "new_cls": "other"
  },
  {
-  "description": "オープン民謡の協力者データ（団体・個人）。bonsai/1919 の構成を真似たデータ基盤",
+  "description": "オープンミンヨウの協力者データ（団体・個人）。bonsai/1919 の構成を真似たデータ基盤",
   "isPrivate": true,
   "name": "open-minyo-collaborators",
   "primaryLanguage": null,

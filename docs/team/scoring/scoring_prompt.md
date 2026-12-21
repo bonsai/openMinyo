@@ -1,6 +1,6 @@
 # Common Scoring Rubric for 6 AI Judges
 
-## Project: オープン民謡 (Open Minyo)
+## Project: オープンミンヨウ (Open Minyo)
 A virtual tool for learning about Japanese folk songs geographically.
 - **Concept**: geography + UI/UX to make minyo feel close and awesome
 - **Problem**: minyo is dying (handler shortage + lack of awareness among young/settlers)

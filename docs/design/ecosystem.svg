@@ -10,7 +10,7 @@
   <rect x="0" y="0" width="1200" height="960" fill="#ffffff"/>
 
   <!-- title -->
-  <text x="600" y="40" text-anchor="middle" font-size="28" font-weight="bold" fill="#333333">オープン民謡エコシステム</text>
+  <text x="600" y="40" text-anchor="middle" font-size="28" font-weight="bold" fill="#333333">オープンミンヨウエコシステム</text>
   <text x="600" y="66" text-anchor="middle" font-size="14" fill="#888888">傘と5層・データの川4本 ― 正本: docs/repo-map.json ／ 詳細: docs/ecosystem.md</text>
 
   <!-- hub connector -->
