@@ -1,0 +1,53 @@
+@startuml
+title Open Minyo Technical Stack and Geo-XR
+top to bottom direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam defaultFontName "Noto Sans CJK JP"
+package "Planning and contract hub" {
+  [bonsai/openMinyo\nPRD / ADR / schemas / repo-map] as HUB
+}
+package "Canonical data sources" {
+  [bonsai/kaidou-minyou\nplaces and routes] as PLACES
+  [bonsai/zenkoku-seiha\nsongs and motion] as SONGS
+  [bonsai/1919\nmunicipality master] as MUNICIPAL
+}
+package "Shared data contracts" {
+  [Stable IDs] as IDS
+  [GeoJSON / WGS84] as GEO
+  [Evidence / confidence / rights] as EVIDENCE
+}
+package "Experience applications" {
+  [bonsai/minyo-radar\nGUIDE / GAME] as APP
+  [UDC demo\nHTML / CSS / JS / SVG] as DEMO
+}
+package "Presentation layers" {
+  [2D map / radar / audio / collection] as MAP
+  package "Optional Geo-XR" {
+    [Camera overlay] as CAMERA
+    [Three.js candidate] as THREE
+    [WebXR immersive AR exploratory] as WEBXR
+  }
+  [Fallback: 2D / text / audio / no GPS] as FALLBACK
+}
+HUB --> IDS
+PLACES --> GEO
+SONGS --> IDS
+MUNICIPAL --> IDS
+IDS --> APP
+GEO --> APP
+EVIDENCE --> APP
+IDS --> DEMO
+APP --> MAP
+MAP --> CAMERA
+CAMERA --> THREE
+THREE --> WEBXR
+MAP --> FALLBACK
+WEBXR ..> FALLBACK : unsupported / permission denied
+EVIDENCE --> CAMERA : provenance and confidence
+note right of WEBXR
+  Optional milestone only.
+  Never block the 2D experience.
+  No background location tracking.
+end note
+@enduml
