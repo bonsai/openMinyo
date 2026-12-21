@@ -1,0 +1,48 @@
+<section class="panel" id="p-formula" data-title="関連度スコア 数式と根拠"><div class="wrap">
+ <p class="note">前回の分類（コア27／周辺23）は感覚寄りでざっくりしすぎていたため、<b>シグナル×重みの数式</b>で300件すべてを再評価した。結果は<b>コア25／周辺10／その他265</b>（＋新規3件をコア判定で計303件・コア28）。100点満点ではなく、最高は openMinyo の190点。各repoの内訳は repo一覧タブの行をタップすると見える。</p>
+ <div class="formula">score ＝ Σ（名前シグナル）＋ Σ（説明シグナル）＋ 疎結合対応 ＋ 更新鮮度 ＋ ローカル対応 ＋ 正本明記</div>
+ <div class="scale">
+  <div class="sc-o">その他<small>30点未満 ／ 265件</small></div>
+  <div class="sc-p">周辺<small>30〜59点 ／ 10件</small></div>
+  <div class="sc-c">コア<small>60点以上 ／ 25件</small></div>
+ </div>
+ <p class="note">閾値の根拠：<b>コア60</b>は「強いシグナル40＋裏付け20」または「中シグナル複数＋活動」で届く水準で、名前だけ・活動だけでは届かない。<b>周辺30</b>は「中シグナル15〜20＋活動10〜15」で届く水準で、活動だけ（最大25）では届かない＝最近触っただけのrepoを周辺にしない。</p>
+ <h2>各項の重みと根拠</h2>
+ <div class="weights">
+  <div class="wrow"><div class="wp">+40</div><div class="wt">名前に民謡（minyo / min-yoh / 民謡）</div><div class="wr">名前は作者の自己申告で最も強いシグナル。単独ではコア（60）に届かず、裏付け1つでコアになる重み。</div></div>
+  <div class="wrow"><div class="wp">+40</div><div class="wt">民謡プロジェクト固有名（openMinyo / azemichi / takarabune 等）</div><div class="wr">固有名は民謡プロジェクトであることの自己申告。名前に民謡も含めば合算される（openMinyo は両方で+80）。</div></div>
+  <div class="wrow"><div class="wp">+35</div><div class="wt">名前に音頭／盆踊り</div><div class="wr">民謡の中心ジャンルだが一般語でもあるため、民謡より少し低く。</div></div>
+  <div class="wrow"><div class="wp">+30</div><div class="wt">説明に民謡語彙</div><div class="wr">説明は名前より更新されにくく、空欄も多い（300件中240件が説明なし）。名前と揃えばコア確定。</div></div>
+  <div class="wrow"><div class="wp">+20</div><div class="wt">名前に入口／担い手の道具名（zine / stamp / quest / radar / 通信簿 等）</div><div class="wr">民謡8入口・担い手の道具だが、他分野でも使う一般語。単独では周辺（30）にも届かない。</div></div>
+  <div class="wrow"><div class="wp">+15</div><div class="wt">名前に対象地域（和歌山／奈良／海南／紀州 等）</div><div class="wr">活動圏ではあるが、民謡以外も含む。</div></div>
+  <div class="wrow"><div class="wp">+15</div><div class="wt">名前に音楽・民俗文化系（music / suno / kagura / showa 等）</div><div class="wr">周辺の候補。活動シグナルと合わさって周辺入りする。</div></div>
+  <div class="wrow"><div class="wp">各+15</div><div class="wt">説明に入口／担い手語彙・データ基盤語彙</div><div class="wr">3つの疎結合（入口／データ基盤／担い手）のどこに効くかを示す。</div></div>
+  <div class="wrow"><div class="wp">+10〜20</div><div class="wt">疎結合対応（入口／データ基盤／担い手）</div><div class="wr">1層+10、最大+20。橋渡しrepo（クエスト・レーダー）を評価する。ただし上限を置き、語彙の多さだけでコア化させない。</div></div>
+  <div class="wrow"><div class="wp">+15/+8/−10</div><div class="wt">更新鮮度（直近30日／90日／1年以上未更新）</div><div class="wr">「今動いているか」。関連度そのものではないので重みは中程度。</div></div>
+  <div class="wrow"><div class="wp">+10</div><div class="wt">ローカルproject対応あり</div><div class="wr">VM側に同名projectがあり、作業実体がある証拠。</div></div>
+  <div class="wrow"><div class="wp">+40</div><div class="wt">正本文書に構成要素として明記</div><div class="wr">名前・説明が不透明な正本（47・1919・dororo-project 等）を救う。出典は open-minyo.md／three-loose-couplings.md／MEMORY.md。対象リストは実装（score.py）の REGISTRY に明示し、追加は文書根拠がある場合のみ。</div></div>
+ </div>
+ <h2>前回分類との差分</h2>
+ <div class="diff">
+  <div class="box"><span class="up">昇格（周辺→コア）2件</span><ul>
+   <li><b>wakayama-subcul-radar</b>（85）：地域名＋radar＋説明＋直近更新＋ローカル対応が揃った</li>
+   <li><b>voice-genre-clusters</b>（65）：正本文書明記＋直近更新＋ローカル対応</li></ul></div>
+  <div class="box"><span class="dn">降格（コア→周辺）3件</span><ul>
+   <li><b>47</b>（58）：正本明記はあるが名前・説明シグナルなし。境界事例で、通信簿の母艦なので実質コア。説明欄を書けば+30で即コア</li>
+   <li><b>minyo-go</b>（48）：名前だけが根拠。説明・ローカル対応なし</li>
+   <li><b>dororo-project</b>（48）：正本明記のみ。UDCチームrepoだが説明が空欄。説明を書けばコア</li></ul></div>
+  <div class="box"><span class="dn">降格（コア→その他）1件</span><ul>
+   <li><b>bon-go</b>（8）：名前の bon は盆と判定していない（一般名詞の可能性）。盆踊り系なら説明欄で救える</li></ul></div>
+  <div class="box"><span class="dn">降格（周辺→その他）14件</span><ul>
+   <li>活動シグナルのみ（各25）：storage-ledger、sd-production、ozawa-sources、paper-search、psyche-effect</li>
+   <li>文化系の名前のみで活動が弱い（各23）：jazz-men、suno、songwriting-skill、music-tag-skill、kagura</li>
+   <li>hobo-weekly-subchan（18）、wiki・workspace・delegatable-agents（各8）</li></ul></div>
+ </div>
+ <h2>限界</h2>
+ <div class="limits"><ul>
+  <li>説明欄が空のrepoが多いため、判定は名前と正本明記に寄る。説明欄を書くことが最も効く改善。</li>
+  <li>README／Issue本文の言及は未使用（300件の取得コストのため）。境界事例だけ個別確認する運用が現実的。</li>
+  <li>調査は300件まで。アカウント総数は1,000件超で、未調査repoにコアが眠っている可能性は残る。</li>
+ </ul></div>
+ <p class="src">出典：relevance-formula.md／score.py／repos-scored.json（2026-12-20 再評価）。新規3件（minyo-quest/sugoroku/db）は2026-12-22に手動追加・コア判定。</p>
+</div></section>

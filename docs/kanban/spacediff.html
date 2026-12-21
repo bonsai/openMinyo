@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Space diff</title>
+<style>
+:root{--bg:#eef0f4;--panel:#fff;--ink:#1b2333;--sub:#5b6577;--line:#d8dde8;--ai:#1d3a6e;--ai2:#2c55a0;--shu:#c73e2c;--amber:#b97a12;--green:#1e7a4f;--chip:#e8ecf4;--head:#16294f;--headink:#f2f5fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10141d;--panel:#1a2030;--ink:#e8ecf5;--sub:#9aa6bc;--line:#2c364c;--ai:#8fb0e8;--ai2:#a9c2ef;--shu:#ff7a63;--amber:#e0a83e;--green:#4cc38a;--chip:#242e44;--head:#0d1830;--headink:#eef2fa}}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"Zen Kaku Gothic New",system-ui,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+header{background:var(--head);color:var(--headink);padding:10px 14px 0}
+.hrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h1{font-family:"Shippori Mincho B1",serif;font-size:19px;letter-spacing:.04em}
+.hdate{font-size:12px;opacity:.75}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 12px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:8px 10px 7px;min-width:0}
+.stat b{font-family:"Shippori Mincho B1",serif;font-size:clamp(26px,6vw,40px);line-height:1;display:block}
+.stat span{font-size:11.5px;opacity:.85;display:block;margin-top:3px;line-height:1.35}
+.stat small{font-size:10.5px;opacity:.6;display:block;line-height:1.35}
+.stat.warn b{color:#ffb59d}.stat.amber b{color:#ffd27a}
+nav{display:flex;gap:6px;padding:8px 14px 0;background:var(--head)}
+nav button{flex:1;min-height:42px;border:0;border-radius:10px 10px 0 0;background:rgba(255,255,255,.12);color:var(--headink);font:inherit;font-weight:700;font-size:14px;cursor:pointer;padding:8px 2px}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+main{flex:1;min-height:0;position:relative}
+.panel{position:absolute;inset:0;overflow-y:auto;padding:12px 14px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;-webkit-overflow-scrolling:touch}
+.panel.on{display:block}
+.wrap{max-width:1080px;margin:0 auto}
+.note{font-size:12.5px;color:var(--sub);line-height:1.6;margin-bottom:10px}
+.note b{color:var(--shu)}
+.note a{color:var(--ai2);font-weight:700}
+h2{font-family:"Shippori Mincho B1",serif;font-size:16px;margin:14px 0 8px}
+h2:first-child{margin-top:0}
+.teams{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.team{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--ai2);border-radius:12px;padding:12px}
+.team:nth-child(2){border-top-color:var(--shu)}.team:nth-child(3){border-top-color:var(--green)}
+.team h3{font-size:15px;margin-bottom:2px}.team .sub{font-size:11.5px;color:var(--sub);margin-bottom:8px}
+.team ul{list-style:none;font-size:13px;line-height:1.75}
+.team li::before{content:"・";color:var(--sub)}
+.team .out{margin-top:8px;font-size:12px;background:var(--chip);border-radius:8px;padding:7px 9px;line-height:1.55}
+.repos3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.repo3{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.repo3 .rn{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:900;font-size:14px;word-break:break-all}
+.repo3 .rr{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--shu);margin-bottom:3px}
+.repo3:nth-child(2) .rr{color:var(--ai2)}.repo3:nth-child(3) .rr{color:var(--amber)}
+.repo3 p{font-size:12.5px;color:var(--sub);line-height:1.65;margin:6px 0}
+.repo3 .canon{font-size:12px;font-weight:900;background:var(--chip);border-radius:8px;padding:6px 9px}
+.repo3 .iss{font-size:12.5px;line-height:1.7;margin-top:8px}
+.loclinks{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:4px 12px;font-size:12px;line-height:1.9}
+.loclink{color:var(--ai2);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;word-break:break-all}
+.loclink::before{content:"📁 "}
+.repo3 a{color:var(--ai2);font-weight:700}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.role{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.role .r{font-size:11px;font-weight:900;letter-spacing:.08em;color:var(--ai2)}
+.role .n{font-weight:900;font-size:15px;margin:2px 0 4px}
+.role p{font-size:12.5px;color:var(--sub);line-height:1.6}
+.sprint{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.sprint ol{margin-left:20px;font-size:14px;line-height:1.9}
+.sprint .due{font-weight:900;color:var(--shu)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rules .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:13px;line-height:1.8}
+.rules ul{margin-left:18px}
+.controls{position:sticky;top:-12px;background:var(--bg);padding:12px 0 8px;z-index:2}
+.search{width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;font-size:15px;padding:10px 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chips button{min-height:38px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;font:inherit;font-size:13px;font-weight:700;padding:6px 13px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ai);border-color:var(--ai);color:#fff}
+@media(prefers-color-scheme:dark){.chips button[aria-pressed=true]{color:#0d1830}}
+.count{font-size:12.5px;color:var(--sub);margin:2px 0 8px}
+.list{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.rwrap{border-bottom:1px solid var(--line)}
+.rwrap:last-child{border-bottom:0}
+.row{display:flex;gap:9px;align-items:center;padding:9px 12px;font-size:13.5px;width:100%;background:none;border:0;color:var(--ink);font-family:inherit;text-align:left;cursor:pointer;min-height:46px}
+.score{text-align:right;min-width:56px}
+.score b{font-family:"Shippori Mincho B1",serif;font-size:18px;line-height:1}
+.score small{font-size:10px;color:var(--sub)}
+.s-core{color:var(--shu)}.s-peripheral{color:var(--ai2)}.s-other{color:var(--sub)}
+.sbar{height:4px;border-radius:2px;margin-top:4px;background:linear-gradient(to right,transparent calc(31.6% - .5px),var(--sub) 31.6%,transparent calc(31.6% + .5px)),var(--chip)}
+.sbar i{display:block;height:100%;border-radius:2px;background:currentColor}
+.chev{color:var(--sub);font-size:12px;transition:transform .15s}
+.row[aria-expanded=true] .chev{transform:rotate(90deg)}
+.why{padding:4px 14px 12px 44px;background:var(--chip);font-size:13px}
+.why ul{list-style:none}
+.why li{display:flex;gap:10px;padding:2.5px 0;line-height:1.5}
+.why .pts{font-weight:900;min-width:44px;text-align:right;font-variant-numeric:tabular-nums}
+.why .tot{font-weight:900;margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+.why .lay{margin-top:6px;font-size:12px;color:var(--sub)}
+.why .lay span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-right:5px;font-weight:700;color:var(--ink)}
+.sortrow{display:flex;gap:6px;align-items:center;margin-top:8px;font-size:12.5px;color:var(--sub)}
+.sortrow button{min-height:34px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;font:inherit;font-size:12.5px;font-weight:700;padding:4px 12px;cursor:pointer}
+.sortrow button[aria-pressed=true]{background:var(--ai);border-color:var(--ai);color:#fff}
+@media(prefers-color-scheme:dark){.sortrow button[aria-pressed=true]{color:#0d1830}}
+.formula{background:var(--head);color:var(--headink);border-radius:12px;padding:14px 16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14.5px;line-height:1.9;overflow-wrap:anywhere}
+.scale{display:flex;border-radius:8px;overflow:hidden;margin:10px 0 4px;font-size:12.5px;font-weight:900;color:#fff;text-align:center}
+.scale div{flex:1;padding:8px 4px;line-height:1.45}
+.scale .sc-o{background:#7c8698}.scale .sc-p{background:var(--ai2)}.scale .sc-c{background:var(--shu)}
+@media(prefers-color-scheme:dark){.scale .sc-p{color:#0d1830}.scale .sc-c{color:#2a0d07}}
+.scale small{display:block;font-weight:700;opacity:.85}
+.weights{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.wrow{display:grid;grid-template-columns:76px 250px 1fr;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);align-items:baseline}
+.wrow:last-child{border-bottom:0}
+.wrow .wp{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:17px;color:var(--shu);white-space:nowrap}
+.wrow .wt{font-weight:900;font-size:13.5px;line-height:1.55}
+.wrow .wr{font-size:13px;color:var(--sub);line-height:1.65}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.diff .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:13px;line-height:1.75}
+.diff ul{margin-left:18px}
+.diff .up{color:var(--green);font-weight:900}.diff .dn{color:var(--shu);font-weight:900}
+.limits{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:13.5px;line-height:1.8}
+.limits ul{margin-left:18px}
+.st-warn{background:var(--amber)}
+.row .nm{font-weight:900;word-break:break-all}
+.row .ds{color:var(--sub);font-size:12.5px;flex:1;min-width:120px;line-height:1.45}
+.row .mt{color:var(--sub);font-size:11.5px;white-space:nowrap;text-align:right}
+.badge{font-size:10.5px;font-weight:900;border-radius:5px;padding:2px 6px;white-space:nowrap;color:#fff}
+.b-core{background:var(--shu)}.b-peripheral{background:var(--ai2)}.b-other{background:#7c8698}
+@media(prefers-color-scheme:dark){.b-core{color:#2a0d07}.b-peripheral{color:#0d1830}}
+.empty{padding:22px;text-align:center;color:var(--sub);font-size:13.5px}
+.bar{display:flex;height:26px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:900;color:#fff;margin-bottom:6px}
+.bar div{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap}
+.bar .m{background:var(--green);flex:51}.bar .o{background:var(--amber);flex:94}
+.cols{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;align-items:start}
+.colbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.colbox h3{font-size:14px;margin-bottom:8px}
+.names{list-style:none;font-size:13px;line-height:1.5;columns:2;column-gap:16px}
+.names li{break-inside:avoid;padding:2.5px 0;word-break:break-all}
+.cols .colbox:first-child .names{columns:1}
+.msum{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.msum span{background:var(--chip);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+table{width:100%;table-layout:fixed;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.5px}
+th:nth-child(1),td:nth-child(1){width:34%}th:nth-child(2),td:nth-child(2){width:44%}th:nth-child(3),td:nth-child(3){width:22%}
+td{word-break:break-word}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+th{font-size:11.5px;color:var(--sub);letter-spacing:.06em}
+tr:last-child td{border-bottom:0}
+.st{font-size:11px;font-weight:900;border-radius:5px;padding:2.5px 7px;display:inline-block;line-height:1.45;color:#fff;background:#7c8698}
+.st-ok{background:var(--green)}.st-plan{background:var(--ai2)}.st-no{background:var(--shu)}
+@media(prefers-color-scheme:dark){.st{color:#10141d}}
+.src{font-size:11.5px;color:var(--sub);margin-top:14px;line-height:1.7}
+
+.sdstats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:10px}
+.sdstat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.sdstat b{font-family:"Shippori Mincho B1",serif;font-size:30px;line-height:1;display:block}
+.sdstat span{font-size:11.5px;color:var(--sub);display:block;margin-top:4px;line-height:1.4}
+.sdstat.hl{border-top:4px solid var(--green)}.sdstat.warn2{border-top:4px solid var(--amber)}.sdstat.warn3{border-top:4px solid var(--shu)}
+.venn{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.venn .vrow{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:12.5px}
+.venn .vlab{min-width:118px;font-weight:900}
+.venn .vbar{flex:1;display:flex;height:24px;border-radius:7px;overflow:hidden;color:#fff;font-weight:900;font-size:12px}
+.venn .vbar div{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;padding:0 4px}
+.venn .vb{background:var(--green);min-width:58px}.venn .vs{background:var(--amber)}.venn .vp{background:var(--ai2)}
+@media(prefers-color-scheme:dark){.venn .vp{color:#0d1830}.venn .vb{color:#07231a}.venn .vs{color:#2a1c02}}
+.zones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:4px}
+.zone{border-radius:12px;padding:12px 14px;border:1.5px solid var(--line);background:var(--panel)}
+.zone.vm{border-color:var(--green)}.zone.ext{border-style:dashed}
+.zone h3{font-size:14.5px;margin-bottom:6px}
+.zone ul{list-style:none;font-size:13px;line-height:1.85}
+.zone .zn{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:17px}
+.zone p{font-size:12.5px;color:var(--sub);line-height:1.6;margin-top:6px}
+.sdgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;list-style:none}
+.sdgrid li{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-size:13px;line-height:1.45;min-width:0}
+.sdgrid .sn{font-weight:900;word-break:break-word}
+.sdgrid .ss{color:var(--sub);font-size:11.5px;word-break:break-all;display:block}
+.sdgrid li.r-core{border-left:5px solid var(--shu)}
+.sdgrid li.r-peripheral{border-left:5px solid var(--ai2)}
+.sdgrid li.r-other{border-left:5px solid #7c8698}
+.sdgrid .arr{color:var(--green);font-weight:900}
+.legend{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 2px}
+.recent{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.recent ol{margin-left:20px;font-size:13.5px;line-height:1.9;word-break:break-all}
+.recent .rd{color:var(--sub);font-size:12px}
+@media(max-width:680px){
+ .sdstats{grid-template-columns:repeat(3,1fr)}.zones{grid-template-columns:1fr}.venn .vlab{min-width:86px}
+ .stats{grid-template-columns:repeat(4,1fr);gap:5px;margin:8px 0 10px}
+ .stat{padding:6px 7px}.stat b{font-size:24px}.stat span{font-size:10px}.stat small{display:none}
+ header{padding:8px 10px 0}nav{padding:6px 10px 0}.panel{padding:10px 10px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+ .teams,.roles,.rules,.cols,.diff,.repos3,.loclinks{grid-template-columns:1fr}
+ .wrow{grid-template-columns:60px 1fr}.wrow .wr{grid-column:2}
+ .why{padding-left:14px}
+ nav button{font-size:11.5px;white-space:nowrap;padding:8px 1px}
+ .names{columns:2}.cols .colbox:first-child .names{columns:2}
+ .row{flex-wrap:wrap}.row .mt{margin-left:auto}
+ h1{font-size:17px}
+}
+@media print{
+ @page{size:A4;margin:12mm}
+ body{height:auto;overflow:visible;background:#fff;color:#111}
+ header{background:#fff;color:#111;padding:0}
+ .stat{border-color:#bbb;background:#fff}.stat.warn b,.stat.amber b{color:#111}
+ nav,.controls,.sortrow{display:none!important}
+ main{position:static}
+ .panel{position:static;display:block;overflow:visible;padding:10px 0;page-break-before:always}
+ .panel:first-child{page-break-before:auto}
+ .panel::before{content:attr(data-title);font-family:"Shippori Mincho B1",serif;font-size:17px;font-weight:800;display:block;margin-bottom:8px}
+ .list,.team,.role,.sprint,.rules .box,.colbox,table{border-color:#bbb}
+ .row{padding:4px 8px;font-size:11px;min-height:0}
+ .chev{display:none}
+ .why{display:none;padding:2px 8px 6px 30px;font-size:11px;background:#fff}
+ .rwrap.rel .why{display:block}
+ .badge,.bar,.scale,.sbar{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .weights,.formula,.diff .box,.limits{border-color:#bbb}
+ .wrow{break-inside:avoid}
+ .names{font-size:11px;columns:3}
+}
+
+/* split pages */
+.pagenav{display:flex;gap:6px;flex-wrap:wrap;padding:8px 14px;background:var(--head);border-bottom:1px solid rgba(255,255,255,.12)}
+.pagenav a{color:var(--headink);text-decoration:none;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.2);opacity:.85}
+.pagenav a:hover,.pagenav a.on{opacity:1;border-color:#7be495;background:rgba(123,228,149,.12)}
+main{flex:1;overflow:auto}
+.panel{display:block!important}
+</style>
+</head><body>
+<header><div class="hrow"><h1>民謡プロジェクト ダッシュボード</h1><span class="hdate">Space diff</span></div></header><nav class="pagenav"><a href="index.html">概要</a><a href="repos.html">repo一覧</a><a href="projects.html">project対応</a><a href="members.html">メンバー</a><a href="formula.html">数式・根拠</a><a class="on" href="spacediff.html">Space diff</a></nav><main><section class="panel" id="p-spacediff" data-title="Space diff"><div class="wrap">
+ <p class="note">VM内にある<b>Space 108件</b>と<b>project 147件</b>の対応diff（調査 2026-12-20）。両方あるのは<b>14件だけ</b>で、Spaceのみ94件・projectのみ133件と、ほとんどが片側だけに存在する。対応付けは調査データの判定によるもので、同名でなくても対応ありと判定された組を含む（例：azemichi-editor ↔ azemichi）。判定漏れの可能性は残る。</p>
+ <div class="sdstats">
+  <div class="sdstat"><b>108</b><span>Space 総数（VM内）</span></div>
+  <div class="sdstat"><b>147</b><span>project 総数（VM内）</span></div>
+  <div class="sdstat hl"><b>14</b><span>両方あり（対応あり）</span></div>
+  <div class="sdstat warn2"><b>94</b><span>Spaceのみ（対応projectなし）</span></div>
+  <div class="sdstat warn3"><b>133</b><span>projectのみ（対応Spaceなし）</span></div>
+ </div>
+ <div class="venn" aria-label="対応の割合">
+  <div class="vrow"><span class="vlab">Space 108</span><div class="vbar"><div class="vb" style="flex:14">両方 14</div><div class="vs" style="flex:94">Spaceのみ 94</div></div></div>
+  <div class="vrow"><span class="vlab">project 147</span><div class="vbar"><div class="vb" style="flex:14">両方 14</div><div class="vp" style="flex:133">projectのみ 133</div></div></div>
+ </div>
+ <h2>置き場の切り分け：VM内と外部ドライブ</h2>
+ <div class="zones">
+  <div class="zone vm"><h3>VM内（このdiffの対象）</h3>
+   <ul><li>Space <span class="zn">108</span> 件</li><li>project <span class="zn">147</span> 件</li><li>両方あり <span class="zn">14</span> ／ Spaceのみ 94 ／ projectのみ 133</li></ul>
+   <p>このタブの件数はすべてVM内のもの。Spaceは確認・表示用、projectは作業実体という役割分担に対して、対応が付いているのは14組だけ。</p></div>
+  <div class="zone ext"><h3>外部ドライブ（このdiffの対象外）</h3>
+   <ul><li><b>Box</b> ― 外部ドライブ</li><li><b>GitHub</b> ― 外部ドライブ（repo・Issue。調査300件は「repo一覧」タブ）</li><li><b>Dropbox</b> ― 外部ドライブ</li></ul>
+   <p>Box・GitHub・Dropboxはすべて外部ドライブとして扱い、VM内のSpace／project件数には含めない。外部ドライブ側の件数はこのタブでは未集計。</p></div>
+ </div>
+ <h2>民謡関連度（Space 108件の内訳）</h2>
+ <p class="note">コア<b>15</b>（民謡そのものが主題）／周辺<b>23</b>（サブちゃん・地域・ジン／スタンプ等の隣接題材）／その他<b>70</b>。名前と題材からの目安分類で、下のリストでは左の色帯とバッジで示す。</p>
+ <div class="legend"><span class="badge b-core">コア 15</span><span class="badge b-peripheral">周辺 23</span><span class="badge b-other">その他 70</span></div>
+ <div class="controls">
+  <input class="search" id="sd-q" type="search" placeholder="Space名・slug・project名で検索" aria-label="Space diff検索">
+  <div class="chips" id="sd-chips">
+   <button data-cat="all" aria-pressed="true">すべて</button>
+   <button data-cat="both" aria-pressed="false">両方あり 14</button>
+   <button data-cat="spaceOnly" aria-pressed="false">Spaceのみ 94</button>
+   <button data-cat="projectOnly" aria-pressed="false">projectのみ 133</button>
+   <button data-cat="core" aria-pressed="false">民謡コア 15</button>
+   <button data-cat="peripheral" aria-pressed="false">民謡周辺 23</button>
+  </div>
+ </div>
+ <div class="count" id="sd-count"></div>
+ <div id="sd-both-wrap"><h2>両方あり（14）― Space ↔ project</h2><ul class="sdgrid" id="sd-both"></ul></div>
+ <div id="sd-space-wrap"><h2>Spaceのみ（94）― 対応projectなし</h2><ul class="sdgrid" id="sd-space"></ul></div>
+ <div id="sd-proj-wrap"><h2>projectのみ（133）― 対応Spaceなし</h2><ul class="sdgrid" id="sd-proj"></ul></div>
+ <h2>最新Space（既知の最近分）</h2>
+ <div class="recent"><ol id="sd-recent"></ol>
+ <p class="note" style="margin:8px 0 0">Space一覧の取得元（artifact.list）は slug／name／placement のみを返し、<b>更新日時・共有状態は取得できない</b>。そのため全108件の最新順は作れず、ここは既知の最近作成分だけを別記したもの。日付が書かれていないものは作成日不明。</p></div>
+ <p class="src">出典：space-diff.json（2026-12-20 調査）。私的情報は載せていない。再共有・公開はしていない。</p>
+</div></section></main><script src="_split/data.js"></script><script src="_split/spacediff.js"></script>
+</body></html>
