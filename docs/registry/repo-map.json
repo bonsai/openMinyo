@@ -171,6 +171,22 @@
    "type": "出版（季刊ジン）",
    "repo": "bonsai/azemichi",
    "note": "四季に一枚、全5号 T0冬〜T4冬。A3横1枚・7帯を点線で切ってつなぐ絵巻形式。T0正本は a00/、実物は Dropbox /azemichi/a00/。2026-12-06 登録、2026-12-07 現行化"
+  },
+  {
+   "name": "ミンヨウレーダー",
+   "type": "アプリ（位置情報×音声の現地ガイド）",
+   "repo": "bonsai/minyo-radar",
+   "role": "アプリ ― 民謡レーダー（リアルGPS歩行で石碑へ案内・音声スカウター）",
+   "url": "https://github.com/bonsai/minyo-radar",
+   "note": "kaidou-minyou から分離（2026-12-20）。レーダーUI・音声スカウター（迷っていいとも！）・ADR×3・spec/ux.yaml・spec/ui.yaml・Android APK。スポットデータは複製せず kaidou-minyou を参照。UDC2026提出URL: openminyo-udc2026.pages.dev（#26 で openMinyo demo から引き取り）。2026-12-22 登録"
+  },
+  {
+   "name": "ゲームスゴロク（バーチャル専用）",
+   "type": "アプリ（盤面ゲーム）",
+   "repo": "bonsai/minyo-sugoroku",
+   "role": "アプリ ― ゲームスゴロク（バーチャル専用）の UI",
+   "url": "https://github.com/bonsai/minyo-sugoroku",
+   "note": "openMinyo demo の旅双六UIを分離（#110/#113、2026-12-22 ユーザー確定）。バーチャル専用・実到着はGPS判定（minyo-radar）と分離。盤面データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
   }
  ]
 }
