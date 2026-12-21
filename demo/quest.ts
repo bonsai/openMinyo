@@ -85,6 +85,9 @@ const RINGS_KM = [24, 16, 8]; // 輪ラベル（雰囲気。ゲーム内距離�
 let state: QuestState = QuestGame.start();
 let voiceOn = true;
 let testMode = false;
+let choiceOrder: [0 | 1, 0 | 1] = [0, 1];
+let shownIndex = -1;
+const correctDisplayPositions: number[] = [];
 
 const $ = (id: string): HTMLElement => document.getElementById(id) as HTMLElement;
 
@@ -144,12 +147,26 @@ function render(): void {
     walker.setAttribute("transform", "translate(200 " + (200 - r) + ")");
   }
 
-  // クイズカード
+  // クイズカード（問題ごとに表示順を混ぜる。誤答再描画では順序を維持）
   if (!state.done) {
+    if (shownIndex !== state.index) {
+      shownIndex = state.index;
+      choiceOrder = Math.random() < 0.5 ? [0, 1] : [1, 0];
+
+      // 最終問題まで正答位置が片側に偏った場合は、最後だけ反対側にして固定連打を防ぐ。
+      const previousPositions = new Set(correctDisplayPositions.slice(0, state.index));
+      const displayedAnswer = choiceOrder.indexOf(quiz.answer);
+      if (state.index === QUIZ.length - 1 &&
+          previousPositions.size === 1 &&
+          previousPositions.has(displayedAnswer)) {
+        choiceOrder = [choiceOrder[1], choiceOrder[0]];
+      }
+      correctDisplayPositions[state.index] = choiceOrder.indexOf(quiz.answer);
+    }
     $("qTier").textContent = quiz.tier;
     $("qText").textContent = quiz.q;
-    $("choice0").textContent = quiz.choices[0];
-    $("choice1").textContent = quiz.choices[1];
+    $("choice0").textContent = quiz.choices[choiceOrder[0]];
+    $("choice1").textContent = quiz.choices[choiceOrder[1]];
     ($("choice0") as HTMLButtonElement).disabled = false;
     ($("choice1") as HTMLButtonElement).disabled = false;
     const card = $("quizCard");
@@ -211,8 +228,8 @@ function init(): void {
     s.className = "ri"; s.title = (START_RI - i) + "里";
     track.appendChild(s);
   }
-  $("choice0").addEventListener("click", () => onAnswer(0));
-  $("choice1").addEventListener("click", () => onAnswer(1));
+  $("choice0").addEventListener("click", () => onAnswer(choiceOrder[0]));
+  $("choice1").addEventListener("click", () => onAnswer(choiceOrder[1]));
   document.querySelectorAll("#viewBar button").forEach(b => {
     b.addEventListener("click", () => setView((b as HTMLElement).dataset.v as any));
   });
@@ -223,6 +240,9 @@ function init(): void {
   });
   $("againBtn").addEventListener("click", () => {
     state = QuestGame.start();
+    choiceOrder = [0, 1];
+    shownIndex = -1;
+    correctDisplayPositions.length = 0;
     $("arrive").style.display = "none";
     $("questMain").style.display = "block";
     render();
