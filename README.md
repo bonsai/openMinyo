@@ -63,15 +63,23 @@
 ## UDC2026 デモ
 - 公開URL: https://openminyo-udc2026.pages.dev/
 - 2モード: **レーダー**（GPS・石碑の圏内で「粒」出現→タップ1再生→深度4層）／**旅双六**（GPS不要・審査員がその場で完走。サイコロで古道を進み、一里塚→石碑→宿場→石碑→祭りの輪踊りまで。8里32km=昔の1日）
-- 実装場所: `demo/index.html`
+- `demo/` は **UDC2026 提出用の凍結スナップショット**（暫定例外）。本 repo は企画管理に徹し、実装は各 repo で進める（2026-12-22 方針確認）
 
-### プレースホルダの差し替え箇所
+### 実装の正本（demo/ から分離済み・分離中）
+| 機能 | 正本 repo | 状態 |
+|---|---|---|
+| レーダー（GPS歩行・音声スカウター） | bonsai/minyo-radar | 移管中（#26） |
+| クエスト（リアル旅） | bonsai/minyo-quest | repo 作成済み（#114） |
+| ゲームスゴロク（バーチャル専用） | bonsai/minyo-sugoroku | repo 作成済み（#113） |
+| 共通文化データ | bonsai/minyo-db（正本予定）／現行: kaidou-minyou・zenkoku-seiha・odorahnya | 受け皿登録済み |
+
+### プレースホルダの差し替え箇所（demo/ 凍結中は触らない）
 | 項目 | 現在の値 | 差し替え方法 |
 |---|---|---|
-| 音源 | `demo/audio/sample.mp3` | 同パスまたは各 `SPOTS[*].audioUrl` を実際の音源ファイルへ置き換え |
-| 石碑座標 | `demo/index.html` 内の `SPOTS` 配列 | `lat`, `lng`, `radius_m` を実測値に更新 |
-| 深度4層の内容 | `layerKnow` / `layerUnderstand` / `layerVisit` / `layerJoin` | 各スポットの4フィールドを実データに更新 |
-| 双六マスの内容 | `demo/index.html` 内の `PATH` 配列 | 一里塚・宿場・道標の `text` と石碑 `idx` を実データに更新 |
+| 音源 | `demo/audio/sample.mp3` | 実装 repo 側で実音源に置き換え（demo/ は提出凍結） |
+| 石碑座標 | `demo/index.html` 内の `SPOTS` 配列 | 正本は kaidou-minyou `data/*.json`。demo/ は凍結 |
+| 深度4層の内容 | `layerKnow` / `layerUnderstand` / `layerVisit` / `layerJoin` | 各スポットの4フィールドを実データに更新（正本 repo 側で） |
+| 双六マスの内容 | `demo/index.html` 内の `PATH` 配列 | 実装 repo 側で実データに更新 |
 
 ## 対外の触れ込み（広報用の言い方）
 **「ITに詳しくない人のために、オープン民謡データベースを作る」**
