@@ -120,10 +120,10 @@
       "url": "https://github.com/bonsai/1919"
     },
     {
-      "repo": "bonsai/minyou-projects-collaborators",
+      "repo": "bonsai/open-minyo-collaborators",
       "role": "協力者データ ― 団体・個人の2層",
       "note": "2026-12-01 新設（private）。bonsai/1919 の構成を真似た協力者マスター",
-      "url": "https://github.com/bonsai/minyou-projects-collaborators"
+      "url": "https://github.com/bonsai/open-minyo-collaborators"
     },
     {
       "repo": "bonsai/takarabune",
@@ -144,13 +144,13 @@
       "repo": "bonsai/minyo-quest",
       "url": "https://github.com/bonsai/minyo-quest",
       "role": "アプリ ― ミンヨウクエスト（リアル旅）の UI",
-      "note": "minyou-projects demo のクエストUIを分離（#110/#114、2026-12-22 ユーザー確定）。リアル旅・実到着はGPS判定（minyo-radar）と分離。クイズ正答での「里」進行はデモ用の疑似表示（#101）。問題データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
+      "note": "openMinyo demo のクエストUIを分離（#110/#114、2026-12-22 ユーザー確定）。リアル旅・実到着はGPS判定（minyo-radar）と分離。クイズ正答での「里」進行はデモ用の疑似表示（#101）。問題データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
     },
     {
       "repo": "bonsai/minyo-db",
       "url": "https://github.com/bonsai/minyo-db",
       "role": "データ ― 共通文化データ（民謡DB）の正本予定。スコア・メタデータ・ゲームデータを集約",
-      "note": "2026-10-13 作成（現状 README のみ・空 repo）。minyou-projects が管理する共通DBの受け皿として登録（2026-12-22 ユーザー指示）。現行の正本は kaidou-minyou=場所 / zenkoku-seiha=曲と骨 / neo-minyo-land odorahnya=踊り抽出 のまま。minyo-db へデータが載った時点で参照先を切り替える"
+      "note": "2026-10-13 作成（現状 README のみ・空 repo）。openMinyo が管理する共通DBの受け皿として登録（2026-12-22 ユーザー指示）。現行の正本は kaidou-minyou=場所 / zenkoku-seiha=曲と骨 / neo-minyo-land odorahnya=踊り抽出 のまま。minyo-db へデータが載った時点で参照先を切り替える"
     }
   ],
   "canon_policy": {
@@ -190,7 +190,7 @@
       "repo": "bonsai/minyo-radar",
       "role": "アプリ ― 民謡レーダー（リアルGPS歩行で石碑へ案内・音声スカウター）",
       "url": "https://github.com/bonsai/minyo-radar",
-      "note": "kaidou-minyou から分離（2026-12-20）。レーダーUI・音声スカウター（迷っていいとも！）・ADR×3・spec/ux.yaml・spec/ui.yaml・Android APK。スポットデータは複製せず kaidou-minyou を参照。UDC2026提出URL: openminyo-udc2026.pages.dev（#26 で minyou-projects demo から引き取り）。2026-12-22 登録"
+      "note": "kaidou-minyou から分離（2026-12-20）。レーダーUI・音声スカウター（迷っていいとも！）・ADR×3・spec/ux.yaml・spec/ui.yaml・Android APK。スポットデータは複製せず kaidou-minyou を参照。UDC2026提出URL: openminyo-udc2026.pages.dev（#26 で openMinyo demo から引き取り）。2026-12-22 登録"
     },
     {
       "name": "ゲームスゴロク（バーチャル専用）",
@@ -198,7 +198,7 @@
       "repo": "bonsai/minyo-sugoroku",
       "role": "アプリ ― ゲームスゴロク（バーチャル専用）の UI",
       "url": "https://github.com/bonsai/minyo-sugoroku",
-      "note": "minyou-projects demo の旅双六UIを分離（#110/#113、2026-12-22 ユーザー確定）。バーチャル専用・実到着はGPS判定（minyo-radar）と分離。盤面データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
+      "note": "openMinyo demo の旅双六UIを分離（#110/#113、2026-12-22 ユーザー確定）。バーチャル専用・実到着はGPS判定（minyo-radar）と分離。盤面データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
     },
     {
       "name": "ミンヨウクエスト（リアル旅）",
@@ -206,7 +206,7 @@
       "repo": "bonsai/minyo-quest",
       "role": "アプリ ― ミンヨウクエスト（リアル旅）の UI",
       "url": "https://github.com/bonsai/minyo-quest",
-      "note": "minyou-projects demo のクエストUIを分離（#110/#114、2026-12-22 ユーザー確定）。リアル旅・実到着はGPS判定（minyo-radar）と分離。クイズ正答での「里」進行はデモ用の疑似表示。問題データは共通文化データの暫定スナップショット。2026-12-22 登録"
+      "note": "openMinyo demo のクエストUIを分離（#110/#114、2026-12-22 ユーザー確定）。リアル旅・実到着はGPS判定（minyo-radar）と分離。クイズ正答での「里」進行はデモ用の疑似表示。問題データは共通文化データの暫定スナップショット。2026-12-22 登録"
     },
     {
       "name": "民謡DB（共通文化データ）",
@@ -214,7 +214,7 @@
       "repo": "bonsai/minyo-db",
       "role": "データ ― 共通文化データ（民謡DB）の正本予定",
       "url": "https://github.com/bonsai/minyo-db",
-      "note": "minyou-projects が管理する共通DBの受け皿（2026-12-22 ユーザー指示で登録）。現状 README のみ。現行正本は kaidou-minyou=場所 / zenkoku-seiha=曲と骨 / neo-minyo-land odorahnya=踊り抽出。データ投入後に各 repo の uses 参照を minyo-db へ切り替える"
+      "note": "openMinyo が管理する共通DBの受け皿（2026-12-22 ユーザー指示で登録）。現状 README のみ。現行正本は kaidou-minyou=場所 / zenkoku-seiha=曲と骨 / neo-minyo-land odorahnya=踊り抽出。データ投入後に各 repo の uses 参照を minyo-db へ切り替える"
     }
   ]
 }
