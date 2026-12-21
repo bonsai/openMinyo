@@ -71,7 +71,7 @@
       "repo": "bonsai/open-minyo-org",
       "role": "団体 ― 任意団体オープンミンヨウの正本（理念・規約・名簿・活動報告・ブランド）",
       "url": "https://github.com/bonsai/open-minyo-org",
-      "note": "2026-12-22 新設。団体としての正本。プロジェクト管理は minyou-projects、実装は各 repo。minyo-brand からブランド・活動名を移管。"
+      "note": "2026-12-22 新設。団体としての正本。プロジェクト管理は minyou-projects、実装は各 repo。ブランドは minyo-brand が独立して管理。"
     },
     {
       "repo": "bonsai/minyou-projects",
@@ -157,6 +157,12 @@
       "url": "https://github.com/bonsai/minyo-db",
       "role": "データ ― 共通文化データ（民謡DB）の正本予定。スコア・メタデータ・ゲームデータを集約",
       "note": "2026-10-13 作成（現状 README のみ・空 repo）。openMinyo が管理する共通DBの受け皿として登録（2026-12-22 ユーザー指示）。現行の正本は kaidou-minyou=場所 / zenkoku-seiha=曲と骨 / neo-minyo-land odorahnya=踊り抽出 のまま。minyo-db へデータが載った時点で参照先を切り替える"
+    },
+    {
+      "repo": "bonsai/minyo-brand",
+      "role": "ブランド ― ブランド名・活動名の台帳（主催・プロダクション・カナル系・ユニット・民謡ブランド）",
+      "url": "https://github.com/bonsai/minyo-brand",
+      "note": "ブランド・活動名の正本。brand-list.md・activity-names.md が正本。対外資料ではヨコウチリサーチ・横内企画は封印中。2026-12-22 repo-map 登録"
     }
   ],
   "canon_policy": {
