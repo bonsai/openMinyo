@@ -5,25 +5,11 @@
  * - 視点切替: 2D / 2.5D / 3D（CSS transform アニメーション）
  * 純ロジック（QuestGame）と DOM 結合を分離し node で単体テスト可能
  */
-const QUIZ = [
-    { ri: 8, tier: "やさしい", q: "民謡（みんよう）は、だれの唄？", choices: ["土地でくらした人の唄", "テレビで作られた唄"], answer: 0,
-        hint1: "むかし、仕事や祭りでうたわれていたよ", hint2: "名前のない人たちの、暮らしの唄だよ" },
-    { ri: 7, tier: "やさしい", q: "盆踊りでたたく楽器は？", choices: ["太鼓", "ピアノ"], answer: 0,
-        hint1: "ドンドン。輪のまんなかで鳴るよ", hint2: "やぐらの上に乗る、丸くて大きなドラムだよ" },
-    { ri: 6, tier: "やさしい", q: "道ばたの石碑は、なにをのこす石？", choices: ["ものがたり", "じゃまもの"], answer: 0,
-        hint1: "わりと身近にあるよ。よーく見てみて", hint2: "唄の一節や、昔の出来事が刻まれているんだ" },
-    { ri: 5, tier: "ふつう", q: "仕事の唄が生まれるのは、どんなとき？", choices: ["みんなで働くとき", "ひとりで寝るとき"], answer: 0,
-        hint1: "槌や杵の音に、息を合わせたんだ", hint2: "重い作業のリズムが、そのまま唄のリズムになったんだ" },
-    { ri: 4, tier: "ふつう", q: "「地搗（じつき）」ってなに？", choices: ["土を突き固める仕事", "地面を掘る遊び"], answer: 0,
-        hint1: "ドスン、ドスン。土の音がそのままリズム", hint2: "大きな杵で土を叩いて、地面を固める仕事だよ" },
-    { ri: 3, tier: "ふつう", q: "大窪の地搗唄の音源がきける場所は？", choices: ["和歌山県文化情報アーカイブ", "うみのそこ"], answer: 0,
-        hint1: "県のアーカイブに、音がのこってるよ", hint2: "wave.pref.wakayama.lg.jp の文化アーカイブだよ" },
-    { ri: 2, tier: "深い", q: "石碑のまわりで、むかしおこなわれていたのは？", choices: ["地搗きの実演と収穫祭", "マラソン大会"], answer: 0,
-        hint1: "秋。みんなで杵をふったんだ", hint2: "収穫を神さまにささげる、暮らしの行事だったよ" },
-    { ri: 1, tier: "深い", q: "唄をこれからものこす方法は？", choices: ["うたいつぐ・きろくする", "わすれる"], answer: 0,
-        hint1: "口から口へ。だから、きいてほしい", hint2: "きみが歌えば、それがいちばんの保存だよ" }
-];
-const START_RI = 8;
+const DATA = (typeof window !== "undefined" && window.QUEST_DATA) ? window.QUEST_DATA : null;
+const QUIZ = DATA
+    ? DATA.quizzes.map(function (d) { return { ri: d.ri, tier: d.tier, q: d.q, choices: [d.choices[0], d.choices[1]], answer: (d.answer === 1 ? 1 : 0), hint1: d.hints[0], hint2: d.hints[1] }; })
+    : [];
+const START_RI = DATA ? DATA.startRi : 8;
 /** 純ロジック: 状態機械（DOM に依存しない） */
 class QuestGame {
     static start() {
@@ -62,7 +48,7 @@ class QuestGame {
     }
 }
 /* ───────────── DOM 結合 ───────────── */
-const STONE = { name: "大窪の石碑", place: "海南市下津町大窪", glyph: "🪨" };
+const STONE = DATA ? DATA.stone : { name: "石碑", place: "", glyph: "🪨" };
 const RINGS_KM = [24, 16, 8]; // 輪ラベル（雰囲気。ゲーム内距離は里で管理）
 let state = QuestGame.start();
 let voiceOn = true;
