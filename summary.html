@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>オープンミンヨウ ― まとめ</title>
+<style>
+  :root{ color-scheme:dark; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:radial-gradient(circle at 50% 30%, #14301c 0%, #0d1b12 70%); color:#eef4ea;
+        font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; min-height:100vh; }
+  .wrap{ max-width:960px; margin:0 auto; padding:28px 18px 60px; }
+  h1{ font-size:22px; letter-spacing:.12em; margin:0 0 4px; }
+  .sub{ font-size:12px; letter-spacing:.25em; opacity:.7; margin-bottom:20px; }
+  h2{ font-size:14px; letter-spacing:.15em; color:#9fd6a8; border-left:3px solid #2c5a36; padding-left:10px; margin:28px 0 12px; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
+  a.card,div.card{ display:block; background:rgba(20,48,28,.85); border:1px solid #2c5a36; border-radius:12px;
+          padding:12px 14px; text-decoration:none; color:#eef4ea; }
+  a.card:hover{ border-color:#7be495; }
+  .card .t{ font-weight:700; font-size:14px; margin-bottom:3px; }
+  .card .d{ font-size:11.5px; color:#9fd6a8; line-height:1.55; }
+  .card .loc{ font-size:10.5px; color:#ffd166; margin-top:5px; font-family:ui-monospace,Menlo,monospace; word-break:break-all; }
+  .note{ font-size:12px; color:#cfe6cf; opacity:.85; line-height:1.7; background:rgba(255,209,102,.08);
+         border:1px solid rgba(255,209,102,.35); border-radius:10px; padding:10px 14px; margin:14px 0; }
+  table{ width:100%; border-collapse:collapse; font-size:12.5px; }
+  th,td{ border:1px solid #2c5a36; padding:7px 10px; text-align:left; vertical-align:top; }
+  th{ background:rgba(44,90,54,.35); color:#9fd6a8; font-size:11.5px; letter-spacing:.08em; }
+  td a{ color:#7be495; }
+  .pill{ display:inline-block; font-size:10.5px; border-radius:999px; padding:2px 9px; margin-right:4px; }
+  .p-done{ background:#1c3a26; color:#7be495; border:1px solid #2c5a36; }
+  .p-wip{ background:rgba(255,209,102,.12); color:#ffd166; border:1px solid rgba(255,209,102,.4); }
+  .p-todo{ background:rgba(255,120,120,.1); color:#ff9d9d; border:1px solid rgba(255,120,120,.35); }
+  footer{ margin-top:40px; font-size:11px; opacity:.55; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>オープンミンヨウ</h1>
+  <div class="sub">まとめ ― 企画管理ハブ（2026-12-22 時点）</div>
+
+  <div class="note">
+    民謡と民踊（盆踊り・祭り）をあつかうオープンデータ基盤。<b>この repo は企画管理に徹し、実装は各 repo</b>。
+    結合は契約（related.json / repo-map.json）のみ。表記は「オープンミンヨウ」に固定（「オープン民謡」は不使用）。
+  </div>
+
+  <h2>いまの状態（2026-12-22）</h2>
+  <div class="grid">
+    <div class="card"><div class="t">UDC2026 提出</div><div class="d">締切 12/27 23:59。公開URL稼働中・demo/ は凍結スナップショット</div></div>
+    <div class="card"><div class="t">実装 repo 分離</div><div class="d">minyo-radar / minyo-quest / minyo-sugoroku / minyo-db の4本に分離済み（#109/#110/#113/#114）</div></div>
+    <div class="card"><div class="t">民謡8入口</div><div class="d">企画を8入口に絞り repo にひもづけ済み。貼る（スタンプ）と話す（和田の井戸）の置き場は未定</div></div>
+    <div class="card"><div class="t">登録簿</div><div class="d">docs/registry/repo-map.json が正本。minyo-quest/sugoroku/db 登録済み</div></div>
+  </div>
+
+  <h2>民謡8入口 → repo</h2>
+  <table>
+    <tr><th>#</th><th>入口</th><th>ひもづく repo / プロジェクト</th><th>状態</th></tr>
+    <tr><td>1</td><td>読む（ジン）</td><td><a href="https://github.com/bonsai/minyo-magazine">minyo-magazine</a> / <a href="https://github.com/bonsai/min-yoh-abc">min-yoh-abc</a> / <a href="https://github.com/bonsai/azemichi">azemichi</a> / <a href="https://github.com/bonsai/takarabune">takarabune</a></td><td><span class="pill p-done">稼働</span></td></tr>
+    <tr><td>2</td><td>貼る（スタンプ）</td><td>専用 repo 未定（企画のみ。関連: <a href="https://github.com/bonsai/minyo-abc-receipt">minyo-abc-receipt</a>）</td><td><span class="pill p-todo">置き場未定</span></td></tr>
+    <tr><td>3</td><td>聞く（ポッドキャスト）</td><td><a href="https://github.com/bonsai/minyou-de-yoisho">minyou-de-yoisho</a>（private）＋ <a href="https://github.com/bonsai/neo-minyo-land">neo-minyo-land</a></td><td><span class="pill p-wip">企画中</span></td></tr>
+    <tr><td>4</td><td>集める（クエスト）</td><td><a href="https://github.com/bonsai/minyo-quest">minyo-quest</a> / <a href="https://github.com/bonsai/minyo-sugoroku">minyo-sugoroku</a> / <a href="https://github.com/bonsai/minyo-report-card-db">minyo-report-card-db</a></td><td><span class="pill p-done">repo作成済</span></td></tr>
+    <tr><td>5</td><td>探す（レーダー）</td><td><a href="https://github.com/bonsai/minyo-radar">minyo-radar</a></td><td><span class="pill p-wip">移管中（#26）</span></td></tr>
+    <tr><td>6</td><td>見る（踊りの棋譜）</td><td><a href="https://github.com/bonsai/zenkoku-seiha">zenkoku-seiha</a> bone/ → <a href="https://github.com/bonsai/psyche-effect">psyche-effect</a></td><td><span class="pill p-done">正本あり</span></td></tr>
+    <tr><td>7</td><td>話す（和田の井戸）</td><td>チャット／担い手募集掲示板。掲示板 repo 未定</td><td><span class="pill p-todo">置き場未定</span></td></tr>
+    <tr><td>8</td><td>選ぶ（名曲じゃんけん）</td><td><a href="https://github.com/bonsai/zenkoku-seiha">zenkoku-seiha</a> songs.json（gotouchi-song-daily）</td><td><span class="pill p-wip">dig中</span></td></tr>
+  </table>
+
+  <h2>アプリ repo（実装の正本）</h2>
+  <table>
+    <tr><th>repo</th><th>役割</th><th>状態</th></tr>
+    <tr><td><a href="https://github.com/bonsai/minyo-radar">bonsai/minyo-radar</a></td><td>レーダー（リアルGPS歩行・音声スカウター）</td><td>demo/ から移管中（#26）</td></tr>
+    <tr><td><a href="https://github.com/bonsai/minyo-quest">bonsai/minyo-quest</a></td><td>ミンヨウクエスト（リアル旅）UI</td><td>作成済み・tests 15 pass（#114）</td></tr>
+    <tr><td><a href="https://github.com/bonsai/minyo-sugoroku">bonsai/minyo-sugoroku</a></td><td>ゲームスゴロク（バーチャル専用）</td><td>作成済み（#113 CLOSED）</td></tr>
+    <tr><td><a href="https://github.com/bonsai/minyo-db">bonsai/minyo-db</a></td><td>共通文化データ（民謡DB）正本予定</td><td>受け皿登録済み・データ未投入</td></tr>
+  </table>
+
+  <h2>データ正本</h2>
+  <table>
+    <tr><th>対象</th><th>正本 repo</th></tr>
+    <tr><td>場所（スポット・ルート）</td><td><a href="https://github.com/bonsai/kaidou-minyou">kaidou-minyou</a> data/&lt;県&gt;.json</td></tr>
+    <tr><td>曲と動き（songs・bone）</td><td><a href="https://github.com/bonsai/zenkoku-seiha">zenkoku-seiha</a> prefectures/ ・ bone/</td></tr>
+    <tr><td>自治体</td><td><a href="https://github.com/bonsai/1919">1919</a></td></tr>
+    <tr><td>協力者</td><td><a href="https://github.com/bonsai/open-minyo-collaborators">open-minyo-collaborators</a>（private）</td></tr>
+    <tr><td>踊り抽出</td><td>neo-minyo-land odorahnya/</td></tr>
+    <tr><td>共通DB（予定）</td><td><a href="https://github.com/bonsai/minyo-db">minyo-db</a>（現行正本を集約予定）</td></tr>
+  </table>
+
+  <h2>直近のブロッカー / 次</h2>
+  <table>
+    <tr><th>項目</th><th>状態</th></tr>
+    <tr><td>bones.ai takt-runtime server 未コミット</td><td><span class="pill p-wip">別セッション</span></td></tr>
+    <tr><td>minyo-quest / minyo-sugoroku repo 作成</td><td><span class="pill p-done">完了（#113/#114）</span></td></tr>
+    <tr><td>加茂郷フィールド実証（実写真/GPS/音声）</td><td><span class="pill p-wip">シミュレーション中（#21）</span></td></tr>
+    <tr><td>Epsilon バグ #112（浮動小数点境界）</td><td><span class="pill p-todo">12/27 後に修正</span></td></tr>
+    <tr><td>demo/ 削除＋URLリダイレクト</td><td><span class="pill p-todo">minyo-radar #26 完了後に三者まとめて</span></td></tr>
+    <tr><td>スタンプ・和田の井戸の置き場決定</td><td><span class="pill p-todo">未定</span></td></tr>
+  </table>
+
+  <h2>リンク</h2>
+  <div class="grid">
+    <a class="card" href="index.html"><div class="t">index.html</div><div class="d">コンテンツハブ（5区分＋8入口）</div></a>
+    <a class="card" href="docs/kanban/minyo-project-dashboard.html"><div class="t">ダッシュボード</div><div class="d">体制・repo一覧・メンバー・数式根拠</div></a>
+    <a class="card" href="docs/kanban/board.md"><div class="t">カンバン board.md</div><div class="d">Issue ベースの進行管理</div></a>
+    <a class="card" href="docs/registry/repo-map.json"><div class="t">repo-map.json</div><div class="d">登録簿の正本</div></a>
+    <a class="card" href="https://openminyo-udc2026.pages.dev/" target="_blank" rel="noopener"><div class="t">UDC2026 デモ</div><div class="d">提出URL（凍結中）</div></a>
+    <a class="card" href="https://github.com/bonsai/openMinyo/issues" target="_blank" rel="noopener"><div class="t">Issues</div><div class="d">進行管理は Issue が正</div></a>
+  </div>
+
+  <footer>bonsai/openMinyo ― 企画管理ハブ。実装は各 repo、結合は契約のみ。表記：オープンミンヨウ。</footer>
+</div>
+</body>
+</html>
