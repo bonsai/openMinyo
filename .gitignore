@@ -1,2 +1,4 @@
 .wrangler/
-.takt/\nISSUE_TEMPLATE/
+.takt/
+ISSUE_TEMPLATE/
+docs/next-contest/
