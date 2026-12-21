@@ -1,4 +1,4 @@
-/*
+﻿/*
  * デプロイスモークテスト（ゼロ依存・node demo/tests/smoke.test.mjs [baseUrl]）
  * - baseUrl の実配信物を fetch して検証する（ローカルファイルを見ない）
  * - quest-ja.js + quest.js を window モックで eval し、デプロイ済みコードに対して状態遷移を検証
@@ -73,24 +73,27 @@ try {
     t(`問題数 ${qs.length}（startRi=${DATA.startRi} と一致）`, qs.length === DATA.startRi);
     t("ri が降順（8..1）", qs.map(q => q.ri).join(",") === Array.from({ length: DATA.startRi }, (_, i) => String(DATA.startRi - i)).join(","));
     t("全問 2 択・正答 0/1・ヒント 2 件", qs.every(q => q.choices.length === 2 && (q.answer === 0 || q.answer === 1) && q.hints.length === 2));
-    t("難易度カーブ（やさしい→深い）", qs[0].tier !== qs[qs.length - 1].tier);
+    t("難易度カーブ（easy→deep）", qs[0].tier !== qs[qs.length - 1].tier);
 
-    let s = QG.start();
+    const g = new QG(DATA); /* #97: データ注入 */
+    let s = g.start();
     t("start: ri=startRi・未達", s.ri === DATA.startRi && !s.done);
     const before = { ...s };
-    const w1 = QG.answer(s, (s => s === 0 ? 1 : 0)(QG.current(s).answer));
+    const w1 = g.answer(s, (s => s === 0 ? 1 : 0)(g.current(s).answer));
     t("誤答: ri 不変・wrongCount 1・非破壊", w1.state.ri === before.ri && w1.state.wrongCount === 1 && s.wrongCount === 0 && w1.result === "wrong");
-    t("誤答 1 回目は hint1", QG.hintFor(w1.state) === QG.current(w1.state).hint1);
-    const w2 = QG.answer(w1.state, (s => s === 0 ? 1 : 0)(QG.current(w1.state).answer));
-    t("誤答 2 回目は hint2（じょじょに）", QG.hintFor(w2.state) === QG.current(w2.state).hint2);
+    t("誤答 1 回目は hint1", g.hintFor(w1.state) === g.current(w1.state).hint1);
+    const w2 = g.answer(w1.state, (s => s === 0 ? 1 : 0)(g.current(w1.state).answer));
+    t("誤答 2 回目は hint2（じょじょに）", g.hintFor(w2.state) === g.current(w2.state).hint2);
 
-    let cur = QG.start();
-    for (let i = 0; i < DATA.startRi; i++) cur = QG.answer(cur, QG.current(cur).answer).state;
+    let cur = g.start();
+    for (let i = 0; i < DATA.startRi; i++) cur = g.answer(cur, g.current(cur).answer).state;
     t("全問正答で圏内（ri=0・done）", cur.ri === 0 && cur.done === true);
-    t("approach: 0→1", QG.approach(QG.start()) === 0 && QG.approach(cur) === 1);
+    t("approach: 0→1", g.approach(g.start()) === 0 && g.approach(cur) === 1);
 
-    // 既知の境界（#97 未対応なら FAIL になる=テストが指摘を保持する）
-    t("境界: done 後の answer は変化させない", QG.answer(cur, 0).state.done === true);
+    // 境界（#97: done 後は ignored・不正データは例外）
+    t("境界: done 後の answer は ignored", g.answer(cur, g.current(cur).answer).result === "ignored");
+    let threw = false; try { new QG({ ...DATA, startRi: 0 }); } catch (e) { threw = true; }
+    t("境界: startRi=0 で例外", threw);
   } else {
     t("QuestGame / QUEST_DATA が取れない", false);
   }
