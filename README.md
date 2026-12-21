@@ -63,7 +63,7 @@
 ## UDC2026 デモ
 - 公開URL: https://openminyo-udc2026.pages.dev/
 - 2モード: **レーダー**（GPS・石碑の圏内で「粒」出現→タップ1再生→深度4層）／**旅双六**（GPS不要・審査員がその場で完走。サイコロで古道を進み、一里塚→石碑→宿場→石碑→祭りの輪踊りまで。8里32km=昔の1日）
-- `demo/` は **UDC2026 提出用の凍結スナップショット**（暫定例外）。本 repo は企画管理に徹し、実装は各 repo で進める（2026-12-22 方針確認）
+- `demo/` は削除済み。提出URLは minyo-radar が配信（openminyo-udc2026.pages.dev）。本 repo は企画管理に徹し、実装は各 repo で進める
 
 ### 実装の正本（demo/ から分離済み・分離中）
 | 機能 | 正本 repo | 状態 |
@@ -76,7 +76,7 @@
 ### プレースホルダの差し替え箇所（demo/ 凍結中は触らない）
 | 項目 | 現在の値 | 差し替え方法 |
 |---|---|---|
-| 音源 | `demo/audio/sample.mp3` | 実装 repo 側で実音源に置き換え（demo/ は提出凍結） |
+| 音源 | `demo/audio/sample.mp3` | 実装 repo 側で実音源に置き換え（minyo-radar が配信） |
 | 石碑座標 | `demo/index.html` 内の `SPOTS` 配列 | 正本は kaidou-minyou `data/*.json`。demo/ は凍結 |
 | 深度4層の内容 | `layerKnow` / `layerUnderstand` / `layerVisit` / `layerJoin` | 各スポットの4フィールドを実データに更新（正本 repo 側で） |
 | 双六マスの内容 | `demo/index.html` 内の `PATH` 配列 | 実装 repo 側で実データに更新 |

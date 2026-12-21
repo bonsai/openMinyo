@@ -245,7 +245,7 @@ main{flex:1;overflow:auto}
  <h2>openMinyo 最新コミット（2026-12-22）</h2>
  <p class="note">デモが<b>公開URLで稼働中</b>（minyo-radar が配信・提出URL不変）：<a href="https://openminyo-udc2026.pages.dev" target="_blank" rel="noopener">openminyo-udc2026.pages.dev</a>。openMinyo は<b>企画管理に徹する</b>方針を確認し、<code>demo/</code> は UDC2026 提出用の凍結スナップショットとして扱う（実装の正本は各 repo）。</p>
  <div class="recent"><ol>
-  <li><b>e705e6a</b> README の UDC2026 デモ節を更新 ― demo/ は提出凍結、実装正本は各repo（#109）</li>
+  <li><b>e705e6a</b> README の UDC2026 デモ節を更新 ― minyo-radar が配信、実装正本は各repo（#109）</li>
   <li><b>73bc42d</b> repo-map に minyo-db を登録（共通文化データの正本予定）</li>
   <li><b>6d9b5dd</b> repo-map に minyo-quest を登録（#114）</li>
   <li><b>54b05b9</b> repo-map に minyo-radar と minyo-sugoroku を登録（#113/#26）</li>
@@ -281,7 +281,7 @@ main{flex:1;overflow:auto}
   <div class="repo3"><div class="rr">クエスト（リアル旅）</div><div class="rn">bonsai/minyo-quest</div>
    <p>現地を歩く民謡クイズ。実到着は GPS 判定、正答での「里」進行はデモ用疑似表示。</p>
    <div class="canon">クエスト UI 正本（quest.html/js/ts）</div>
-   <div class="iss">Issue：<a href="https://github.com/bonsai/openMinyo/issues/114" target="_blank" rel="noopener">#114 repo 作成</a>（repo 作成・repo-map 登録済み。demo/ 削除は #114 残タスク）<br><a href="file:///C:/Users/dance/WORKSPACE/projects/minyo-quest/">📁 ローカル: minyo-quest/</a></div></div>
+   <div class="iss">Issue：<a href="https://github.com/bonsai/openMinyo/issues/114" target="_blank" rel="noopener">#114 repo 作成</a>（repo 作成・repo-map 登録済み。demo/ 削除済み（#114/#57 解決））<br><a href="file:///C:/Users/dance/WORKSPACE/projects/minyo-quest/">📁 ローカル: minyo-quest/</a></div></div>
   <div class="repo3"><div class="rr">スゴロク（バーチャル専用）</div><div class="rn">bonsai/minyo-sugoroku</div>
    <p>GPS を使わないバーチャル盤面のみ。minyo-radar には残さない（#110 決定）。</p>
    <div class="canon">スゴロク UI 正本（index.html）</div>
@@ -426,12 +426,12 @@ main{flex:1;overflow:auto}
  </div>
  <h2>直近スプリント（〜2026-12-27 UDC締切）</h2>
  <div class="sprint"><ol>
-  <li>UDC本応募の完成・提出 <span class="due">12/27 23:59</span>（主役は通信簿＋レーダーの一組）。デモは公開URL稼働中・旅双六モード追加済み、企画書は最終稿（12/21）をコミット済み。<b>demo/ は提出凍結</b>。レーダー・スゴロクは各 repo へ移管済み、クエストは #114 で移管中</li>
+  <li>UDC本応募の完成・提出 <span class="due">12/27 23:59</span>（主役は通信簿＋レーダーの一組）。デモは公開URL稼働中・旅双六モード追加済み、企画書は最終稿（12/21）をコミット済み。<b>demo/ は提出凍結</b>。レーダー・スゴロクは各 repo へ移管済み、クエストは #114 で移管済み</li>
   <li>ヒアリング回答回収（<span class="due">12/25期限</span>）と通信簿DB反映</li>
   <li>テーマ選択の判断（openMinyo #24）：教育・政治で重点優遇を狙うか、生活・文化・地域アーカイブでいくか。交通は主題にしない</li>
   <li>核の言語化：古代と外部に開くツール（#25）／小説風謎解きとクイズと選択して進む民踊レーダー（#26）。企画書最終稿（12/21）に反映しコミット済み（6517c9f）。個人名は出さない決定（6d7523a）</li>
   <li>3リポジトリ連携（openMinyo #45・#46／minyo-paper-survey #5／udc-analysis #3）はIssue作成まで。連携のためのファイル変更・実装はこれから</li>
-  <li><b>実装 repo 分離（#109/#110/#113/#114）</b>：minyo-radar（レーダ）・minyo-quest（クエスト・作成済み）・minyo-sugoroku（スゴロク・作成済み）・minyo-db（共通DB受け皿・登録済み）。demo/ 削除は #114（クエスト移管）完了後。URLリダイレクトは minyo-radar が /sugoroku/ を配信中</li>
+  <li><b>実装 repo 分離（#109/#110/#113/#114）</b>：minyo-radar（レーダ）・minyo-quest（クエスト・作成済み）・minyo-sugoroku（スゴロク・作成済み）・minyo-db（共通DB受け皿・登録済み）。demo/ 削除済み。URLリダイレクトは minyo-radar が /sugoroku/ を配信中</li>
  </ol></div>
  <h2>運用</h2>
  <div class="rules">
