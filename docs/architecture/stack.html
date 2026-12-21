@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Minyo｜Technical Stack & Geo-XR</title>
+<style>
+:root{color-scheme:light;--ink:#18232c;--muted:#61717c;--line:#d7dfe4;--paper:#f5f7f8;--green:#e8f2eb;--blue:#e9f0fb;--orange:#fff1df;--purple:#f1ebf7;--teal:#e7f3f4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;line-height:1.65}
+header{padding:42px max(22px,calc((100% - 1120px)/2));background:#172b27;color:white}header p{color:#c9d8d2;margin:.4rem 0}h1{font-size:clamp(28px,5vw,46px);line-height:1.2;margin:0}main{max-width:1120px;margin:auto;padding:28px 20px 70px}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 24px}nav a,.link{color:#185b50;text-decoration:none;border-bottom:1px solid #8ba99f}
+section{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}h2{margin:0 0 12px;font-size:23px}h3{margin:0 0 6px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{padding:16px;border-radius:12px;border:1px solid var(--line)}.data{background:var(--green)}.contract{background:var(--blue)}.app{background:var(--orange)}.xr{background:var(--teal)}.optional{background:var(--purple)}
+small,.muted{color:var(--muted)}img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:white}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f1f4f5}
+code{background:#eef1f3;padding:2px 5px;border-radius:5px}.pill{display:inline-block;border:1px solid #b8c7c2;border-radius:99px;padding:2px 9px;font-size:12px;margin:2px}
+footer{color:var(--muted);font-size:13px;padding:20px 0}@media(max-width:600px){section{padding:16px}th,td{font-size:13px;padding:7px}}
+</style></head><body>
+<header><h1>Open Minyo<br>Technical Stack & Geo-XR</h1><p>文化データをつなぎ、歩いて発見し、移動できなくても遊べる。</p><p><span class="pill">Architecture proposal</span><span class="pill">2026-12-21</span><span class="pill">XRは後続実験</span></p></header>
+<main><nav><a href="#overview">全体構成</a><a href="#stack">技術スタック</a><a href="#contracts">データ契約</a><a href="#xr">Geo-XR</a><a href="#files">設計ファイル</a></nav>
+<section id="overview"><h2>1. 全体構成</h2><p>openMinyoは企画・設計・登録簿を持つハブ。データの正本とアプリの実装は、それぞれの所有リポジトリに置きます。アプリ間は共通IDと参照契約で接続します。</p><img src="stack.svg" alt="Open Minyo technical stack and Geo-XR architecture"><p class="muted">図は提案アーキテクチャ。現行実装と今後の候補を分けて記載しています。</p></section>
+<section id="stack"><h2>2. 技術スタック</h2><div class="grid">
+<div class="card data"><h3>データ正本</h3><p><b>kaidou-minyou</b><br>場所・街道・スポット</p><p><b>zenkoku-seiha</b><br>曲・音源・踊り・ボーン</p><p><b>1919</b><br>自治体マスター</p></div>
+<div class="card contract"><h3>共通契約</h3><p>安定ID / GeoJSON / WGS84</p><p>出典・根拠・確度・権利・公開範囲</p><p>JSON / JSONL / YAML</p></div>
+<div class="card app"><h3>アプリ</h3><p><b>minyo-radar</b><br>GUIDE / GAMEの実装先</p><p><b>UDC demo</b><br>HTML / CSS / JavaScript / SVG</p></div>
+<div class="card optional"><h3>提案技術</h3><p>TypeScript / Vite</p><p>MapLibre GL JS（地図候補）</p><p>Three.js（3Dが必要な場合のみ）</p><p>候補技術はADRで採否を決める。</p></div></div></section>
+<section id="contracts"><h2>3. データ契約</h2><table><tr><th>契約</th><th>内容</th></tr><tr><td>Stable IDs</td><td>song_id / spot_id / municipality_code / organization_id / event_id / source_id</td></tr><tr><td>位置</td><td>GeoJSON・WGS84。点・線・面、位置精度、対象時代を保持。</td></tr><tr><td>根拠</td><td>確認された事実／伝承／証言／仮説／演出を区別。</td></tr><tr><td>権利</td><td>出典、ライセンス、確認日、公開範囲、更新主体を追跡。</td></tr><tr><td>個人履歴</td><td>非公開が既定。本人の意思で共有・削除できる設計。</td></tr></table></section>
+<section id="xr"><h2>4. Geo-XR｜古層を歩いて知る</h2><p>XRは目的ではなく、土地に重なる文化の層を理解するための任意レイヤーです。現在地・古道・祭礼・歴史地名・民謡・踊り・研究資料を、時代と出典を示して重ねます。</p><div class="grid">
+<div class="card"><h3>XR-0｜2Dと時間レイヤー</h3><p>地図・古道・歴史地名・出典・確度。まずここを成立させる。</p><span class="pill">基盤活用</span></div>
+<div class="card"><h3>XR-1｜カメラ重畳</h3><p>方角マーカー、距離ヒント、短い音声。権限がある時だけ。</p><span class="pill">PoC候補</span></div>
+<div class="card"><h3>XR-2｜空間3D</h3><p>古道・景観・踊りの動きを必要な範囲だけ3D表示。</p><span class="pill">検証後</span></div>
+<div class="card"><h3>XR-3｜WebXR</h3><p>対応端末で没入型ARを探索。全端末対応は前提にしない。</p><span class="pill">探索段階</span></div></div>
+<h3 style="margin-top:18px">必須の代替ルート</h3><p>XR非対応・カメラ拒否・GPS拒否でも、2D地図、文字、音声、GPSなしGAME MODEで同じ文化情報に到達できます。</p><p><b>安全と文化的配慮：</b>歩きながら画面を見続けさせない。私有地・神聖な場所・個人宅の精密位置は公開しない。史実・伝承・仮説・演出を混同しない。顔認識や常時録画、バックグラウンド追跡は行わない。</p><p><a class="link" href="geo-xr.md">Geo-XR詳細仕様（Markdown）</a></p></section>
+<section id="files"><h2>5. 設計ファイル</h2><div class="grid">
+<div class="card"><h3>SVG</h3><a class="link" href="stack.svg">stack.svg</a><p class="muted">全体アーキテクチャ図</p></div>
+<div class="card"><h3>YAML</h3><a class="link" href="stack.yml">stack.yml</a><p class="muted">機械可読スタック・状態・制約</p></div>
+<div class="card"><h3>UML</h3><a class="link" href="stack.puml">stack.puml</a><p class="muted">PlantUML構成図</p></div>
+<div class="card"><h3>Mermaid</h3><a class="link" href="stack.mmd">stack.mmd</a><p class="muted">依存・データフロー</p></div>
+<div class="card"><h3>TypeScript</h3><a class="link" href="stack.ts">stack.ts</a><p class="muted">ドメイン型契約（実装ではない）</p></div>
+<div class="card"><h3>XR仕様</h3><a class="link" href="geo-xr.md">geo-xr.md</a><p class="muted">段階計画・安全・受入条件</p></div></div></section>
+<footer>Open Minyo / bonsai/openMinyo · Issue #82・#85・#86と整合する設計案。アプリ実装の採用技術は所有リポジトリ側のADRで確定します。</footer>
+</main></body></html>
