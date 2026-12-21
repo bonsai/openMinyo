@@ -153,10 +153,10 @@
       "note": "openMinyo demo のクエストUIを分離（#110/#114、2026-12-22 ユーザー確定）。リアル旅・実到着はGPS判定（minyo-radar）と分離。クイズ正答での「里」進行はデモ用の疑似表示（#101）。問題データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
     },
     {
-      "repo": "bonsai/minyo-db",
+      "repo": "bonsai/minyou-projects/minyo-db",
       "url": "https://github.com/bonsai/minyo-db",
-      "role": "データ ― 共通文化データ（民謡DB）の正本予定。スコア・メタデータ・ゲームデータを集約",
-      "note": "2026-10-13 作成（現状 README のみ・空 repo）。openMinyo が管理する共通DBの受け皿として登録（2026-12-22 ユーザー指示）。現行の正本は kaidou-minyou=場所 / zenkoku-seiha=曲と骨 / neo-minyo-land odorahnya=踊り抽出 のまま。minyo-db へデータが載った時点で参照先を切り替える"
+      "role": "データ ― 共通文化データ（民謡DB）＋ 開発ツール・分析レポート（minyou-projects 内）",
+      "note": "2026-12-22 minyou-projects に統合。旧 bonsai/minyo-db。DB・開発ツール・分析レポートを minyo-db/ に集約。"
     },
     {
       "repo": "bonsai/minyo-biz",
