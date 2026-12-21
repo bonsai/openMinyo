@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" role="img" aria-labelledby="title desc">
+<title id="title">Open Minyo Technical Stack and Geo-XR</title>
+<desc id="desc">Planning hub, canonical data repositories, shared contracts, application, two-dimensional experience, optional Geo-XR and required fallback paths.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#263238"/></marker><style>
+text{font-family:"Noto Sans JP","Yu Gothic",sans-serif;fill:#17212b}.h{font-size:28px;font-weight:700}.sub{font-size:15px;fill:#52616b}.label{font-size:19px;font-weight:700}.body{font-size:15px}.small{font-size:13px}
+.hub{fill:#eef2f6;stroke:#334155;stroke-width:2}.data{fill:#e8f2eb;stroke:#477a58;stroke-width:2}.contract{fill:#e9f0fb;stroke:#456b9b;stroke-width:2}.app{fill:#fff1df;stroke:#b47732;stroke-width:2}.ux{fill:#f1ebf7;stroke:#76549a;stroke-width:2}.xr{fill:#e7f3f4;stroke:#347e83;stroke-width:2}.fallback{fill:#f5f5f5;stroke:#69757d;stroke-width:2;stroke-dasharray:7 5}.line{fill:none;stroke:#263238;stroke-width:2.2;marker-end:url(#arrow)}.dash{fill:none;stroke:#69757d;stroke-width:2;stroke-dasharray:7 6;marker-end:url(#arrow)}
+</style></defs>
+<rect width="1440" height="1000" fill="#fff"/>
+<text x="720" y="48" text-anchor="middle" class="h">Open Minyo｜技術スタックとGeo-XR</text>
+<text x="720" y="76" text-anchor="middle" class="sub">共通IDと出典を軸に、2D体験を先に成立させ、XRは任意の表現レイヤーとして追加する</text>
+<rect x="420" y="110" width="600" height="100" rx="18" class="hub"/><text x="720" y="148" text-anchor="middle" class="label">企画・契約ハブ｜bonsai/openMinyo</text><text x="720" y="178" text-anchor="middle" class="body">PRD・ADR・YAML仕様・SVG / UML・repo-map</text>
+<path d="M720 210 V250" class="line"/>
+<rect x="100" y="260" width="1240" height="145" rx="18" class="data"/><text x="720" y="294" text-anchor="middle" class="label">正本を持つデータリポジトリ（コピーではなくID参照）</text>
+<rect x="145" y="320" width="340" height="60" rx="10" fill="#fff" stroke="#477a58"/><text x="315" y="345" text-anchor="middle" class="body">kaidou-minyou</text><text x="315" y="366" text-anchor="middle" class="small">場所・街道・スポット</text>
+<rect x="550" y="320" width="340" height="60" rx="10" fill="#fff" stroke="#477a58"/><text x="720" y="345" text-anchor="middle" class="body">zenkoku-seiha</text><text x="720" y="366" text-anchor="middle" class="small">曲・音源・踊り・ボーン</text>
+<rect x="955" y="320" width="340" height="60" rx="10" fill="#fff" stroke="#477a58"/><text x="1125" y="345" text-anchor="middle" class="body">1919</text><text x="1125" y="366" text-anchor="middle" class="small">自治体マスター</text>
+<path d="M720 405 V440" class="line"/>
+<rect x="260" y="450" width="920" height="105" rx="18" class="contract"/><text x="720" y="485" text-anchor="middle" class="label">共通データ契約</text><text x="720" y="516" text-anchor="middle" class="body">Stable IDs｜GeoJSON / WGS84｜evidence・confidence｜rights・publicationScope</text>
+<path d="M720 555 V590" class="line"/>
+<rect x="380" y="600" width="680" height="90" rx="18" class="app"/><text x="720" y="637" text-anchor="middle" class="label">アプリ層</text><text x="720" y="664" text-anchor="middle" class="body">minyo-radar（本体）｜UDC demo（HTML / CSS / JS / SVG）</text>
+<path d="M720 690 V725" class="line"/>
+<rect x="70" y="735" width="610" height="100" rx="18" class="ux"/><text x="375" y="772" text-anchor="middle" class="label">標準体験｜2D</text><text x="375" y="802" text-anchor="middle" class="body">地図・レーダー・音声・テキスト・コレクション</text>
+<rect x="760" y="735" width="610" height="100" rx="18" class="xr"/><text x="1065" y="772" text-anchor="middle" class="label">任意の追加表現｜Geo-XR</text><text x="1065" y="802" text-anchor="middle" class="body">カメラ重畳 → Three.js候補 → WebXR（探索段階）</text>
+<path d="M680 785 H755" class="line"/>
+<rect x="380" y="875" width="680" height="82" rx="16" class="fallback"/><text x="720" y="908" text-anchor="middle" class="label">必須フォールバック</text><text x="720" y="935" text-anchor="middle" class="body">2D地図・文字・音声・GPSなし｜XR非対応・権限拒否でも体験を継続</text>
+<path d="M1065 835 V860 H1065 V900 H1060" class="dash"/><path d="M375 835 V860 H375 V900 H380" class="line"/>
+</svg>
