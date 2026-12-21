@@ -82,6 +82,14 @@
   #arrive button{ background:#2c5a36; color:#eef4ea; border:1px solid #7be495; border-radius:999px;
                   padding:11px 26px; font-size:14px; font-family:inherit; cursor:pointer; }
   #simNote{ font-size:11px; opacity:.6; margin:2px 0 10px; flex-shrink:0; }
+  #startOverlay{ position:fixed; inset:0; z-index:15; background:rgba(13,27,18,.97);
+                 display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:20px; text-align:center; }
+  #startOverlay p{ font-size:13px; color:#cfe6cf; max-width:26em; line-height:1.8; margin:0; }
+  #startBtn{ background:#2c5a36; color:#eef4ea; border:1px solid #7be495; border-radius:999px;
+             padding:13px 34px; font-size:15px; font-family:inherit; cursor:pointer; }
+  @media (prefers-reduced-motion: reduce){
+    #quizCard.in, #quizCard.shake, #riTrack.pulse .ri.lit, #stoneG, #walker, #sweep{ animation:none; transition:none; }
+  }
 </style>
 </head>
 <body class="v2d">
@@ -146,6 +154,11 @@
      音源は和歌山県文化情報アーカイブにのこっている。<br>
      唄は、口から口へ。——きみが歌えば、それがいちばんの保存。</p>
   <button id="againBtn">もう一度歩く</button>
+</div>
+
+<div id="startOverlay">
+  <button id="startBtn">はじめる</button>
+  <p>音と声を使います。答えが近づくほど、深くなる。</p>
 </div>
 
 <script src="data/quest-ja.js"></script>

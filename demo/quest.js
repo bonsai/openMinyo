@@ -53,20 +53,38 @@ const RINGS_KM = [24, 16, 8]; // 輪ラベル（雰囲気。ゲーム内距離�
 let state = QuestGame.start();
 let voiceOn = true;
 let testMode = false;
+/* 選択肢の表示順（#94: 正答位置を固定しない。問題が変わるたびに混ぜる） */
+let order = [0, 1];
+let shownIndex = -1;
 const $ = (id) => document.getElementById(id);
-function chime() {
+let audioCtx = null;
+function ensureAudio() {
     try {
-        const Ctx = window.AudioContext || window.webkitAudioContext;
-        const ctx = new Ctx();
-        const o = ctx.createOscillator(), g = ctx.createGain();
+        if (!audioCtx) {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            audioCtx = new Ctx();
+        }
+        if (audioCtx.state === "suspended")
+            audioCtx.resume();
+    }
+    catch (e) { /* 無音環境は視覚のみで完結 */ }
+}
+function chime() {
+    if (!voiceOn)
+        return; /* #96: 音声 OFF では鈴も鳴らさない */
+    try {
+        ensureAudio();
+        if (!audioCtx)
+            return;
+        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
         o.type = "sine";
         o.frequency.value = 1320;
-        g.gain.setValueAtTime(0.12, ctx.currentTime);
-        g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.9);
+        g.gain.setValueAtTime(0.12, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.9);
         o.connect(g);
-        g.connect(ctx.destination);
+        g.connect(audioCtx.destination);
         o.start();
-        o.stop(ctx.currentTime + 1);
+        o.stop(audioCtx.currentTime + 1);
     }
     catch (e) { /* 無音環境は視覚のみで完結 */ }
 }
@@ -117,18 +135,24 @@ function render() {
         const r = R * (1 - near);
         walker.setAttribute("transform", "translate(200 " + (200 - r) + ")");
     }
-    // クイズカード
+    // クイズカード（問題が変わったときだけ再描画・#94 表示順シャッフル）
     if (!state.done) {
-        $("qTier").textContent = quiz.tier;
-        $("qText").textContent = quiz.q;
-        $("choice0").textContent = quiz.choices[0];
-        $("choice1").textContent = quiz.choices[1];
-        $("choice0").disabled = false;
-        $("choice1").disabled = false;
-        const card = $("quizCard");
-        card.classList.remove("in");
-        void card.offsetWidth;
-        card.classList.add("in");
+        if (shownIndex !== state.index) {
+            shownIndex = state.index;
+            order = Math.random() < 0.5 ? [0, 1] : [1, 0];
+            $("qTier").textContent = quiz.tier;
+            $("qText").textContent = quiz.q;
+            $("choice0").textContent = quiz.choices[order[0]];
+            $("choice1").textContent = quiz.choices[order[1]];
+            $("choice0").disabled = false;
+            $("choice1").disabled = false;
+            const card = $("quizCard");
+            card.classList.remove("in");
+            void card.offsetWidth;
+            card.classList.add("in");
+            /* 音声ファースト: 新しい問題は表示順どおりに読み上げ（#96） */
+            speak(quiz.q + "。選択肢、" + quiz.choices[order[0]] + "。それか、" + quiz.choices[order[1]] + "。", 0.8);
+        }
     }
     // ヒント（じょじょに）
     const hint = QuestGame.hintFor(state);
@@ -141,6 +165,7 @@ function render() {
     }
     else {
         hintBox.classList.remove("show");
+        $("hintText").textContent = ""; /* 隠すときは中身も空に (#98) */
     }
     // 到達
     if (state.done) {
@@ -170,7 +195,8 @@ function onAnswer(choice) {
         void card.offsetWidth;
         card.classList.add("shake");
         const hint = QuestGame.hintFor(state);
-        if (hint) {
+        /* ヒントの読み上げは段階ごと 1 回まで（#96: 一度だけ） */
+        if (hint && state.wrongCount <= 2) {
             // 遠いとかすかに、じょじょに聞こえてくる (#65 流用)
             speak(hint, 0.5);
         }
@@ -191,8 +217,9 @@ function init() {
         s.title = (START_RI - i) + "里";
         track.appendChild(s);
     }
-    $("choice0").addEventListener("click", () => onAnswer(0));
-    $("choice1").addEventListener("click", () => onAnswer(1));
+    /* クリックは表示順のデータ番号を渡す（#94: order は render で更新される） */
+    $("choice0").addEventListener("click", () => onAnswer(order[0]));
+    $("choice1").addEventListener("click", () => onAnswer(order[1]));
     document.querySelectorAll("#viewBar button").forEach(b => {
         b.addEventListener("click", () => setView(b.dataset.v));
     });
@@ -204,9 +231,15 @@ function init() {
     });
     $("againBtn").addEventListener("click", () => {
         state = QuestGame.start();
+        shownIndex = -1; /* 正答位置の固定を避けるため再シャッフル (#94) */
         $("arrive").style.display = "none";
         $("questMain").style.display = "block";
         render();
+    });
+    /* はじめる: ユーザー操作で AudioContext / speechSynthesis を解放 (#96) */
+    $("startBtn").addEventListener("click", () => {
+        $("startOverlay").style.display = "none";
+        ensureAudio();
     });
     setView("v2d");
     render();
