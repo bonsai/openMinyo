@@ -1,0 +1,23 @@
+---
+title: Open Minyo Technical Stack and Geo-XR
+---
+flowchart TB
+  HUB["openMinyo hub<br/>PRD · ADR · schemas · repo-map"]
+  DATA["Canonical data repos<br/>kaidou-minyou · zenkoku-seiha · 1919"]
+  CONTRACT["Shared contracts<br/>IDs · GeoJSON · evidence · rights"]
+  APP["minyo-radar<br/>GUIDE / GAME"]
+  DEMO["UDC demo<br/>HTML · CSS · JavaScript · SVG"]
+  UI["2D experience<br/>map · radar · audio · collection"]
+  XR["Geo-XR optional layer<br/>camera overlay · 3D · WebXR"]
+  FALLBACK["Always available<br/>2D map · text · audio · no-GPS"]
+  SOURCE["Sources and validation<br/>provenance · confidence · consent"]
+  HUB --> CONTRACT
+  DATA --> CONTRACT
+  CONTRACT --> APP
+  CONTRACT --> DEMO
+  APP --> UI
+  UI --> XR
+  UI --> FALLBACK
+  SOURCE --> CONTRACT
+  SOURCE --> XR
+  XR -. "permission / support unavailable" .-> FALLBACK
