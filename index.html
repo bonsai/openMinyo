@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>オープン民謡 ― コンテンツハブ</title>
+<style>
+  :root{ color-scheme:dark; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:radial-gradient(circle at 50% 30%, #14301c 0%, #0d1b12 70%); color:#eef4ea;
+        font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; min-height:100vh; }
+  .wrap{ max-width:960px; margin:0 auto; padding:28px 18px 60px; }
+  h1{ font-size:22px; letter-spacing:.12em; margin:0 0 4px; }
+  .sub{ font-size:12px; letter-spacing:.25em; opacity:.7; margin-bottom:24px; }
+  h2{ font-size:14px; letter-spacing:.15em; color:#9fd6a8; border-left:3px solid #2c5a36; padding-left:10px; margin:30px 0 12px; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; }
+  a.card{ display:block; background:rgba(20,48,28,.85); border:1px solid #2c5a36; border-radius:12px;
+          padding:12px 14px; text-decoration:none; color:#eef4ea; transition:border-color .15s; }
+  a.card:hover{ border-color:#7be495; }
+  .card .t{ font-weight:700; font-size:14px; margin-bottom:3px; }
+  .card .d{ font-size:11.5px; color:#9fd6a8; line-height:1.5; }
+  .card .loc{ font-size:10.5px; color:#ffd166; margin-top:5px; font-family:ui-monospace,Menlo,monospace; word-break:break-all; }
+  .note{ font-size:12px; color:#cfe6cf; opacity:.85; line-height:1.7; background:rgba(255,209,102,.08);
+         border:1px solid rgba(255,209,102,.35); border-radius:10px; padding:10px 14px; margin:14px 0; }
+  footer{ margin-top:40px; font-size:11px; opacity:.55; text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>オープン民謡</h1>
+  <div class="sub">OPEN MIN'YO ― コンテンツハブ（dev ハブ兼務）</div>
+
+  <div class="note">
+    このページは <b>bonsai/openMinyo</b> のコンテンツハブです。企画管理・登録簿の正本でもあり、
+    実装は各 repo（minyo-radar / minyo-quest / minyo-sugoroku / minyo-db 他）で進めます。
+    ローカルリンク（📁）は <code>file:///</code> のため、このHTMLをローカルで開いた時だけ有効です。
+  </div>
+
+  <h2>公開・提出</h2>
+  <div class="grid">
+    <a class="card" href="https://openminyo-udc2026.pages.dev/" target="_blank" rel="noopener">
+      <div class="t">UDC2026 デモ</div>
+      <div class="d">提出URL。レーダー＋旅双六＋クエスト（demo/ 凍結スナップショット）</div>
+    </a>
+    <a class="card" href="https://bonsai.github.io/minyo-radar/" target="_blank" rel="noopener">
+      <div class="t">民謡レーダー（公式Pages）</div>
+      <div class="d">レーダーアプリ本体の公開ページ</div>
+    </a>
+    <a class="card" href="docs/kanban/minyo-project-dashboard.html">
+      <div class="t">プロジェクトダッシュボード</div>
+      <div class="d">体制・repo一覧・メンバー・数式根拠（ローカルで開く）</div>
+    </a>
+  </div>
+
+  <h2>コンテンツ（読む・聞く・見る）</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/bonsai/minyo-magazine" target="_blank" rel="noopener">
+      <div class="t">ジン（minyo-magazine / zine）</div>
+      <div class="d">民謡ABC ZINE・レシートジン・コラム</div>
+      <div class="loc">📁 projects/minyo-magazine ・ projects/zine ・ projects/receipt-zine ・ projects/yasugi-zine</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/minyou-de-yoisho" target="_blank" rel="noopener">
+      <div class="t">ポッドキャスト「民謡でよいしょー」</div>
+      <div class="d">聞く入口。proposal.md が企画書正本（private）</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/minyo-abc-receipt" target="_blank" rel="noopener">
+      <div class="t">号外レシート</div>
+      <div class="d">min-yoh-abc の号外・レシートコンテンツ</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/idol-projects" target="_blank" rel="noopener">
+      <div class="t">民謡アイドル</div>
+      <div class="d">網元の娘たち／レインボーmuse 等の企画データ</div>
+      <div class="loc">📁 projects/idol-projects</div>
+    </a>
+    <a class="card" href="docs/presentations/openminyo-presentation.html">
+      <div class="t">プレゼン資料</div>
+      <div class="d">openMinyo のプレゼンテーション</div>
+    </a>
+    <a class="card" href="docs/design/lp.html">
+      <div class="t">ランディングページ案</div>
+      <div class="d">エコシステム LP（docs/design）</div>
+    </a>
+  </div>
+
+  <h2>アプリ（実装 repo）</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/bonsai/minyo-radar" target="_blank" rel="noopener">
+      <div class="t">minyo-radar</div>
+      <div class="d">レーダー（リアルGPS歩行・音声スカウター）</div>
+      <div class="loc">📁 projects/minyo-radar</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/minyo-quest" target="_blank" rel="noopener">
+      <div class="t">minyo-quest</div>
+      <div class="d">ミンヨウクエスト（リアル旅）</div>
+      <div class="loc">📁 projects/minyo-quest</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/minyo-sugoroku" target="_blank" rel="noopener">
+      <div class="t">minyo-sugoroku</div>
+      <div class="d">ゲームスゴロク（バーチャル専用）</div>
+      <div class="loc">📁 projects/minyo-sugoroku</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/minyo-db" target="_blank" rel="noopener">
+      <div class="t">minyo-db</div>
+      <div class="d">共通文化データ（民謡DB）正本予定</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/minyo-quiz-pwa" target="_blank" rel="noopener">
+      <div class="t">minyo-quiz-pwa</div>
+      <div class="d">クイズ PWA</div>
+      <div class="loc">📁 projects/minyo-quiz-pwa</div>
+    </a>
+  </div>
+
+  <h2>データ正本</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/bonsai/kaidou-minyou" target="_blank" rel="noopener">
+      <div class="t">kaidou-minyou</div>
+      <div class="d">場所 ― スポットと街道ルート（データ正本）</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/zenkoku-seiha" target="_blank" rel="noopener">
+      <div class="t">zenkoku-seiha</div>
+      <div class="d">曲と動き ― プレイリスト・音源・ボーンデータ</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/neo-minyo-land" target="_blank" rel="noopener">
+      <div class="t">neo-minyo-land</div>
+      <div class="d">デプロイ特化 ― ツールと公開物の実働置き場</div>
+      <div class="loc">📁 projects/neo-minyo-land</div>
+    </a>
+    <a class="card" href="https://github.com/bonsai/minyo-paper-survey" target="_blank" rel="noopener">
+      <div class="t">minyo-paper-survey</div>
+      <div class="d">論文研究 ― 学術・文献の研究基盤</div>
+    </a>
+  </div>
+
+  <h2>ドキュメント・登録簿</h2>
+  <div class="grid">
+    <a class="card" href="README.md"><div class="t">README</div><div class="d">ハブの説明・UDC2026 デモ節</div></a>
+    <a class="card" href="docs/registry/repo-map.json"><div class="t">repo-map.json</div><div class="d">登録簿の正本（機械可読）</div></a>
+    <a class="card" href="docs/registry/repo-map.md"><div class="t">repo-map.md</div><div class="d">登録簿の人間用ビュー</div></a>
+    <a class="card" href="docs/registry/related-spec.md"><div class="t">related-spec</div><div class="d">RELATED.md / related.json 仕様</div></a>
+    <a class="card" href="docs/design/ecosystem.md"><div class="t">ecosystem.md</div><div class="d">レイヤーとデータの川の設計図</div></a>
+    <a class="card" href="docs/kanban/board.md"><div class="t">カンバン board.md</div><div class="d">Issue ベースの進行管理ビュー</div></a>
+  </div>
+
+  <footer>bonsai/openMinyo ― 企画管理ハブ。実装は各 repo、結合は契約（related.json / repo-map）のみ。</footer>
+</div>
+</body>
+</html>
