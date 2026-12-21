@@ -102,7 +102,7 @@
   <button data-v="v2d" class="active">2D</button>
   <button data-v="v25d">2.5D</button>
   <button data-v="v3d">3D</button>
-  <button id="voiceToggle">🔊 音声あり</button>
+  <button id="voiceToggle" aria-pressed="true">🔊 音声あり</button>
 </div>
 
 <div id="questMain">
@@ -134,12 +134,12 @@
   </div></div>
 
   <div id="riTrack"></div>
-  <div id="distText"></div>
-  <div id="hintBox"><span id="hintText"></span></div>
+  <div id="distText" aria-live="polite"></div>
+  <div id="hintBox" aria-live="polite"><span id="hintText"></span></div>
 
   <div id="quizCard">
     <span id="qTier"></span>
-    <div id="qText"></div>
+    <div id="qText" aria-live="polite"></div>
     <button class="choice" id="choice0"></button>
     <button class="choice" id="choice1"></button>
   </div>
@@ -148,7 +148,7 @@
 
 <div id="arrive">
   <div id="stoneBig">🪨</div>
-  <h2>圏内</h2>
+  <h2 id="arriveTitle" tabindex="-1">圏内</h2>
   <p>大窪の地搗唄は、土を突き固める仕事の唄。<br>
      杵の音と足音がそのままリズムになった。<br>
      音源は和歌山県文化情報アーカイブにのこっている。<br>

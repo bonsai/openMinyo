@@ -6,11 +6,12 @@
  * 純ロジック（QuestGame）と DOM 結合を分離し node で単体テスト可能
  */
 
-type Tier = "やさしい" | "ふつう" | "深い";
+type TierKey = "easy" | "normal" | "deep";
 
 interface Quiz {
+  id: string;            // 翻訳の突き合わせ用 (#98)
   ri: number;            // 解答時点の距離（里）
-  tier: Tier;
+  tier: TierKey;
   q: string;
   choices: [string, string];
   answer: 0 | 1;
@@ -25,32 +26,54 @@ interface QuestState {
   done: boolean;         // 圏内到達
 }
 
-type AnswerResult = "correct" | "wrong";
+type AnswerResult = "correct" | "wrong" | "ignored";
 
 /* 問題データは demo/data/quest-ja.js（refs #93）。ロジックから分離済み */
-interface QuizDataItem { ri: number; tier: string; q: string; choices: string[]; answer: number; hints: string[]; }
-interface QuestData { locale: string; startRi: number; stone: { name: string; place: string; glyph: string }; quizzes: QuizDataItem[]; }
+interface QuizDataItem { id?: string; ri: number; tier: string; q: string; choices: string[]; answer: number; hints: string[]; }
+interface QuestData {
+  locale: string; lang?: string; startRi: number;
+  tierLabel?: { [k: string]: string };
+  ui?: { remaining?: string; inRange?: string; voiceOn?: string; voiceOff?: string; loadError?: string; arrivalSpeak?: string };
+  stone: { name: string; place: string; glyph: string };
+  quizzes: QuizDataItem[];
+}
 
 const DATA: QuestData | null = (typeof window !== "undefined" && (window as any).QUEST_DATA) ? (window as any).QUEST_DATA : null;
-const QUIZ: Quiz[] = DATA
-  ? DATA.quizzes.map(function(d) { return { ri: d.ri, tier: d.tier as Tier, q: d.q, choices: [d.choices[0], d.choices[1]], answer: (d.answer === 1 ? 1 : 0) as 0 | 1, hint1: d.hints[0], hint2: d.hints[1] }; })
-  : [];
-const START_RI = DATA ? DATA.startRi : 8;
 
-/** 純ロジック: 状態機械（DOM に依存しない） */
+/** 状態機械（データ注入・DOM に依存しない / #97: 不正データは起動時に例外） */
 class QuestGame {
-  static start(): QuestState {
-    return { ri: START_RI, index: 0, wrongCount: 0, done: false };
+  readonly startRi: number;
+  private quiz: Quiz[];
+
+  constructor(data: QuestData) {
+    const ok = Number.isInteger(data.startRi) && data.startRi > 0
+      && data.quizzes.length === data.startRi
+      && data.quizzes.every(q => q.choices.length === 2
+        && q.hints.length === 2 && q.hints.every(h => typeof h === "string" && h.length > 0)
+        && (q.answer === 0 || q.answer === 1));
+    if (!ok) throw new Error("invalid quest data: startRi と問題数が一致しないか、選択肢/ヒントの形状が不正です");
+    this.startRi = data.startRi;
+    this.quiz = data.quizzes.map(d => ({
+      id: d.id || ("q" + (d.ri as number)),
+      ri: d.ri, tier: d.tier as TierKey, q: d.q,
+      choices: [d.choices[0], d.choices[1]],
+      answer: (d.answer === 1 ? 1 : 0) as 0 | 1,
+      hint1: d.hints[0], hint2: d.hints[1]
+    }));
   }
 
-  static current(state: QuestState): Quiz {
-    return QUIZ[Math.min(state.index, QUIZ.length - 1)];
+  start(): QuestState {
+    return { ri: this.startRi, index: 0, wrongCount: 0, done: false };
+  }
+
+  current(state: QuestState): Quiz {
+    return this.quiz[Math.min(state.index, this.quiz.length - 1)];
   }
 
   /** 現在の問題に解答して次状態を返す（破壊しない） */
-  static answer(state: QuestState, choice: 0 | 1): { state: QuestState; result: AnswerResult } {
-    if (state.done) return { state, result: "correct" };
-    const quiz = QuestGame.current(state);
+  answer(state: QuestState, choice: 0 | 1): { state: QuestState; result: AnswerResult } {
+    if (state.done) return { state, result: "ignored" }; /* #97: done 後は correct と紛らわしくない返り値 */
+    const quiz = this.current(state);
     if (choice === quiz.answer) {
       const ri = state.ri - 1;
       const next: QuestState = {
@@ -65,24 +88,26 @@ class QuestGame {
   }
 
   /** 誤答回数に応じて滲むヒント（null = まだ出ない） */
-  static hintFor(state: QuestState): string | null {
+  hintFor(state: QuestState): string | null {
     if (state.wrongCount <= 0) return null;
-    const quiz = QuestGame.current(state);
+    const quiz = this.current(state);
     return state.wrongCount === 1 ? quiz.hint1 : quiz.hint2;
   }
 
   /** 石碑の接近度 0〜1（0=遠い 1=圏内） */
-  static approach(state: QuestState): number {
-    return (START_RI - state.ri) / START_RI;
+  approach(state: QuestState): number {
+    return (this.startRi - state.ri) / this.startRi;
   }
 }
+
+const game = DATA ? new QuestGame(DATA) : null;
 
 /* ───────────── DOM 結合 ───────────── */
 
 const STONE = DATA ? DATA.stone : { name: "石碑", place: "", glyph: "🪨" };
 const RINGS_KM = [24, 16, 8]; // 輪ラベル（雰囲気。ゲーム内距離は里で管理）
 
-let state: QuestState = QuestGame.start();
+let state: QuestState = game ? game.start() : { ri: 0, index: 0, wrongCount: 0, done: true };
 let voiceOn = true;
 let testMode = false;
 /* 選択肢の表示順（#94: 正答位置を固定しない。問題が変わるたびに混ぜる） */
@@ -123,7 +148,7 @@ function speak(text: string, volume: number): void {
     if (!("speechSynthesis" in window)) return;
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = "ja-JP"; u.rate = 0.9; u.volume = volume;
+    u.lang = (DATA && DATA.lang) || "ja-JP"; u.rate = 0.9; u.volume = volume;
     speechSynthesis.speak(u);
   } catch (e) { /* 視覚のみで完結 */ }
 }
@@ -133,15 +158,19 @@ function stopSpeak(): void {
 }
 
 function render(): void {
-  const quiz = QuestGame.current(state);
-  const near = QuestGame.approach(state);
+  if (!game) { $("distText").textContent = (DATA && DATA.ui && DATA.ui.loadError) || "問題データの読み込みに失敗しました"; return; }
+  const quiz = game.current(state);
+  const near = game.approach(state);
+  const ui = (DATA && DATA.ui) || {};
+  const lang = (DATA && DATA.lang) || "ja-JP";
+  const tierLabel = (DATA && DATA.tierLabel) || {};
 
   // 距離表示と一里塚
-  $("distText").textContent = state.done ? "圏内" : "残り " + state.ri + " 里";
+  $("distText").textContent = state.done ? (ui.inRange || "圏内") : (ui.remaining || "残り {n} 里").replace("{n}", String(state.ri));
   $("distText").setAttribute("data-done", state.done ? "1" : "0");
   const ticks = document.querySelectorAll("#riTrack .ri");
   ticks.forEach((el, i) => {
-    const lit = (START_RI - state.ri) > i;
+    const lit = (game.startRi - state.ri) > i;
     el.classList.toggle("lit", lit);
   });
 
@@ -165,7 +194,7 @@ function render(): void {
     if (shownIndex !== state.index) {
       shownIndex = state.index;
       order = Math.random() < 0.5 ? [0, 1] : [1, 0];
-      $("qTier").textContent = quiz.tier;
+      $("qTier").textContent = tierLabel[quiz.tier] || quiz.tier;
       $("qText").textContent = quiz.q;
       $("choice0").textContent = quiz.choices[order[0]];
       $("choice1").textContent = quiz.choices[order[1]];
@@ -178,7 +207,7 @@ function render(): void {
     }
   }
   // ヒント（じょじょに）
-  const hint = QuestGame.hintFor(state);
+  const hint = game ? game.hintFor(state) : null;
   const hintBox = $("hintBox");
   if (hint && !state.done) {
     $("hintText").textContent = hint;
@@ -195,23 +224,25 @@ function render(): void {
     $("arrive").style.display = "flex";
     $("stoneBig").textContent = STONE.glyph;
     stopSpeak();
-    speak("着いたよ。ここはね、土を搗いていた場所なんだ", 1);
+    speak(ui.arrivalSpeak || "着いたよ", 1);
+    const title = document.getElementById("arriveTitle");
+    if (title) title.focus(); /* #98: 到着時に見出しへフォーカス */
   }
 }
 
 function onAnswer(choice: 0 | 1): void {
-  if (state.done) return;
-  const res = QuestGame.answer(state, choice);
+  if (state.done || !game) return;
+  const res = game.answer(state, choice);
   if (res.result === "correct") {
     state = res.state;
     chime();
     $("riTrack").classList.remove("pulse"); void $("riTrack").offsetWidth; $("riTrack").classList.add("pulse");
     render();
-  } else {
+  } else if (res.result === "wrong") {
     state = res.state;
     const card = $("quizCard");
     card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake");
-    const hint = QuestGame.hintFor(state);
+    const hint = game.hintFor(state);
     /* ヒントの読み上げは段階ごと 1 回まで（#96: 一度だけ） */
     if (hint && state.wrongCount <= 2) {
       // 遠いとかすかに、じょじょに聞こえてくる (#65 流用)
@@ -219,20 +250,26 @@ function onAnswer(choice: 0 | 1): void {
     }
     render();
   }
+  /* res.result === "ignored" は何もしない (#97) */
 }
 
 function setView(v: "v2d" | "v25d" | "v3d"): void {
   document.body.classList.remove("v2d", "v25d", "v3d");
   document.body.classList.add(v);
-  document.querySelectorAll("#viewBar button").forEach(b => b.classList.toggle("active", (b as HTMLElement).dataset.v === v));
+  document.querySelectorAll("#viewBar button").forEach(b => {
+    const active = (b as HTMLElement).dataset.v === v;
+    b.classList.toggle("active", active);
+    b.setAttribute("aria-pressed", String(active)); /* #98 */
+  });
 }
 
 function init(): void {
   // 一里塚の生成（8里ぶん）
   const track = $("riTrack");
-  for (let i = 0; i < START_RI; i++) {
+  const startRi = game ? game.startRi : 8;
+  for (let i = 0; i < startRi; i++) {
     const s = document.createElement("span");
-    s.className = "ri"; s.title = (START_RI - i) + "里";
+    s.className = "ri"; s.title = (startRi - i) + "里";
     track.appendChild(s);
   }
   /* クリックは表示順のデータ番号を渡す（#94: order は render で更新される） */
@@ -243,11 +280,14 @@ function init(): void {
   });
   $("voiceToggle").addEventListener("click", () => {
     voiceOn = !voiceOn;
-    $("voiceToggle").textContent = voiceOn ? "🔊 音声あり" : "🔇 音声なし";
+    const ui = (DATA && DATA.ui) || {};
+    $("voiceToggle").textContent = voiceOn ? (ui.voiceOn || "🔊 音声あり") : (ui.voiceOff || "🔇 音声なし");
+    $("voiceToggle").setAttribute("aria-pressed", String(voiceOn)); /* #98 */
     if (!voiceOn) stopSpeak();
   });
   $("againBtn").addEventListener("click", () => {
-    state = QuestGame.start();
+    if (!game) return;
+    state = game.start();
     shownIndex = -1; /* 正答位置の固定を避けるため再シャッフル (#94) */
     $("arrive").style.display = "none";
     $("questMain").style.display = "block";
@@ -262,10 +302,10 @@ function init(): void {
   render();
   // ?test=1 : 自動正答で全編ウォークスルー（道点のテスト用）
   testMode = new URLSearchParams(location.search).get("test") === "1";
-  if (testMode) {
+  if (testMode && game) {
     const timer = setInterval(() => {
       if (state.done) { clearInterval(timer); return; }
-      onAnswer(QuestGame.current(state).answer);
+      onAnswer(game.current(state).answer);
     }, 1400);
   }
 }
