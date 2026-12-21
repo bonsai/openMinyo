@@ -28,6 +28,8 @@
   body.inrange #radarWrap{ animation:pulse .6s ease-in-out infinite alternate; }
   @keyframes pulse{ from{ filter:brightness(1);} to{ filter:brightness(1.45);} }
   #status{ margin-top:6px; font-size:13px; min-height:1.5em; text-align:center; opacity:.9; padding:0 16px; flex-shrink:0; }
+  #simBadge{ display:none; margin:4px auto 0; font-size:11px; color:#0d1b12; background:#ffd166; border-radius:999px; padding:2px 12px; flex-shrink:0; }
+  body.simmode #simBadge{ display:block; }
   #hintBox{ margin-top:2px; min-height:2.4em; display:flex; align-items:center; justify-content:center; padding:0 20px; flex-shrink:0; opacity:0; transition:opacity .9s ease; }
   #hintBox.show{ opacity:1; }
   #hintText{ font-size:12.5px; color:#cfe6cf; text-align:center; line-height:1.5; }
@@ -80,6 +82,7 @@
 <header>
   <div class="pref">和歌山県</div>
   <h1>ミンヨウレーダー</h1>
+  <div id="simBadge">仮想位置でデモ中</div>
 </header>
 
 <div id="modeBar">
@@ -160,6 +163,7 @@
 
 <div id="simBar">
   <div id="simBtns">
+    <button class="sub" id="simFreeBtn">GPSなしでデモ</button>
     <button class="sub" id="simBtn">テスト：最寄りの石碑に仮想移動</button>
     <button class="sub" id="simStepBtn">テスト：段階を追って近づく</button>
   </div>
@@ -374,6 +378,10 @@ document.getElementById("grainBtn").addEventListener("click", async ()=>{
 });
 document.getElementById("panelClose").addEventListener("click", closePanel);
 
+document.getElementById("simFreeBtn").addEventListener("click", ()=>{
+  enterSim("GPSなしデモ開始（和歌山駅付近の仮想位置）");
+});
+
 document.getElementById("simBtn").addEventListener("click", ()=>{
   if(!myPos){ alert("先に位置情報が来るのを待ってください"); return; }
   let best = null;
@@ -553,20 +561,40 @@ document.getElementById("diceBtn").addEventListener("click", ()=>{
   });
 });
 
+/* ── GPSなしシミュレーション（refs #66）── */
+const SIM_HOME = { lat: 34.2306, lng: 135.2190 }; /* 和歌山駅付近＝3スポットの圏外スタート（約12km） */
+let simMode = false;
+
+function enterSim(reason){
+  if(simMode) return;
+  simMode = true;
+  document.body.classList.add("simmode");
+  myPos = { lat: SIM_HOME.lat, lng: SIM_HOME.lng };
+  document.getElementById("status").textContent = reason;
+  render();
+}
+
 function startGeo(){
   const Cap = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Geolocation;
+  const onFix = (lat, lng) => { if(!simMode){ myPos = { lat: lat, lng: lng }; render(); } };
+  const onErr = () => { if(!simMode) enterSim("位置情報が使えないため、仮想位置でデモします"); };
   if(Cap){
     Cap.requestPermissions().catch(()=>{});
     Cap.watchPosition({ enableHighAccuracy:true }, (pos)=>{
-      if(pos){ myPos = { lat: pos.coords.latitude, lng: pos.coords.longitude }; render(); }
+      if(pos && pos.coords){ onFix(pos.coords.latitude, pos.coords.longitude); } else { onErr(); }
     });
   } else if(navigator.geolocation){
+    const opts = { enableHighAccuracy:true, maximumAge:5000, timeout:20000 };
+    if(navigator.permissions && navigator.permissions.query){
+      navigator.permissions.query({ name:"geolocation" })
+        .then(r => { if(r.state === "denied") enterSim("位置情報が拒否されているため、仮想位置でデモします"); })
+        .catch(()=>{});
+    }
     navigator.geolocation.watchPosition(
-      p => { myPos = { lat: p.coords.latitude, lng: p.coords.longitude }; render(); },
-      e => { document.getElementById("status").textContent = "位置情報が取れませんでした（許可を確認してください）"; },
-      { enableHighAccuracy:true, maximumAge:5000 });
+      pos => onFix(pos.coords.latitude, pos.coords.longitude),
+      onErr, opts);
   } else {
-    document.getElementById("status").textContent = "この端末では位置情報が使えません";
+    enterSim("この端末では位置情報が使えないため、仮想位置でデモします");
   }
 }
 
