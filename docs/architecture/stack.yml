@@ -1,0 +1,61 @@
+schema_version: "1.0"
+project: open-minyo
+status: proposal
+updated: "2026-12-21"
+principles:
+  - hub holds planning, contracts and documentation; applications live in their owning repositories
+  - stable IDs and references connect canonical sources; do not duplicate whole datasets
+  - distinguish verified facts, oral tradition, testimony, hypotheses and creative interpretation
+  - privacy defaults to private; publication scope and location precision are explicit
+  - XR is optional; 2D and no-GPS paths remain complete
+repositories:
+  hub: bonsai/openMinyo
+  places_and_routes: bonsai/kaidou-minyou
+  songs_and_motion: bonsai/zenkoku-seiha
+  municipality_master: bonsai/1919
+  radar_application: bonsai/minyo-radar
+  publishing_and_deployment: bonsai/neo-minyo-land
+  demo_entrypoint: demo/index.html
+contracts:
+  identifiers: [song_id, spot_id, municipality_code, organization_id, event_id, source_id]
+  geodata: GeoJSON
+  coordinate_reference: "WGS84 / EPSG:4326"
+  evidence: "Issue #71"
+  core_schema: "Issue #82"
+  distributed_linking: "Issue #74"
+  collection_privacy: "Issue #83-B"
+  experience_and_xr: "Issue #85"
+current_demo:
+  stack: [HTML, CSS, browser_JavaScript, inline_SVG]
+  status: implemented_demo
+proposed_application_stack:
+  language: TypeScript
+  build_tool: "Vite - proposal; confirm with application owner"
+  map_renderer: "MapLibre GL JS - candidate; ADR required"
+  visualization: SVG
+  geodata: GeoJSON
+  optional_3d: "Three.js only when 3D improves understanding"
+  status: proposal_not_locked
+geo_xr:
+  parent_issue: 85
+  status: planned_experiment
+  stages:
+    - {id: XR-0, name: "2D map and time layers", status: existing_foundation}
+    - {id: XR-1, name: "Camera markers and distance hints", status: proposed_poc}
+    - {id: XR-2, name: "3D historic routes, landscapes and dance motion", status: proposed}
+    - {id: XR-3, name: "WebXR immersive AR", status: exploratory}
+  constraints:
+    - never assume WebXR support on all devices
+    - camera and location permissions are requested only when needed
+    - no background location tracking, face recognition or persistent recording
+    - show period, source, confidence, rights and location precision
+    - do not expose private homes, sacred or restricted sites with precise coordinates
+    - never require looking at the screen while walking
+    - always provide 2D, text, audio and no-GPS alternatives
+decisions:
+  locked: [hub_app_separation, stable_ids, GeoJSON, WGS84, private_by_default, non_xr_fallback]
+  proposed: [TypeScript, Vite, MapLibre_GL_JS, Three_js]
+  exploratory: [WebXR_immersive_AR]
+deployment:
+  hub_docs: "GitHub repository documentation; no deployment is implied"
+  application: "Deploy from the owning application repository"
