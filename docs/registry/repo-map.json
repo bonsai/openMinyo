@@ -68,6 +68,12 @@
   ],
   "repos": [
     {
+      "repo": "bonsai/open-minyo-org",
+      "role": "団体 ― 任意団体オープンミンヨウの正本（理念・規約・名簿・活動報告・ブランド）",
+      "url": "https://github.com/bonsai/open-minyo-org",
+      "note": "2026-12-22 新設。団体としての正本。プロジェクト管理は minyou-projects、実装は各 repo。minyo-brand からブランド・活動名を移管。"
+    },
+    {
       "repo": "bonsai/minyou-projects",
       "role": "ハブ ― 計画・設計・登録簿（旧 bonsai/minyou-projects）",
       "note": "民謡の歌と踊り（民謡・民踊・民舞、盆踊り、祭り）のオープンデータ基盤。地域課題は後継者不足。UI/UXはポップ。全体のハブ（傘）であり、配下の各 repo・プロジェクト（街道民謡、民謡レーダー、全国制覇、サイケ民謡 等）はすべてオープンミンヨウの下にある",
