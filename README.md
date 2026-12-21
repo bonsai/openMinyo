@@ -29,6 +29,8 @@
 - プレゼン資料：docs/presentations/（正本 openminyo-presentation.md。radar-presentation.md はミンヨウレーダー発表用）
 - 登録簿：docs/registry/repo-map.json（人間用は docs/registry/repo-map.md）
 - エコシステム設計図：docs/design/ecosystem.md（傘と5層、データの川4本。SVG図：docs/design/ecosystem.svg）
+- 技術スタック・Geo-XRページ：docs/architecture/stack.html（SVG / YAML / PlantUML / Mermaid / TypeScript の設計一式。XRは後続実験案）
+- Geo-XR仕様：docs/architecture/geo-xr.md（古層・古道・文化レイヤー、段階計画、安全・権利・プライバシー）
 - repo 間接続仕様：docs/registry/related-spec.md（各repoの RELATED.md / related.json の形）
 - 内部構造：docs/registry/structure-clusters-2026-12-07.md（クラスタリング目録、機械可読は同名 .jsonl）
 - POC別構造：docs/registry/poc-clusters.md（POCごとに整理した目録、機械可読は docs/registry/poc-clusters.jsonl）
