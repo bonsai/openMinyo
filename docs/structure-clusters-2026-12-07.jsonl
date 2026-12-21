@@ -1,0 +1,58 @@
+{"path": "README.md", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "md", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/action-plan.md", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/board.html", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/board.md", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "md", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/box-open-minyo-catalog.jsonl", "cluster": "box-catalog", "cluster_label": "Box目録", "kind": "jsonl", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/box-open-minyo-catalog.md", "cluster": "box-catalog", "cluster_label": "Box目録", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/box-openminyou-catalog.jsonl", "cluster": "box-catalog", "cluster_label": "Box目録", "kind": "jsonl", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/box-openminyou-catalog.md", "cluster": "box-catalog", "cluster_label": "Box目録", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/calendar.md", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/collaborator-recruit.md", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/concept.md", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "md", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/connections.md", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/dev-diary.md", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/endorsement-brief.html", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/endorsement-brief.pdf", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "pdf", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/essay-genpatsu-minyo.md", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/event-organizers-survey.md", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "未追跡。公開可否は要判断のため今回pushしない"}
+{"path": "docs/kainan-demo.html", "cluster": "kainan-demo", "cluster_label": "海南デモ・海南小唄", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/kainan-demo.pdf", "cluster": "kainan-demo", "cluster_label": "海南デモ・海南小唄", "kind": "pdf", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/kainan-kouta-gendaigo.md", "cluster": "kainan-demo", "cluster_label": "海南デモ・海南小唄", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "未追跡。公開可否は要判断のため今回pushしない"}
+{"path": "docs/kikakusho.md", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/presentation-5min-cut-v1.mp3", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "mp3", "role": "derived", "tracked": false, "public_ok": false, "note": "音声生成物。GHではなく生成物置き場が適切、今回pushしない"}
+{"path": "docs/presentation-5min-script-cut-v1.txt", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "txt", "role": "source", "tracked": false, "public_ok": false, "note": "未追跡。公開可否は要判断のため今回pushしない"}
+{"path": "docs/presentation-5min-script.txt", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "txt", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/presentation-5min.md", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/presentation-5min.mp3", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "mp3", "role": "derived", "tracked": false, "public_ok": false, "note": "音声生成物。GHではなく生成物置き場が適切、今回pushしない"}
+{"path": "docs/presentation-9min-script.txt", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "txt", "role": "source", "tracked": false, "public_ok": false, "note": "未追跡。公開可否は要判断のため今回pushしない"}
+{"path": "docs/progress.md", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/proposal.html", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/proposal.md", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "md", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/proposal.pdf", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "pdf", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/repo-map.json", "cluster": "repo-map", "cluster_label": "repo地図・構造", "kind": "json", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/repo-map.md", "cluster": "repo-map", "cluster_label": "repo地図・構造", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/slides.html", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/slides.md", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "md", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/slides.pdf", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "pdf", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/strategy.md", "cluster": "concept-strategy", "cluster_label": "企画・戦略・コンセプト", "kind": "md", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/survey-design.md", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/survey-plan.md", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/survey-prototype.html", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/survey-questions.md", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/survey-request-letter-draft.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "docs/survey-targets.md", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/survey-uiux.md", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/survey.html", "cluster": "survey", "cluster_label": "アンケート・サーベイ", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/takemura-nara-request-draft.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "docs/timeline.html", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "html", "role": "derived", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/timeline.md", "cluster": "hub-progress", "cluster_label": "ハブ・進行", "kind": "md", "role": "canonical", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/udc-consultation-draft.md", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/udc-secretariat-question.md", "cluster": "presentation-udc", "cluster_label": "発表・UDC・後援", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "letters/お手紙_2026-12-01.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "letters/お手紙_2026-12-02.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "letters/お手紙_2026-12-03.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "letters/お手紙_2026-12-04.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "letters/お手紙_2026-12-05.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "letters/お手紙_2026-12-06.md", "cluster": "letters-drafts-private", "cluster_label": "書簡・未送信下書き（非公開候補）", "kind": "md", "role": "source", "tracked": false, "public_ok": false, "note": "私的書簡/未送信下書き。PUBLIC repoへpushしない"}
+{"path": "docs/structure-clusters-2026-12-07.md", "cluster": "repo-map", "cluster_label": "repo地図・構造", "kind": "md", "role": "source", "tracked": true, "public_ok": true, "note": ""}
+{"path": "docs/structure-clusters-2026-12-07.jsonl", "cluster": "repo-map", "cluster_label": "repo地図・構造", "kind": "jsonl", "role": "source", "tracked": true, "public_ok": true, "note": ""}

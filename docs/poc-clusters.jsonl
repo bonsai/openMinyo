@@ -1,0 +1,46 @@
+{"path": "README.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/action-plan.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": ["poc-01-paper-to-bone", "poc-02-survey-catalog", "poc-03-radar-scouter", "poc-04-kainan-field", "poc-05-udc-presentation"], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/board.html", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/board.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/box-open-minyo-catalog.jsonl", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/box-open-minyo-catalog.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/box-openminyou-catalog.jsonl", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/box-openminyou-catalog.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/calendar.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/dev-diary.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/kikakusho.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": ["poc-01-paper-to-bone", "poc-02-survey-catalog", "poc-03-radar-scouter", "poc-04-kainan-field", "poc-05-udc-presentation"], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/poc-clusters.jsonl", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/poc-clusters.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/progress.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/proposal.html", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": ["poc-01-paper-to-bone", "poc-02-survey-catalog", "poc-03-radar-scouter", "poc-04-kainan-field", "poc-05-udc-presentation"], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/proposal.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": ["poc-01-paper-to-bone", "poc-02-survey-catalog", "poc-03-radar-scouter", "poc-04-kainan-field", "poc-05-udc-presentation"], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/proposal.pdf", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": ["poc-01-paper-to-bone", "poc-02-survey-catalog", "poc-03-radar-scouter", "poc-04-kainan-field", "poc-05-udc-presentation"], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/repo-map.json", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/repo-map.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/strategy.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": ["poc-01-paper-to-bone", "poc-02-survey-catalog", "poc-03-radar-scouter", "poc-04-kainan-field", "poc-05-udc-presentation"], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/structure-clusters-2026-12-07.jsonl", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/structure-clusters-2026-12-07.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/survey.html", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/timeline.html", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/timeline.md", "poc": "poc-00-hub", "poc_label": "ハブ・全体設計", "related_pocs": [], "canonical_repo": "bonsai/openMinyo", "status": "進行中"}
+{"path": "docs/essay-genpatsu-minyo.md", "poc": "poc-01-paper-to-bone", "poc_label": "紙→ボーン（海南小唄・海南音頭）", "related_pocs": [], "canonical_repo": "bonsai/zenkoku-seiha `bone/`", "status": "実証済み（アバター段は作り直し中）"}
+{"path": "docs/collaborator-recruit.md", "poc": "poc-02-survey-catalog", "poc_label": "所在アンケート→所在目録（5県）", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/survey-*`／実装先 bonsai/1919", "status": "設計済み・送付前"}
+{"path": "docs/survey-design.md", "poc": "poc-02-survey-catalog", "poc_label": "所在アンケート→所在目録（5県）", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/survey-*`／実装先 bonsai/1919", "status": "設計済み・送付前"}
+{"path": "docs/survey-plan.md", "poc": "poc-02-survey-catalog", "poc_label": "所在アンケート→所在目録（5県）", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/survey-*`／実装先 bonsai/1919", "status": "設計済み・送付前"}
+{"path": "docs/survey-prototype.html", "poc": "poc-02-survey-catalog", "poc_label": "所在アンケート→所在目録（5県）", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/survey-*`／実装先 bonsai/1919", "status": "設計済み・送付前"}
+{"path": "docs/survey-questions.md", "poc": "poc-02-survey-catalog", "poc_label": "所在アンケート→所在目録（5県）", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/survey-*`／実装先 bonsai/1919", "status": "設計済み・送付前"}
+{"path": "docs/survey-targets.md", "poc": "poc-02-survey-catalog", "poc_label": "所在アンケート→所在目録（5県）", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/survey-*`／実装先 bonsai/1919", "status": "設計済み・送付前"}
+{"path": "docs/survey-uiux.md", "poc": "poc-02-survey-catalog", "poc_label": "所在アンケート→所在目録（5県）", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/survey-*`／実装先 bonsai/1919", "status": "設計済み・送付前"}
+{"path": "docs/concept.md", "poc": "poc-03-radar-scouter", "poc_label": "民謡レーダー／スカウター（入口アプリ）", "related_pocs": ["poc-01-paper-to-bone"], "canonical_repo": "bonsai/minyo-radar／bonsai/kaidou-minyou", "status": "実装あり（各repo）"}
+{"path": "docs/connections.md", "poc": "poc-03-radar-scouter", "poc_label": "民謡レーダー／スカウター（入口アプリ）", "related_pocs": [], "canonical_repo": "bonsai/minyo-radar／bonsai/kaidou-minyou", "status": "実装あり（各repo）"}
+{"path": "docs/endorsement-brief.html", "poc": "poc-04-kainan-field", "poc_label": "海南デモ→地元・役場接続", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/kainan-demo.*`", "status": "資料完成・接続は次の一手"}
+{"path": "docs/endorsement-brief.pdf", "poc": "poc-04-kainan-field", "poc_label": "海南デモ→地元・役場接続", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/kainan-demo.*`", "status": "資料完成・接続は次の一手"}
+{"path": "docs/kainan-demo.html", "poc": "poc-04-kainan-field", "poc_label": "海南デモ→地元・役場接続", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/kainan-demo.*`", "status": "資料完成・接続は次の一手"}
+{"path": "docs/kainan-demo.pdf", "poc": "poc-04-kainan-field", "poc_label": "海南デモ→地元・役場接続", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/kainan-demo.*`", "status": "資料完成・接続は次の一手"}
+{"path": "docs/presentation-5min-script.txt", "poc": "poc-05-udc-presentation", "poc_label": "UDC発表・応募文書", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/slides.md`", "status": "作成中"}
+{"path": "docs/presentation-5min.md", "poc": "poc-05-udc-presentation", "poc_label": "UDC発表・応募文書", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/slides.md`", "status": "作成中"}
+{"path": "docs/slides.html", "poc": "poc-05-udc-presentation", "poc_label": "UDC発表・応募文書", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/slides.md`", "status": "作成中"}
+{"path": "docs/slides.md", "poc": "poc-05-udc-presentation", "poc_label": "UDC発表・応募文書", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/slides.md`", "status": "作成中"}
+{"path": "docs/slides.pdf", "poc": "poc-05-udc-presentation", "poc_label": "UDC発表・応募文書", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/slides.md`", "status": "作成中"}
+{"path": "docs/udc-consultation-draft.md", "poc": "poc-05-udc-presentation", "poc_label": "UDC発表・応募文書", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/slides.md`", "status": "作成中"}
+{"path": "docs/udc-secretariat-question.md", "poc": "poc-05-udc-presentation", "poc_label": "UDC発表・応募文書", "related_pocs": [], "canonical_repo": "bonsai/openMinyo `docs/slides.md`", "status": "作成中"}
