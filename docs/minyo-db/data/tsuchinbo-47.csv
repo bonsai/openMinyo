@@ -1,0 +1,48 @@
+﻿pref,region,axis1_publication,axis2_richness,axis3_update,axis4_accessibility,axis5_multilingual,axis6_ai_structured,total_30,basis,source_url
+福岡県,D,4,5,5,4,5,5,28,2026/3県HPリニューアル＋生成AI検索（九州初・7か国語質問対応全国初）、文化財DB＋OD1007件,https://www.pref.fukuoka.lg.jp/press-release/hprenewal2026.html ／ https://www.fukuoka-bunkazai.jp/
+沖縄県,D,4,4,4,4,5,4,25,翻訳サービス＋英語版文化財ページ＋多言語コンタクトセンター、県立芸術大 沖縄民謡調査録音DB、文化財OD（市町村別）,https://www.pref.okinawa.lg.jp/about/foreignlanguage.html ／ https://data.bodik.jp/dataset/470007_bunkazai
+青森県,A,5,4,4,4,4,4,25,「青森県史デジタルアーカイブス」で県史全文・文化財/自然DB、県立図デジアーカイブ、青森市多言語ガイドブック＋インバウンド施策,https://kenshi-archives.pref.aomori.lg.jp/contents/kenshi-front/index.html
+北海道,A,4,4,4,4,4,4,24,道立図書館「デジタル地域資料アーカイブズ」(IIIF)＋市町村史PDF全文、ODportalに指定文化財一覧・WEBAPI、HOKKAIDO LOVE!多言語,https://www3.library.pref.hokkaido.jp/
+宮崎県,D,4,4,4,4,4,4,24,県指定文化財16データセット（OD・495件）、自動翻訳、観光サイトにAIチャットボット（2025/10）,https://data.bodik.jp/dataset/?organization=450006&tags=文化財 ／ https://www.pref.miyazaki.lg.jp/kanko-suishin/press/2025-10-20251021100414.html
+徳島県,C,4,4,4,4,4,4,24,県OD「徳島の文化財一覧」＋文化財ページ＋あわ文化教育・入試特別枠、多言語は未確認だが阿波踊り英語観光情報多数,https://opendata.pref.tokushima.lg.jp/dataset/962 、https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/bunka/7240152
+愛知県,B,4,4,4,4,4,4,24,文化財ナビ愛知＋県史OD（文化財等一覧）＋名古屋多言語（8言語）＋観光AIマップ7言語、民謡ODなし,https://jmapps.ne.jp/aichi_bunkazai
+福島県,A,4,4,4,4,4,4,24,県ODライブラリに登録有形文化財/有形民俗文化財一覧PDF、会津若松デジアーカイブ(ADEAC)、県多言語サイト6言語以上,https://www.pref.fukushima.lg.jp/sec/11045a/open-data-kanko.html
+埼玉県,A,4,4,4,4,2,5,23,彩の国デジタルアーカイブ文化財5000枚以上、ODportalに文化財一覧TTL＋SPARQLエンドポイント(本件最強)、熊谷市文化遺産多言語化のみ,https://opendata.pref.saitama.lg.jp/datasets/1015
+愛媛県,D,4,4,5,4,4,2,23,文化財一覧CSV 2026/12/19更新＋WEBAPI、えひめの記憶、自動翻訳あり,https://www.pref.ehime.jp/opendata-catalog/dataset/3117.html ／ https://www.pref.ehime.jp/site/userguide/38033.html
+東京都,B,4,5,4,4,4,2,23,文化財一覧OD＋遺跡地図＋教育委文化財ポータル（2026-03更新）、統一基準でアクセシビルティ、英語あり・民謡ODなし,https://www.kyoiku.metro.tokyo.lg.jp/lifelong/cultural_property/resource
+香川県,D,4,4,5,4,4,2,23,2026/12/22県HP全面リニューアル（アクセシビリティ・多言語追加）、文化財OD（9市町活用・CSV）、文化遺産オンライン,https://www.pref.kagawa.lg.jp/kocho/koho/kohosonota/2612.html ／ https://opendata.pref.kagawa.lg.jp/
+山形県,A,4,4,4,4,4,2,22,「山形アーカイブ」(山形大・2025年増補)＋新庄デジアーカイブ3736件 freely、やまがた景観物語外国語版ガイドブック、県OD文化財は未確認,https://www.yamagata-u.ac.jp/jp/information/press/20250206/01-31
+岐阜県,B,4,4,4,4,2,4,22,文化財OD（県・国・市町村指定、XLSX/CSV、県内42団体共通フォーマット）＋アーカイブ郡上・高山市DA,https://gifu-opendata.pref.gifu.lg.jp/dataset/c11178-007
+岩手県,A,4,4,4,4,4,2,22,いわての文化情報大事典＋県立博物館デジアーカイブ・イーハトーブ電子図書館、iwatetabi通訳案内士検索、民俗ODは未確認,http://www.bunka.pref.iwate.jp/archive/p1553
+栃木県,A,4,4,4,4,2,4,22,とちぎデジタルミュージアム「珠玉」＋県立図デジコレクション、文化財目録Excel(R8)、宇都宮市OD文化財CSV、多言語は未確認,https://www.digitalmuseum.pref.tochigi.lg.jp/about.html
+熊本県,D,4,4,4,4,4,2,22,県ODカタログ＋データ連携基盤（文化財は市町中心）、自動翻訳6言語、九州地区大会の開催地,https://www.pref.kumamoto.jp/soshiki/1/20487.html ／ https://www.pref.kumamoto.jp/soshiki/211/82808.html
+石川県,B,4,4,4,4,2,4,22,いしかわ文化財ナビ（地図・条件検索）＋ODカタログ、文化財データセット確認,http://www.bunkazainavi.pref.ishikawa.lg.jp/
+秋田県,A,4,4,4,4,4,2,22,県公文書館デジアーカイブ＋古文書目録Excel、ADEAC収録、多言語観光アプリ「アキタノNAVI」＋土崎地区文化財多言語解説、県OD文化財は未確認,https://www.pref.akita.lg.jp/pages/archive/86511
+群馬県,A,4,4,4,4,2,4,22,県立図デジタルライブラリー＋文書館年数回1万点公開(2026/11に2318点)、統計情報提供システム/ODサイトに遺跡・文化財、多言語は未確認,https://toukei.pref.gunma.jp/zu240061
+長崎県,D,4,4,4,4,4,2,22,文化財データベース（チャンココ等）、県HP英語版あり、文化財調査報告書（全国文化財総覧）,https://www.pref.nagasaki.jp/en ／ https://www.pref.nagasaki.jp/bunkadb/index.php/view/443
+静岡県,B,4,4,4,4,2,4,22,レガシズ文化財ポータル＋文化財ODデータセット（名称英語・カナ項目あり、報告書「未確認」を覆す）,https://opendata.pref.shizuoka.jp/dataset/7806/resource/40884/content.html
+鹿児島県,D,4,4,4,4,4,2,22,文化財一覧PDF（2026/9更新）＋OD（市町村別XLS）、自動翻訳7言語、奄美島唄保存事業,https://www.pref.kagoshima.jp/ba08/kagosimaitiran.html ／ https://www.pref.kagoshima.jp/foreign/index.html
+大分県,D,4,4,5,4,2,2,21,文化財OD充実（GeoJSON分布・XLSX・2026/3時点）、Google翻訳ページは2015年放置気味、県HPは活発,https://data.bodik.jp/organization/440001?groups=gr_1200 ／ https://www.pref.oita.jp/soshiki/10400/foreign-language.html
+三重県,B,4,4,4,4,2,2,20,三重の文化 文化財検索画面＋ODカタログ（BODIK ODCS）、文化財OD未確認、民謡は伊勢音頭等,https://www.bunka.pref.mie.lg.jp/Miebunka/search?cls=cultural_heritage
+京都府,C,4,4,4,4,4,0,20,歴彩館「歴史資料アーカイブ」に府民謡緊急調査録音テープ部門＋祇園祭はユネスコ・観光Navi英語ページあり,https://www.archives.kyoto.jp/websearchpe 、https://global.kyoto.travel/en/
+佐賀県,D,4,4,4,4,2,2,20,佐賀の民謡DB（県立図書館）、ODカタログ（2016・文化財データセット限定的）、翻訳は県警のみ,https://www.sagalibdb.jp/minyo ／ https://odcs.bodik.jp/410004/tos
+千葉県,A,4,4,4,4,2,2,20,県立博物館デジタルミュージアムに民謡緊急調査録音公開、県内デジアーカイブリンク集50音、dataeye_ODにある文化財は市町村単位、多言語は未確認,https://www.pref.chiba.lg.jp/kkbunka/b-shigen/08minwa/index.html
+宮城県,A,4,4,4,4,2,2,20,「宮城民俗コモンズ」民具1924件高精細画像＋メタデータ(文化庁Innovate MUSEUM)、瑞巌寺等は観光庁多言語DB収録、県OD文化財は未確認,https://www.thm.pref.miyagi.jp/database/miyagibunkazai/mingu/
+山口県,C,4,4,4,4,0,4,20,県文化財サイト「民謡ライブラリ」＝伝承地・楽器・伝承者・歌詞付き市町村別DB＋指定文化財検索,https://bunkazai.pref.yamaguchi.lg.jp/sp/folksong/old_municipality.html
+山梨県,B,4,4,4,4,2,2,20,県立図書館が民謡楽譜・音声公開＋文化財ガイド＋OD検索、文化財ODは確認済み（報告書§3）,https://www.lib.pref.yamanashi.jp/kosyu/kyozai/minyo.html
+新潟県,B,4,4,4,4,2,2,20,県HP文化財600件＋佐渡芸能アーカイブ（外部）、にいがた地域映像DB、OD文化財未確認,https://www.pref.niigata.lg.jp/
+神奈川県,B,4,4,4,4,2,2,20,県HPに無形民俗文化財一覧・調査PDF、OD文化財未確認、多言語は観光系のみ,https://www.pref.kanagawa.jp/docs/ar3/ken_mukeiminzoku.html
+福井県,B,4,4,4,4,2,2,20,県HP文化財・文化振興ページ＋ODライブラリあるが文化財OD未確認、県民歌あり,https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/index.html
+茨城県,A,4,4,4,4,2,2,20,「いばらきの伝統文化」専 siteに伝統文化DB・担い手募集、県立歴史館デジアーカイブ、いばらき多言語表記ガイドライン(5言語)あるが文化財多言語実装は未確認,https://www.bunkajoho.pref.ibaraki.jp/dento/
+長野県,B,4,4,4,4,2,2,20,八十二文化財団（県監修）検索＋県立歴史館民話DB＋文化財OD確認（報告書§3）、民謡は非構造化,https://www.82bunka.or.jp/bunkazai
+高知県,D,4,4,4,4,2,2,20,無形民俗文化財CSV（2024/9）、よさこい公式情報、県サイト全体の翻訳は未確認（市町は多言語あり）,https://www.pref.kochi.lg.jp/doc/2024090200209 ／ https://www.pref.kochi.lg.jp/opendata/top
+鳥取県,C,4,4,4,4,0,4,20,とっとり伝統芸能アーカイブス＋県文化財ナビ＋文化財一覧OD（CSV/WEBAPI・CC BY・2026-06更新）,https://www.tottori-dentou.net/dantai_detail.php?id=16 、https://odp-pref-tottori.tori-info.co.jp/dataset/1881.html
+富山県,B,2,4,4,4,2,2,18,ODポータル＋TDVPあるが文化財データセット未確認、とやま観光ナビで民謡紹介,https://opendata.pref.toyama.jp/
+兵庫県,C,4,4,4,4,0,0,16,淡路民俗調査報告書・無形民俗文化財解説あり、県単位民謡DBは市町村・保存会（播州音頭アーカイブ2023）中心,https://web.pref.hyogo.lg.jp/awk01/awaji/documents/000128238.pdf
+和歌山県,C(既存),4,4,4,4,0,0,16,県文化情報アーカイブWAVE（民謡800曲以上採譜・歌詞＋音源）＋県立文書館アーカイブ。市町村史はNDLデジCOL個人送信 or 館内限定が主。多言語×AI×。,https://www.library.pref.wakayama.lg.jp/
+大阪府,C(既存),4,4,4,4,0,0,16,レファレンス協同データベース等。文化財系ODデータセットは未確認。多言語×AI×。,https://www.pref.osaka.lg.jp/
+奈良県,C(既存),4,4,4,4,0,0,16,県無形文化遺産アーカイブ（映像・音声）＋歴史文化資源データベース。多言語×AI×。,https://www.pref.nara.jp/
+岡山県,C,4,4,4,4,0,0,16,文化財課一覧＋岡山市郷土民踊振り付け動画（2025）＋デジタル岡山大百科、県民謡DBなし,https://www.pref.okayama.jp/page/550677.html
+島根県,C,4,4,4,4,0,0,16,安来節保存会HP（支部53・会員2000・階級制）と市公式が中心、県単位の民謡DBは未確認,https://y-hozon.com/
+広島県,C,4,4,4,4,0,0,16,民俗芸能緊急調査報告書PDF（令和8年3月）＋文化財指定種別一覧、ひろしま文化大百科,https://www.pref.hiroshima.lg.jp/site/bunkazai/bunkazai-shitei-index.html
+滋賀県,C,4,4,4,4,0,0,16,県教委「伝統芸能 江州音頭」解説＋文化財目録PDF（2026-10更新）、民謡専用アーカイブなし,https://www.pref.shiga.lg.jp/sa00/6640.html
