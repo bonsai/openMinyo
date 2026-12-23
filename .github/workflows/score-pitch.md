@@ -1,5 +1,5 @@
 ---
-engine: claude
+engine: gemini
 network: defaults
 "on":
   workflow_dispatch: null
