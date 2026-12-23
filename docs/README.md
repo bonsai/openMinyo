@@ -32,6 +32,7 @@
 ## registry/ — 登録簿・目録（他repoが参照する契約パス）
 
 - `repo-map.json`（登録簿正本・機械可読）/ `repo-map.md`（人間用）
+- `spot-data-integration-2026-12-23.md`（民謡スポット統合カタログ・重複/未特定データ/タグ設計）
 - `related-spec.md`（repo 間接続仕様。各repoの RELATED.md / related.json の形）
 - `box-open-minyo-catalog.*` / `box-openminyou-catalog.*`（Box 目録）
 - `structure-clusters-2026-12-07.*` / `poc-clusters.*`（構造目録・日付入りスナップショット）
