@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "about": "オープンミンヨウプロジェクトの登録簿と共有契約の正本（2026-12-01 に bonsai/neo-minyo-land から bonsai/minyou-projects へ移転）。疎結合：repo同士はコードをimportせず、契約とリンクだけでつながる。オープンミンヨウ（bonsai/minyou-projects）が全体のハブ（傘）であり、この登録簿に載る repo・プロジェクト（街道民謡、民謡レーダー、全国制覇、サイケ民謡 等）はすべてその配下にある。",
  "contract": {
   "related_spec": "docs/related-spec.md（各repoの RELATED.md / related.json の仕様）",
