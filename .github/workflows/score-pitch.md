@@ -1,5 +1,5 @@
 ---
-engine: claude
+engine: codex
 network: defaults
 "on":
   workflow_dispatch: null
