@@ -6,8 +6,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     135.83,
-     34.68
+     135.8373696,
+     34.5965738
     ]
    },
    "properties": {
@@ -21,8 +21,8 @@
     "source_url": "https://nichimin.or.jp/event/26102906/",
     "date": "2026-11-22",
     "venue": "奈良県天理市民会館（やまのべホール）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第五回 奈良県五大民謡全国大会 @ 奈良県天理市民会館（やまのべホール）",
     "hint": "奈良県のほうから、唄の気配"
    }
@@ -32,8 +32,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.87,
-     38.27
+     140.8861302,
+     38.4373841
     ]
    },
    "properties": {
@@ -47,8 +47,8 @@
     "source_url": "https://nichimin.or.jp/event/26102905/",
     "date": "2026-11-21",
     "venue": "まほろばホール（宮城県大和町ふれあい文化創造センター）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第40回 民謡お立ち酒全国大会 @ まほろばホール（宮城県大和町ふれあい文化創造センター）",
     "hint": "宮城県のほうから、唄の気配"
    }
@@ -58,8 +58,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.87,
-     38.27
+     140.7652008,
+     37.9114675
     ]
    },
    "properties": {
@@ -73,8 +73,8 @@
     "source_url": "https://nichimin.or.jp/event/26102904/",
     "date": "2026-11-21",
     "venue": "丸森町　大内まちづくりセンター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第15回 新相馬節全国大会 @ 丸森町　大内まちづくりセンター",
     "hint": "宮城県のほうから、唄の気配"
    }
@@ -84,8 +84,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.1,
-     39.72
+     139.8473949,
+     39.8866202
     ]
    },
    "properties": {
@@ -99,8 +99,8 @@
     "source_url": "https://nichimin.or.jp/event/26102903/",
     "date": "2026-11-15",
     "venue": "男鹿市民文化会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第39回 秋田船方節全国大会 @ 男鹿市民文化会館",
     "hint": "秋田県のほうから、唄の気配"
    }
@@ -126,7 +126,7 @@
     "date": "2026-11-15",
     "venue": "相馬市民会館　大ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第41回 相馬民謡全国大会 @ 相馬市民会館　大ホール",
     "hint": "福島県のほうから、唄の気配"
    }
@@ -136,8 +136,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.87,
-     38.27
+     140.7657761,
+     38.0565565
     ]
    },
    "properties": {
@@ -151,8 +151,8 @@
     "source_url": "https://nichimin.or.jp/event/26102901/",
     "date": "2026-11-15",
     "venue": "柴田町槻木生涯学習センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "日本民謡宮城じょんがら会創立30周年記念公演 @ 柴田町槻木生涯学習センター",
     "hint": "宮城県のほうから、唄の気配"
    }
@@ -162,8 +162,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     136.51,
-     34.73
+     136.1911394,
+     34.0707815
     ]
    },
    "properties": {
@@ -177,8 +177,8 @@
     "source_url": "https://nichimin.or.jp/event/26091101/",
     "date": "2026-11-08",
     "venue": "尾鷲市民文化会館（せぎやまホール）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第39回 全国尾鷲節コンクール @ 尾鷲市民文化会館（せぎやまホール）",
     "hint": "三重県のほうから、唄の気配"
    }
@@ -188,8 +188,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.87,
-     38.27
+     141.1281056,
+     38.5396261
     ]
    },
    "properties": {
@@ -203,8 +203,8 @@
     "source_url": "https://nichimin.or.jp/event/26090303/",
     "date": "2026-11-08",
     "venue": "涌谷町　涌谷公民館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第42回 秋の山唄全国大会 @ 涌谷町　涌谷公民館",
     "hint": "宮城県のほうから、唄の気配"
    }
@@ -230,7 +230,7 @@
     "date": "2026-11-08",
     "venue": "小平市民文化会館　ルネこだいら　中ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第64回 小平市民文化祭/第39回 小平市棒打ち唄保存会　民謡の祭典 @ 小平市民文化会館　ルネこだいら　中ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -240,8 +240,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.11,
-     35.61
+     139.9756876,
+     35.8676218
     ]
    },
    "properties": {
@@ -255,8 +255,8 @@
     "source_url": "https://nichimin.or.jp/event/26090302/",
     "date": "2026-11-06",
     "venue": "アミュゼ柏　クリスタルホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線名人 五錦竜二「灯のささやき」 @ アミュゼ柏　クリスタルホール",
     "hint": "千葉県のほうから、唄の気配"
    }
@@ -266,8 +266,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.65,
-     35.86
+     139.7241054,
+     35.8078228
     ]
    },
    "properties": {
@@ -281,8 +281,8 @@
     "source_url": "https://nichimin.or.jp/event/26090301/",
     "date": "2026-11-01",
     "venue": "埼玉県川口市立青木会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和8年度 川口市文化祭兼第70回記念川口市市民民謡まつり @ 埼玉県川口市立青木会館",
     "hint": "埼玉県のほうから、唄の気配"
    }
@@ -308,7 +308,7 @@
     "date": "2026-10-03",
     "venue": "大石田町町民交流センター「虹のプラザ」なないろホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第2回 最上川舟唄全国大会 @ 大石田町町民交流センター「虹のプラザ」なないろホール",
     "hint": "山形県のほうから、唄の気配"
    }
@@ -318,8 +318,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     134.56,
-     34.07
+     133.8071758,
+     34.0259698
     ]
    },
    "properties": {
@@ -333,8 +333,8 @@
     "source_url": "https://nichimin.or.jp/event/26080713/",
     "date": "2026-10-25",
     "venue": "東祖谷歴史民俗資料館 2階 伝習ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第19回 祖谷の粉ひき節日本一大会 @ 東祖谷歴史民俗資料館 2階 伝習ホール",
     "hint": "徳島県のほうから、唄の気配"
    }
@@ -344,8 +344,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.8017421,
+     35.7104196
     ]
    },
    "properties": {
@@ -359,8 +359,8 @@
     "source_url": "https://nichimin.or.jp/event/26080712/",
     "date": "2026-10-25",
     "venue": "隅田公園そよ風ひろば",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "すみゆめ踊行列：SUMIBON @ 隅田公園そよ風ひろば",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -370,8 +370,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.11,
-     35.61
+     140.3662589,
+     35.5600309
     ]
    },
    "properties": {
@@ -385,8 +385,8 @@
     "source_url": "https://nichimin.or.jp/event/26080711/",
     "date": "2026-10-18",
     "venue": "東金文化会館 小ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和8年度 千葉県民謡民舞祭 @ 東金文化会館 小ホール",
     "hint": "千葉県のほうから、唄の気配"
    }
@@ -396,8 +396,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.1,
-     39.72
+     140.5823411,
+     39.4616469
     ]
    },
    "properties": {
@@ -411,8 +411,8 @@
     "source_url": "https://nichimin.or.jp/event/26080710/",
     "date": "2026-10-11",
     "venue": "美郷町北体育館、美郷町北ふれあい館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第33回 民謡「長者の山」全国大会 @ 美郷町北体育館、美郷町北ふれあい館",
     "hint": "秋田県のほうから、唄の気配"
    }
@@ -464,7 +464,7 @@
     "date": "2026-10-04",
     "venue": "広域五城目体育館",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第37回 秋田追分全国大会 @ 広域五城目体育館",
     "hint": "秋田県のほうから、唄の気配"
    }
@@ -474,8 +474,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     133.93,
-     34.66
+     133.7719957,
+     34.5850791
     ]
    },
    "properties": {
@@ -489,8 +489,8 @@
     "source_url": "https://nichimin.or.jp/event/26080707/",
     "date": "2026-09-27",
     "venue": "児島市民交流センター　ジーンズホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第38回 下津井節全国大会 @ 児島市民交流センター　ジーンズホール",
     "hint": "岡山県のほうから、唄の気配"
    }
@@ -500,8 +500,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     137.21,
-     36.7
+     137.2136215,
+     36.6957569
     ]
    },
    "properties": {
@@ -515,8 +515,8 @@
     "source_url": "https://nichimin.or.jp/event/26080706/",
     "date": "2026-09-26",
     "venue": "富山県民会館ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第31回 2026越中おわら節全国大会 @ 富山県民会館ホール",
     "hint": "富山県のほうから、唄の気配"
    }
@@ -542,7 +542,7 @@
     "date": "2026-09-23",
     "venue": "西和賀町文化創造館 銀河ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第44回 沢内甚句全国大会 @ 西和賀町文化創造館 銀河ホール",
     "hint": "岩手県のほうから、唄の気配"
    }
@@ -568,7 +568,7 @@
     "date": "2026-09-27",
     "venue": "岩泉町民会館　大ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第38回 南部牛追唄全国大会 @ 岩泉町民会館　大ホール",
     "hint": "岩手県のほうから、唄の気配"
    }
@@ -578,8 +578,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     141.35,
-     43.06
+     140.1272235,
+     41.8690714
     ]
    },
    "properties": {
@@ -593,8 +593,8 @@
     "source_url": "https://nichimin.or.jp/event/26080703/",
     "date": "2026-09-18",
     "venue": "江差町文化会館　大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第62回 江差追分全国大会・第28回 江差追分熟年・少年全国大会 @ 江差町文化会館　大ホール",
     "hint": "北海道のほうから、唄の気配"
    }
@@ -604,8 +604,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.11,
-     35.61
+     139.9756876,
+     35.8676218
     ]
    },
    "properties": {
@@ -619,8 +619,8 @@
     "source_url": "https://nichimin.or.jp/event/26080702/",
     "date": "2026-09-12",
     "venue": "旧吉田家住宅主屋ドマ",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "ケヤキ喜ぶ三味の音 @ 旧吉田家住宅主屋ドマ",
     "hint": "千葉県のほうから、唄の気配"
    }
@@ -630,8 +630,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     131.61,
-     33.24
+     131.6096524,
+     33.2393864
     ]
    },
    "properties": {
@@ -645,8 +645,8 @@
     "source_url": "https://nichimin.or.jp/event/26080701/",
     "date": "2026-09-12",
     "venue": "大分市佐賀関市民センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第8回 関の鯛つり唄日本一大会 @ 大分市佐賀関市民センター",
     "hint": "大分県のほうから、唄の気配"
    }
@@ -672,7 +672,7 @@
     "date": "2026-08-23",
     "venue": "ザ・ヒロサワ・シティ会館 小ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第31回 筑波山唄全国大会 @ ザ・ヒロサワ・シティ会館 小ホール",
     "hint": "茨城県のほうから、唄の気配"
    }
@@ -682,8 +682,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.8017421,
+     35.7104196
     ]
    },
    "properties": {
@@ -697,8 +697,8 @@
     "source_url": "https://nichimin.or.jp/event/26070101/",
     "date": "2026-07-11",
     "venue": "立川児童館／向島4丁目南町会会館ほか",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "すみだ伝統文化ふれあいプロジェクト2026 @ 立川児童館／向島4丁目南町会会館ほか",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -708,8 +708,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     133.93,
-     34.66
+     134.0043355,
+     35.0691284
     ]
    },
    "properties": {
@@ -723,8 +723,8 @@
     "source_url": "https://nichimin.or.jp/event/26061710/",
     "date": "2026-09-27",
     "venue": "津山文化センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "舞踊集団宮坂流 声の乱舞〜民謡名人祭〜 @ 津山文化センター",
     "hint": "岡山県のほうから、唄の気配"
    }
@@ -734,8 +734,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     130.3,
-     33.25
+     130.1100243,
+     33.2885725
     ]
    },
    "properties": {
@@ -749,8 +749,8 @@
     "source_url": "https://nichimin.or.jp/event/26061709/",
     "date": "2026-09-27",
     "venue": "多久市中央公民館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第31回 岸川節全国大会 @ 多久市中央公民館",
     "hint": "佐賀県のほうから、唄の気配"
    }
@@ -760,8 +760,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.1,
-     39.72
+     140.730767,
+     39.7000816
     ]
    },
    "properties": {
@@ -775,8 +775,8 @@
     "source_url": "https://nichimin.or.jp/event/26061708/",
     "date": "2026-09-26",
     "venue": "仙北市民会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第39回 生保内節全国大会 @ 仙北市民会館",
     "hint": "秋田県のほうから、唄の気配"
    }
@@ -802,7 +802,7 @@
     "date": "2026-09-12",
     "venue": "椎葉村開発センター",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第40回ひえつき節日本一大会 @ 椎葉村開発センター",
     "hint": "宮崎県のほうから、唄の気配"
    }
@@ -812,8 +812,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     137.21,
-     36.7
+     137.2136215,
+     36.6957569
     ]
    },
    "properties": {
@@ -827,8 +827,8 @@
     "source_url": "https://nichimin.or.jp/event/26061706/",
     "date": "2026-09-06",
     "venue": "富山県教育文化会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "ジョイント民謡発表会（みずほ会・民謡呉羽会・祐和会合同発表会） @ 富山県教育文化会館",
     "hint": "富山県のほうから、唄の気配"
    }
@@ -854,7 +854,7 @@
     "date": "2026-09-05",
     "venue": "牛久市中央生涯学習センター 大ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "民謡・津軽三味線 喜幸会 定期公演『炎』〜えん〜 @ 牛久市中央生涯学習センター 大ホール",
     "hint": "茨城県のほうから、唄の気配"
    }
@@ -880,7 +880,7 @@
     "date": "2026-09-05",
     "venue": "太田文化プラザ",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第28回民謡「秋田おはら節」全国大会 @ 太田文化プラザ",
     "hint": "秋田県のほうから、唄の気配"
    }
@@ -890,8 +890,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     141.35,
-     43.06
+     143.1966324,
+     42.923809
     ]
    },
    "properties": {
@@ -905,8 +905,8 @@
     "source_url": "https://nichimin.or.jp/event/26061703/",
     "date": "",
     "venue": "帯広市民文化ホール 小ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第40回記念 十勝馬唄全国大会 @ 帯広市民文化ホール 小ホール",
     "hint": "北海道のほうから、唄の気配"
    }
@@ -932,7 +932,7 @@
     "date": "2026-08-23",
     "venue": "石川県立音楽堂邦楽ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "北川会・杉山会「和樂 2026」 @ 石川県立音楽堂邦楽ホール",
     "hint": "石川県のほうから、唄の気配"
    }
@@ -958,7 +958,7 @@
     "date": "2026-07-25",
     "venue": "サンケイホール・ブリーゼ",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第61回 産経民謡大賞 @ サンケイホール・ブリーゼ",
     "hint": "大阪府のほうから、唄の気配"
    }
@@ -984,7 +984,7 @@
     "date": "2026-07-12",
     "venue": "三笠市文化会館",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第34回 北海盆唄全国大会 @ 三笠市文化会館",
     "hint": "北海道のほうから、唄の気配"
    }
@@ -1010,7 +1010,7 @@
     "date": "2026-07-12",
     "venue": "宮城県登米市中津山公民館 多目的ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第20回 夏の山唄全国大会 @ 宮城県登米市中津山公民館 多目的ホール",
     "hint": "宮城県のほうから、唄の気配"
    }
@@ -1036,7 +1036,7 @@
     "date": "2026-07-05",
     "venue": "山形テルサ３階 アプローズ",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第29回“紅花積唄”コンクール全国大会 @ 山形テルサ３階 アプローズ",
     "hint": "山形県のほうから、唄の気配"
    }
@@ -1046,8 +1046,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     137.21,
-     36.7
+     137.0187306,
+     36.7362147
     ]
    },
    "properties": {
@@ -1061,8 +1061,8 @@
     "source_url": "https://nichimin.or.jp/event/26051303/",
     "date": "2026-06-28",
     "venue": "富山県高岡文化ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "華の会50周年記念 民踊華まつり @ 富山県高岡文化ホール",
     "hint": "富山県のほうから、唄の気配"
    }
@@ -1072,8 +1072,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1087,8 +1087,8 @@
     "source_url": "https://nichimin.or.jp/event/26051304/",
     "date": "2026-06-21",
     "venue": "日本民謡会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "民謡みどり連合大会 @ 日本民謡会館",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1114,7 +1114,7 @@
     "date": "2026-06-21",
     "venue": "甲賀市あいの土山文化ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第35回 鈴鹿馬子唄全国大会 @ 甲賀市あいの土山文化ホール",
     "hint": "滋賀県のほうから、唄の気配"
    }
@@ -1124,8 +1124,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     131.42,
-     31.91
+     131.4204022,
+     31.9076334
     ]
    },
    "properties": {
@@ -1139,8 +1139,8 @@
     "source_url": "https://nichimin.or.jp/event/26051301/",
     "date": "2026-06-14",
     "venue": "宮崎市民プラザ オルブライトホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第40回記念日民宮崎はまゆう会民謡民舞の祭典 @ 宮崎市民プラザ オルブライトホール",
     "hint": "宮崎県のほうから、唄の気配"
    }
@@ -1166,7 +1166,7 @@
     "date": "2026-06-07",
     "venue": "八女市黒木開発センター",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第40回 八女茶山唄日本一大会 @ 八女市黒木開発センター",
     "hint": "福岡県のほうから、唄の気配"
    }
@@ -1176,8 +1176,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.1,
-     39.72
+     140.4757635,
+     39.4530067
     ]
    },
    "properties": {
@@ -1191,8 +1191,8 @@
     "source_url": "https://nichimin.or.jp/event/26052201/",
     "date": "2026-06-07",
     "venue": "大仙市大曲市民会館 大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第35回 秋田おばこ節全国大会 @ 大仙市大曲市民会館 大ホール",
     "hint": "秋田県のほうから、唄の気配"
    }
@@ -1218,7 +1218,7 @@
     "date": "2026-06-07",
     "venue": "大阪市立鶴見区民ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第30回 秋田民謡西日本大会 @ 大阪市立鶴見区民ホール",
     "hint": "大阪府のほうから、唄の気配"
    }
@@ -1228,8 +1228,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.65,
-     36.57
+     139.8828776,
+     36.5549677
     ]
    },
    "properties": {
@@ -1243,8 +1243,8 @@
     "source_url": "https://nichimin.or.jp/event/26051103/",
     "date": "2026-06-07",
     "venue": "作新学院大学 清原ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第32回 鬼怒の船頭唄全国大会 @ 作新学院大学 清原ホール",
     "hint": "栃木県のほうから、唄の気配"
    }
@@ -1254,8 +1254,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.65,
-     35.86
+     139.4696758,
+     35.7987179
     ]
    },
    "properties": {
@@ -1269,8 +1269,8 @@
     "source_url": "https://nichimin.or.jp/event/26051102/",
     "date": "2026-06-07",
     "venue": "所沢市民文化センター マーキーホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線貢正流 貢正流 第54回発表会 @ 所沢市民文化センター マーキーホール",
     "hint": "埼玉県のほうから、唄の気配"
    }
@@ -1280,8 +1280,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     136.63,
-     36.59
+     136.6568822,
+     36.561627
     ]
    },
    "properties": {
@@ -1295,8 +1295,8 @@
     "source_url": "https://nichimin.or.jp/event/26051101/",
     "date": "2026-06-07",
     "venue": "金沢歌劇座",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第38回 民謡華絵巻 @ 金沢歌劇座",
     "hint": "石川県のほうから、唄の気配"
    }
@@ -1306,8 +1306,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7719923,
+     35.6706436
     ]
    },
    "properties": {
@@ -1321,8 +1321,8 @@
     "source_url": "https://nichimin.or.jp/event/2604154/",
     "date": "2026-06-07",
     "venue": "銀座ブロッサム 中央会館ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "一般社団法人東京都民踊連盟 第69回民踊大会〜第二回盆踊りコンクール〜 @ 銀座ブロッサム 中央会館ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1348,7 +1348,7 @@
     "date": "2026-06-07",
     "venue": "船橋市勤労市民センター",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第4回千葉の民謡を唄おう「民謡日本一選手権」 @ 船橋市勤労市民センター",
     "hint": "千葉県のほうから、唄の気配"
    }
@@ -1358,8 +1358,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     136.72,
-     35.39
+     136.7627526,
+     35.4230949
     ]
    },
    "properties": {
@@ -1373,8 +1373,8 @@
     "source_url": "https://nichimin.or.jp/event/2604152/",
     "date": "2026-06-07",
     "venue": "長良川プロムナード（川畔遊歩道）特設川床",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "長良川流域祭 ~白山から伊勢湾まで 長良川が生んだ芸能・工芸・風土食~ @ 長良川プロムナード（川畔遊歩道）特設川床",
     "hint": "岐阜県のほうから、唄の気配"
    }
@@ -1400,7 +1400,7 @@
     "date": "2026-06-06",
     "venue": "国分寺市立いずみホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "津軽三味線・民謡コンサート「天地の響き」 @ 国分寺市立いずみホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1410,8 +1410,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.64,
-     35.44
+     139.7037668,
+     35.5306639
     ]
    },
    "properties": {
@@ -1425,8 +1425,8 @@
     "source_url": "https://nichimin.or.jp/event/2604093/",
     "date": "2026-05-25",
     "venue": "スクラム21 男女参画センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "伊藤多喜雄 名人位受賞記念コンサート2026 in 溝の口 @ スクラム21 男女参画センター",
     "hint": "神奈川県のほうから、唄の気配"
    }
@@ -1436,8 +1436,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     135.2,
-     34.69
+     135.4064015,
+     34.7339783
     ]
    },
    "properties": {
@@ -1451,8 +1451,8 @@
     "source_url": "https://nichimin.or.jp/event/2604092/",
     "date": "2026-05-24",
     "venue": "武庫西生涯学習プラザ",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "日本民謡なにわ会 第62回 年次大会 @ 武庫西生涯学習プラザ",
     "hint": "兵庫県のほうから、唄の気配"
    }
@@ -1478,7 +1478,7 @@
     "date": "2026-05-05",
     "venue": "くまもと森都心プラザホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第42回 肥後民謡大賞全国大会 @ くまもと森都心プラザホール",
     "hint": "熊本県のほうから、唄の気配"
    }
@@ -1504,7 +1504,7 @@
     "date": "",
     "venue": "原町生涯学習センター「サンライフ南相馬」",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "第34回 相馬流れ山全国大会 @ 原町生涯学習センター「サンライフ南相馬」",
     "hint": "福島県のほうから、唄の気配"
    }
@@ -1514,8 +1514,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.74,
-     40.82
+     140.4640389,
+     40.6030543
     ]
    },
    "properties": {
@@ -1529,8 +1529,8 @@
     "source_url": "https://nichimin.or.jp/event/26032302/",
     "date": "2026-05-05",
     "venue": "弘前市民会館 大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "2026桜花グランプリ争奪「第41回 津軽五大民謡全国大会」 @ 弘前市民会館 大ホール",
     "hint": "青森県のほうから、唄の気配"
    }
@@ -1566,8 +1566,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1581,8 +1581,8 @@
     "source_url": "https://nichimin.or.jp/event/26031804/",
     "date": "",
     "venue": "多賀城市民会館（宮城県多賀城市）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "「NHK東北民謡コンクール」出場者募集のご案内 @ 多賀城市民会館（宮城県多賀城市）",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1592,8 +1592,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.65,
-     35.86
+     139.7915124,
+     35.8912859
     ]
    },
    "properties": {
@@ -1607,8 +1607,8 @@
     "source_url": "https://nichimin.or.jp/event/26031801/",
     "date": "2026-05-10",
     "venue": "越谷市北部市民会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第9回 越谷伝承民謡民舞大会 @ 越谷市北部市民会館",
     "hint": "埼玉県のほうから、唄の気配"
    }
@@ -1618,8 +1618,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.65,
-     35.86
+     139.7241054,
+     35.8078228
     ]
    },
    "properties": {
@@ -1633,8 +1633,8 @@
     "source_url": "https://nichimin.or.jp/event/26031803/",
     "date": "2026-05-09",
     "venue": "川口市立青木会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第69回 大久保連合会門人民謡民舞発表会 @ 川口市立青木会館",
     "hint": "埼玉県のほうから、唄の気配"
    }
@@ -1660,7 +1660,7 @@
     "date": "2026-05-09",
     "venue": "ザ・ヒロサワ・シティ会館 大ホール",
     "coord_accuracy": "pref",
-    "radius_m": 300,
+    "radius_m": 30000,
     "note": "靖秋会50周年記念 民謡民舞と和楽器の祭典 @ ザ・ヒロサワ・シティ会館 大ホール",
     "hint": "茨城県のほうから、唄の気配"
    }
@@ -1670,8 +1670,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1685,8 +1685,8 @@
     "source_url": "https://nichimin.or.jp/event/26031602/",
     "date": "2026-05-02",
     "venue": "福岡市立早良市民センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第27回 正調博多節日本一大会・第26回 博多節日本一大会 @ 福岡市立早良市民センター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1696,8 +1696,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1711,8 +1711,8 @@
     "source_url": "https://nichimin.or.jp/event/26040401/",
     "date": "2026-04-04",
     "venue": "松山市民会館　中ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第22回 伊予節全国大会(松山春まつり) @ 松山市民会館　中ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1722,8 +1722,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1737,8 +1737,8 @@
     "source_url": "https://nichimin.or.jp/event/24038201/",
     "date": "2026-03-28",
     "venue": "旧吉田家住宅主屋ドマ(国指定重要文化財)　千葉県柏市花野井974-1",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線名人 五錦竜二「桜よろこぶ三味の音」 @ 旧吉田家住宅主屋ドマ(国指定重要文化財)　千葉県柏市花野井974-1",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1748,8 +1748,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1763,8 +1763,8 @@
     "source_url": "https://nichimin.or.jp/event/25121203/",
     "date": "2026-03-14",
     "venue": "日田市民文化会館「パトリア日田」",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第5回 九州民謡王座決定戦／コツコツ節全国大会 @ 日田市民文化会館「パトリア日田」",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1774,8 +1774,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1789,8 +1789,8 @@
     "source_url": "https://nichimin.or.jp/event/25121201/",
     "date": "2026-02-11",
     "venue": "日本民謡会館ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和7年度 在京秋田民謡大会 @ 日本民謡会館ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1800,8 +1800,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1815,8 +1815,8 @@
     "source_url": "https://nichimin.or.jp/event/251212/",
     "date": "2026-02-08",
     "venue": "八代市鏡文化センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第17回八代おざや節全国大会 @ 八代市鏡文化センター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1826,8 +1826,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1841,8 +1841,8 @@
     "source_url": "https://nichimin.or.jp/event/25110703/",
     "date": "2026-02-08",
     "venue": "ひたちなか市文化会館　大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第47回 磯節全国大会 @ ひたちなか市文化会館　大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1852,8 +1852,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1867,8 +1867,8 @@
     "source_url": "https://nichimin.or.jp/event/25110702/",
     "date": "2026-01-17",
     "venue": "河北町総合交流センターサハトべに花",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第47回 NHK東北民謡コンクール山形県大会 @ 河北町総合交流センターサハトべに花",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1878,8 +1878,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1893,8 +1893,8 @@
     "source_url": "https://nichimin.or.jp/event/251107/",
     "date": "2025-12-15",
     "venue": "横浜市旭区民センター サンハートホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "民謡歌手 木津かおりリサイタル Vol.3「花音里の会」 @ 横浜市旭区民センター サンハートホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1904,8 +1904,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1919,8 +1919,8 @@
     "source_url": "https://nichimin.or.jp/event/25101001/",
     "date": "2025-11-02",
     "venue": "江戸川区総合文化センター 小ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "福本えみデビュー30周年記念コンサート @ 江戸川区総合文化センター 小ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1930,8 +1930,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1945,8 +1945,8 @@
     "source_url": "https://nichimin.or.jp/event/25082013/",
     "date": "2025-11-28",
     "venue": "アミュゼ柏",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線名人 五錦竜二 風の音魂 @ アミュゼ柏",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1956,8 +1956,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1971,8 +1971,8 @@
     "source_url": "https://nichimin.or.jp/event/25082005/",
     "date": "2025-10-26",
     "venue": "東金文化会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和7年度千葉県民謡民舞祭 @ 東金文化会館",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -1982,8 +1982,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -1997,8 +1997,8 @@
     "source_url": "https://nichimin.or.jp/event/250820/",
     "date": "2025-08-23",
     "venue": "すみだ生涯学習センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "NIPPON DO AMBITIOUS 其ノ三 高橋律圭×矢吹和之 @ すみだ生涯学習センター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2008,8 +2008,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2023,8 +2023,8 @@
     "source_url": "https://nichimin.or.jp/event/25062602/",
     "date": "2025-09-19",
     "venue": "江差町文化会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第61回江差追分全国大会・第27回江差追分熟年・少年全国大会 @ 江差町文化会館",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2034,8 +2034,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2049,8 +2049,8 @@
     "source_url": "https://nichimin.or.jp/event/25062601/",
     "date": "2025-07-13",
     "venue": "金杉区民館下谷分館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和7年度 民謡みどり連合大会 @ 金杉区民館下谷分館",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2060,8 +2060,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2075,8 +2075,8 @@
     "source_url": "https://nichimin.or.jp/event/060605/",
     "date": "2025-09-13",
     "venue": "由利本荘市文化交流会館ガダーレ",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "本荘追分全国大会 @ 由利本荘市文化交流会館ガダーレ",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2086,8 +2086,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2101,8 +2101,8 @@
     "source_url": "https://nichimin.or.jp/event/25060604/",
     "date": "2025-09-13",
     "venue": "大石田町町民交流センター「虹のプラザ」なないろホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "最上川舟唄全国大会 @ 大石田町町民交流センター「虹のプラザ」なないろホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2112,8 +2112,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2127,8 +2127,8 @@
     "source_url": "https://nichimin.or.jp/event/25060603/",
     "date": "2025-09-06",
     "venue": "太田文化プラザ",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第27回民謡「秋田おはら節」全国大会 @ 太田文化プラザ",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2138,8 +2138,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2153,8 +2153,8 @@
     "source_url": "https://nichimin.or.jp/event/25060602/",
     "date": "2025-08-24",
     "venue": "帯広市民文化ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第39回十勝馬唄全国大会 @ 帯広市民文化ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2164,8 +2164,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2179,8 +2179,8 @@
     "source_url": "https://nichimin.or.jp/event/25060601/",
     "date": "2025-07-26",
     "venue": "サンケイホールブリーゼ",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第60回産經民謡大賞 @ サンケイホールブリーゼ",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2190,8 +2190,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2205,8 +2205,8 @@
     "source_url": "https://nichimin.or.jp/event/25071/",
     "date": "2025-07-13",
     "venue": "三笠市民会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第33回北海盆唄全国大会 @ 三笠市民会館",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2216,8 +2216,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2231,8 +2231,8 @@
     "source_url": "https://nichimin.or.jp/event/25050203/",
     "date": "2025-06-01",
     "venue": "銀座ブロッサムホール（東京都中央区銀座2-15-6）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第68回民踊大会～第１回盆踊りコンクール～ @ 銀座ブロッサムホール（東京都中央区銀座2-15-6）",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2242,8 +2242,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2257,8 +2257,8 @@
     "source_url": "https://nichimin.or.jp/event/25050202/",
     "date": "2025-06-01",
     "venue": "津山文化センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "舞踊集団宮坂流　55周年記念公園 @ 津山文化センター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2268,8 +2268,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2283,8 +2283,8 @@
     "source_url": "https://nichimin.or.jp/event/250418/",
     "date": "2025-06-07",
     "venue": "国分寺市立いずみホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線・民謡コンサート 「雲海の虹」 @ 国分寺市立いずみホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2294,8 +2294,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2309,8 +2309,8 @@
     "source_url": "https://nichimin.or.jp/event/0429/",
     "date": "2025-04-20",
     "venue": "塩竈市民交流センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "民謡州水会第64回大元州水師13回忌追悼発表会 @ 塩竈市民交流センター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2320,8 +2320,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2335,8 +2335,8 @@
     "source_url": "https://nichimin.or.jp/event/250306/",
     "date": "2025-03-30",
     "venue": "城⼭公園、御殿町センター、太池邸（世界⺠族楽器ワークショップ）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第2回 新見民謡フェス @ 城⼭公園、御殿町センター、太池邸（世界⺠族楽器ワークショップ）",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2346,8 +2346,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2361,8 +2361,8 @@
     "source_url": "https://nichimin.or.jp/event/0115/",
     "date": "2025-02-07",
     "venue": "ザ・ヒロサワ・シティ会館 大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第46回 磯節全国大会 @ ザ・ヒロサワ・シティ会館 大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2372,8 +2372,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2387,8 +2387,8 @@
     "source_url": "https://nichimin.or.jp/event/241106/",
     "date": "2024-11-17",
     "venue": "男鹿市民文化会館（男鹿市船川港船川字海岸通り2号14－5）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第37回 秋田船方節全国大会 @ 男鹿市民文化会館（男鹿市船川港船川字海岸通り2号14－5）",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2398,8 +2398,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2413,8 +2413,8 @@
     "source_url": "https://nichimin.or.jp/event/091307/",
     "date": "2024-11-10",
     "venue": "涌谷町勤労福祉センター(宮城県遠田郡涌谷町字立町4-1)",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第40回　秋の山唄全国大会 @ 涌谷町勤労福祉センター(宮城県遠田郡涌谷町字立町4-1)",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2424,8 +2424,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2439,8 +2439,8 @@
     "source_url": "https://nichimin.or.jp/event/24032202/",
     "date": "2024-11-08",
     "venue": "アミュゼ柏",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線名人五錦竜二「音なき音色」 @ アミュゼ柏",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2450,8 +2450,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2465,8 +2465,8 @@
     "source_url": "https://nichimin.or.jp/event/091305/",
     "date": "2024-11-04",
     "venue": "佐賀市文化会館　大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線髙橋流　浩寿会　創立20年記念公演 @ 佐賀市文化会館　大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2476,8 +2476,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2491,8 +2491,8 @@
     "source_url": "https://nichimin.or.jp/event/24091304/",
     "date": "2024-10-19",
     "venue": "東金文化会館　小ホール（無料大駐車場完備）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和6年度千葉・県民文化祭　令和6年度千葉県民謡民舞祭 @ 東金文化会館　小ホール（無料大駐車場完備）",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2502,8 +2502,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2517,8 +2517,8 @@
     "source_url": "https://nichimin.or.jp/event/24091303/",
     "date": "2024-10-19",
     "venue": "鮭川村農村交流センター　ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第3回　羽根沢節全国大会 @ 鮭川村農村交流センター　ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2528,8 +2528,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2543,8 +2543,8 @@
     "source_url": "https://nichimin.or.jp/event/24091302/",
     "date": "2024-10-18",
     "venue": "ハーモニーホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "舞踊集団宮坂流公演～歌舞音曲～in浦安 @ ハーモニーホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2554,8 +2554,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2569,8 +2569,8 @@
     "source_url": "https://nichimin.or.jp/event/24070731/",
     "date": "2024-09-29",
     "venue": "石川県立音楽堂",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "北川会2024舞い踊る公演「晴勝・晴由55年のあゆみ」 @ 石川県立音楽堂",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2580,8 +2580,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2595,8 +2595,8 @@
     "source_url": "https://nichimin.or.jp/event/24070512/",
     "date": "2024-09-29",
     "venue": "岩泉町民会館　大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第36回 南部牛追唄全国大会 @ 岩泉町民会館　大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2606,8 +2606,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2621,8 +2621,8 @@
     "source_url": "https://nichimin.or.jp/event/24070511/",
     "date": "2024-09-29",
     "venue": "佐野市葛生あくとプラザ",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第1回 越名舟唄全国大会 @ 佐野市葛生あくとプラザ",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2632,8 +2632,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2647,8 +2647,8 @@
     "source_url": "https://nichimin.or.jp/event/24070510/",
     "date": "2024-09-29",
     "venue": "児島市民交流センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第36回 下津井節全国大会 @ 児島市民交流センター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2658,8 +2658,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2673,8 +2673,8 @@
     "source_url": "https://nichimin.or.jp/event/070509/",
     "date": "2024-09-21",
     "venue": "富山県民会館ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "2024 越中おわら節全国大会 @ 富山県民会館ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2684,8 +2684,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2699,8 +2699,8 @@
     "source_url": "https://nichimin.or.jp/event/24070501/",
     "date": "2024-09-22",
     "venue": "旧吉田家住宅主屋ドマ（国重要文化財）",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "津軽三味線名人 五錦竜二～古民家で聴く津軽三味線コンサート～ @ 旧吉田家住宅主屋ドマ（国重要文化財）",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2710,8 +2710,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2725,8 +2725,8 @@
     "source_url": "https://nichimin.or.jp/event/2024070502/",
     "date": "2024-09-20",
     "venue": "江差町文化会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第60回江差追分全国大会・第26回江差追分熟年・少年全国大会 @ 江差町文化会館",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2736,8 +2736,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2751,8 +2751,8 @@
     "source_url": "https://nichimin.or.jp/event/24070503/",
     "date": "2024-09-14",
     "venue": "大分市佐賀関市民センター集会室",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第6回　関の鯛つり唄全国一大会 @ 大分市佐賀関市民センター集会室",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2762,8 +2762,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2777,8 +2777,8 @@
     "source_url": "https://nichimin.or.jp/event/24070504/",
     "date": "2024-09-08",
     "venue": "鹿島台鎌田記念ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "祝！第20回 宮城菱取り唄全国大会 @ 鹿島台鎌田記念ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2788,8 +2788,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2803,8 +2803,8 @@
     "source_url": "https://nichimin.or.jp/event/24061403/",
     "date": "2024-09-07",
     "venue": "大田文化プラザ",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第26回　民謡「秋田おはら節」全国大会 @ 大田文化プラザ",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2814,8 +2814,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2829,8 +2829,8 @@
     "source_url": "https://nichimin.or.jp/event/24070505/",
     "date": "2024-08-25",
     "venue": "オーバード・ホール　大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第49回 北日本民謡舞踊 富山県大会 @ オーバード・ホール　大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2840,8 +2840,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2855,8 +2855,8 @@
     "source_url": "https://nichimin.or.jp/event/24061402/",
     "date": "2024-08-24",
     "venue": "品川区立総合区民会館 きゅりあん",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "民謡民舞 秀水会 65周年発表会 @ 品川区立総合区民会館 きゅりあん",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2866,8 +2866,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2881,8 +2881,8 @@
     "source_url": "https://nichimin.or.jp/event/24070507/",
     "date": "2024-08-02",
     "venue": "美喜仁桐生文化会館　小ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第35回　全日本八木節競演大会 @ 美喜仁桐生文化会館　小ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2892,8 +2892,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2907,8 +2907,8 @@
     "source_url": "https://nichimin.or.jp/event/240524/",
     "date": "2024-07-14",
     "venue": "三笠市民会館",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第32回北海盆唄全国大会 @ 三笠市民会館",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2918,8 +2918,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2933,8 +2933,8 @@
     "source_url": "https://nichimin.or.jp/event/24051004/",
     "date": "2024-07-06",
     "venue": "鎌田記念ホール【 宮城県大崎市鹿島台木間塚字福芦335番地1】",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第6回ふるさと宮城民謡フェスティバル @ 鎌田記念ホール【 宮城県大崎市鹿島台木間塚字福芦335番地1】",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2944,8 +2944,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2959,8 +2959,8 @@
     "source_url": "https://nichimin.or.jp/event/24051003/",
     "date": "2024-06-08",
     "venue": "日向市文化交流センター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第38回 日向木挽唄全国大会 @ 日向市文化交流センター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2970,8 +2970,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -2985,8 +2985,8 @@
     "source_url": "https://nichimin.or.jp/event/24051002/",
     "date": "2024-06-02",
     "venue": "宮崎市民プラザ　オルブライトホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第38回日民 宮崎はまゆう会　民謡民舞の祭典　 ー日本民謡民舞と台湾民謡笛舞団との国際交流公演ー @ 宮崎市民プラザ　オルブライトホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -2996,8 +2996,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -3011,8 +3011,8 @@
     "source_url": "https://nichimin.or.jp/event/24032201/",
     "date": "2024-06-02",
     "venue": "栗原文化会館大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "東北民謡の祭典 IN 栗原 @ 栗原文化会館大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -3022,8 +3022,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -3037,8 +3037,8 @@
     "source_url": "https://nichimin.or.jp/event/240510/",
     "date": "2024-05-26",
     "venue": "合志市文化会館「ヴィーブルホール」",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "瑛乃美子記念公演　未来への歩み @ 合志市文化会館「ヴィーブルホール」",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -3048,8 +3048,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -3063,8 +3063,8 @@
     "source_url": "https://nichimin.or.jp/event/2310163/",
     "date": "2024-02-03",
     "venue": "トヨペットスマイルホール大洗",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第45回 磯節全国大会 @ トヨペットスマイルホール大洗",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -3074,8 +3074,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -3089,8 +3089,8 @@
     "source_url": "https://nichimin.or.jp/event/2311082/",
     "date": "2023-12-10",
     "venue": "日本民謡会館ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和5年度　在京秋田民謡大会 @ 日本民謡会館ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -3100,8 +3100,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -3115,8 +3115,8 @@
     "source_url": "https://nichimin.or.jp/event/231108/",
     "date": "2023-12-02",
     "venue": "北茨城市民ふれあいセンター",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "令和5年磯原節大会 @ 北茨城市民ふれあいセンター",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -3126,8 +3126,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -3141,8 +3141,8 @@
     "source_url": "https://nichimin.or.jp/event/2310162/",
     "date": "2024-02-25",
     "venue": "クラフトシビックホール土浦 大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "筑波大学津軽三味線倶楽部 第26回『無絃塾』卒業公演 @ クラフトシビックホール土浦 大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
@@ -3152,8 +3152,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     139.69,
-     35.68
+     139.7301982,
+     35.6092008
     ]
    },
    "properties": {
@@ -3167,8 +3167,8 @@
     "source_url": "https://nichimin.or.jp/event/20211013/",
     "date": "2021-10-30",
     "venue": "品川区立総合区民会館きゅりあん8F大ホール",
-    "coord_accuracy": "pref",
-    "radius_m": 300,
+    "coord_accuracy": "city",
+    "radius_m": 1000,
     "note": "第35回青森県民謡民舞全国大会 @ 品川区立総合区民会館きゅりあん8F大ホール",
     "hint": "東京都のほうから、唄の気配"
    }
