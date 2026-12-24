@@ -5,7 +5,9 @@
   "date": "放送日時：総合テレビ 2026年12月28日（月）15:10〜15:54",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/26102906/",
@@ -13,7 +15,13 @@
   "date": "2026年11月22日（日）10:00〜17:00",
   "venue": "奈良県天理市民会館（やまのべホール）",
   "address": "〒632-0016　奈良県天理市河原城町739（JR・近鉄　天理駅より　徒歩5分）",
-  "pref": "奈良県"
+  "pref": "奈良県",
+  "spot": {
+   "lat": 34.68,
+   "lng": 135.83,
+   "geocode": "奈良県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26102905/",
@@ -21,7 +29,13 @@
   "date": "2026年11月21日（土）10:30〜16:30",
   "venue": "まほろばホール（宮城県大和町ふれあい文化創造センター）",
   "address": "〒981-3626　宮城県黒川郡大和町吉岡南2丁目4-14（仙台駅より車で1時間/高速バスで約40分）",
-  "pref": "宮城県"
+  "pref": "宮城県",
+  "spot": {
+   "lat": 38.27,
+   "lng": 140.87,
+   "geocode": "宮城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26102904/",
@@ -29,7 +43,13 @@
   "date": "2026年11月21日（土）10:00〜17:00",
   "venue": "丸森町　大内まちづくりセンター",
   "address": "〒981-2501　宮城県伊具郡丸森町大内字横手82-1",
-  "pref": "宮城県"
+  "pref": "宮城県",
+  "spot": {
+   "lat": 38.27,
+   "lng": 140.87,
+   "geocode": "宮城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26102903/",
@@ -37,7 +57,13 @@
   "date": "2026年11月15日（日）9:00〜17:20",
   "venue": "男鹿市民文化会館",
   "address": "〒010-0511　秋田県男鹿市船川港船川字海岸通り2号14-5（男鹿駅より　徒歩15分）",
-  "pref": "秋田県"
+  "pref": "秋田県",
+  "spot": {
+   "lat": 39.72,
+   "lng": 140.1,
+   "geocode": "秋田県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26102902/",
@@ -45,7 +71,13 @@
   "date": "2026年11月15日（日）9:15〜16:15",
   "venue": "相馬市民会館　大ホール",
   "address": "〒976-0042　福島県相馬市中村字北町51-1（JR相馬駅より　徒歩15分）",
-  "pref": "福島県"
+  "pref": "福島県",
+  "spot": {
+   "lat": 37.75,
+   "lng": 140.47,
+   "geocode": "福島県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26102901/",
@@ -53,7 +85,13 @@
   "date": "2026年11月15日（日）11:00〜16:00",
   "venue": "柴田町槻木生涯学習センター",
   "address": "〒989-1752　宮城県柴田郡柴田町槻木下町3丁目1-60（JR東北本線　槻木駅下車　徒歩にて約7分）",
-  "pref": "宮城県"
+  "pref": "宮城県",
+  "spot": {
+   "lat": 38.27,
+   "lng": 140.87,
+   "geocode": "宮城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26091101/",
@@ -61,7 +99,13 @@
   "date": "2026年11月8日（日）9:00〜17:00",
   "venue": "尾鷲市民文化会館（せぎやまホール）",
   "address": "〒519-3613　三重県尾鷲市瀬木山町7-1（JR尾鷲駅よりタクシーにて約5分）",
-  "pref": "三重県"
+  "pref": "三重県",
+  "spot": {
+   "lat": 34.73,
+   "lng": 136.51,
+   "geocode": "三重県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26090303/",
@@ -69,7 +113,13 @@
   "date": "2026年11月8日（日）9:00〜19:00",
   "venue": "涌谷町　涌谷公民館",
   "address": "〒987-0147　宮城県遠田郡涌谷町下道69-1（JR涌谷駅より徒歩11分、東北自動車道古川ICより車35分）",
-  "pref": "宮城県"
+  "pref": "宮城県",
+  "spot": {
+   "lat": 38.27,
+   "lng": 140.87,
+   "geocode": "宮城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26090304/",
@@ -77,7 +127,13 @@
   "date": "2026年11月8日（日）11:00〜16:00",
   "venue": "小平市民文化会館　ルネこだいら　中ホール",
   "address": "〒187-0041　東京都小平市美園町1丁目8-5（西部新宿線「小平駅」南口徒歩3分）",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26090302/",
@@ -85,7 +141,13 @@
   "date": "2026年11月6日（金）13:00〜15:00",
   "venue": "アミュゼ柏　クリスタルホール",
   "address": "〒277-0005　千葉県柏市柏6-2-22（JR常磐線「柏駅」東口より徒歩7分）",
-  "pref": "千葉県"
+  "pref": "千葉県",
+  "spot": {
+   "lat": 35.61,
+   "lng": 140.11,
+   "geocode": "千葉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26090301/",
@@ -93,7 +155,13 @@
   "date": "2026年11月1日（日）10:00〜17:00",
   "venue": "埼玉県川口市立青木会館",
   "address": "〒332-0031　埼玉県川口市青木3-3-1（川口駅東口よりバスオートレース行青木会館前下車徒歩5分）",
-  "pref": "埼玉県"
+  "pref": "埼玉県",
+  "spot": {
+   "lat": 35.86,
+   "lng": 139.65,
+   "geocode": "埼玉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26083001/",
@@ -101,7 +169,13 @@
   "date": "2026年10月3日（土）9:00〜18:00",
   "venue": "大石田町町民交流センター「虹のプラザ」なないろホール",
   "address": "〒999‐4112　山形県北村山郡大石田町緑町28（JR大石田駅より徒歩5分）",
-  "pref": "山形県"
+  "pref": "山形県",
+  "spot": {
+   "lat": 38.25,
+   "lng": 140.33,
+   "geocode": "山形県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080713/",
@@ -109,7 +183,13 @@
   "date": "2026年10月25日（日）13:00〜16:00",
   "venue": "東祖谷歴史民俗資料館 2階 伝習ホール",
   "address": "〒778-0204　徳島県三好市東祖谷京上14-3",
-  "pref": "徳島県"
+  "pref": "徳島県",
+  "spot": {
+   "lat": 34.07,
+   "lng": 134.56,
+   "geocode": "徳島県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080712/",
@@ -117,7 +197,13 @@
   "date": "2026年10月25日（日）14:00〜20:00",
   "venue": "隅田公園そよ風ひろば",
   "address": "〒131-0033　東京都墨田区向島1-3",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080711/",
@@ -125,7 +211,13 @@
   "date": "2026年10月18日（日）9:30〜16:30",
   "venue": "東金文化会館 小ホール",
   "address": "〒283-0801　千葉県東金市八坂台1-2107-3",
-  "pref": "千葉県"
+  "pref": "千葉県",
+  "spot": {
+   "lat": 35.61,
+   "lng": 140.11,
+   "geocode": "千葉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080710/",
@@ -133,7 +225,13 @@
   "date": "2026年10月11日（日）8:30〜18:00",
   "venue": "美郷町北体育館、美郷町北ふれあい館",
   "address": "〒019-1541　秋田県仙北郡美郷町土崎上野乙205-1",
-  "pref": "秋田県"
+  "pref": "秋田県",
+  "spot": {
+   "lat": 39.72,
+   "lng": 140.1,
+   "geocode": "秋田県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080709/",
@@ -141,7 +239,13 @@
   "date": "2026年10月4日（日）15:00〜18:00",
   "venue": "アマノ芸術創造センター名古屋　ホール",
   "address": "〒461-0004　名古屋市東区葵1-3-27",
-  "pref": ""
+  "pref": "愛知県",
+  "spot": {
+   "lat": 35.1709,
+   "lng": 136.8815,
+   "geocode": "名古屋市（venue記載・手動）",
+   "accuracy": "city"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080708/",
@@ -149,7 +253,13 @@
   "date": "2026年10月4日（日）9:00〜16:00",
   "venue": "広域五城目体育館",
   "address": "〒018-1723 秋田県南秋田郡五城目町上樋口堂社75",
-  "pref": "秋田県"
+  "pref": "秋田県",
+  "spot": {
+   "lat": 39.72,
+   "lng": 140.1,
+   "geocode": "秋田県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080707/",
@@ -157,7 +267,13 @@
   "date": "2026年9月27日（日）9:30〜15:00",
   "venue": "児島市民交流センター　ジーンズホール",
   "address": "〒711-0913　岡山県倉敷市児島味野2-2-38",
-  "pref": "岡山県"
+  "pref": "岡山県",
+  "spot": {
+   "lat": 34.66,
+   "lng": 133.93,
+   "geocode": "岡山県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080706/",
@@ -165,7 +281,13 @@
   "date": "2026年9月26日（土）13:00〜17:00",
   "venue": "富山県民会館ホール",
   "address": "〒930-0006 富山県富山市新総曲輪4-18",
-  "pref": "富山県"
+  "pref": "富山県",
+  "spot": {
+   "lat": 36.7,
+   "lng": 137.21,
+   "geocode": "富山県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080705/",
@@ -173,7 +295,13 @@
   "date": "2026年9月23日（水）8:00〜17:00",
   "venue": "西和賀町文化創造館 銀河ホール",
   "address": "〒029-5511　岩手県和賀郡西和賀町上野々39-195-2",
-  "pref": "岩手県"
+  "pref": "岩手県",
+  "spot": {
+   "lat": 39.7,
+   "lng": 141.15,
+   "geocode": "岩手県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080704/",
@@ -181,7 +309,13 @@
   "date": "2026年9月27日（日）8:00〜16:00",
   "venue": "岩泉町民会館　大ホール",
   "address": "〒027-0501　岩手県下閉伊郡岩泉町岩泉字松橋21-1",
-  "pref": "岩手県"
+  "pref": "岩手県",
+  "spot": {
+   "lat": 39.7,
+   "lng": 141.15,
+   "geocode": "岩手県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080703/",
@@ -189,7 +323,13 @@
   "date": "2026年9月18日（金）〜9月20日（日）8:30〜",
   "venue": "江差町文化会館　大ホール",
   "address": "〒043-0052　北海道檜山郡江差町字茂尻町71",
-  "pref": "北海道"
+  "pref": "北海道",
+  "spot": {
+   "lat": 43.06,
+   "lng": 141.35,
+   "geocode": "北海道重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080702/",
@@ -197,7 +337,13 @@
   "date": "2026年9月12日（日）13:30〜14:30",
   "venue": "旧吉田家住宅主屋ドマ",
   "address": "〒277-0812　千葉県柏市花野井974-1",
-  "pref": "千葉県"
+  "pref": "千葉県",
+  "spot": {
+   "lat": 35.61,
+   "lng": 140.11,
+   "geocode": "千葉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26080701/",
@@ -205,7 +351,13 @@
   "date": "2026年9月12日（日）9:30〜15:00",
   "venue": "大分市佐賀関市民センター",
   "address": "〒879-2201　大分県大分市佐賀関1407-27",
-  "pref": "大分県"
+  "pref": "大分県",
+  "spot": {
+   "lat": 33.24,
+   "lng": 131.61,
+   "geocode": "大分県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26072101/",
@@ -213,7 +365,13 @@
   "date": "2026年8月23日(日)",
   "venue": "ザ・ヒロサワ・シティ会館 小ホール",
   "address": "茨城県水戸市千波町東久保697(JR水戸駅 徒歩20分)",
-  "pref": "茨城県"
+  "pref": "茨城県",
+  "spot": {
+   "lat": 36.34,
+   "lng": 140.45,
+   "geocode": "茨城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26070101/",
@@ -221,7 +379,13 @@
   "date": "2026年7月11日(土)、7月3日(金)～29日(金)の最終金曜日、計6日間",
   "venue": "立川児童館／向島4丁目南町会会館ほか",
   "address": "立川児童館　東京都墨田区立川1‐5‐2(都営新宿線／都営大江戸線 森下駅 徒歩5分)",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061710/",
@@ -229,7 +393,13 @@
   "date": "2026年9月27日（日）11:00〜17:00",
   "venue": "津山文化センター",
   "address": "〒708-0022　岡山県津山市山下68",
-  "pref": "岡山県"
+  "pref": "岡山県",
+  "spot": {
+   "lat": 34.66,
+   "lng": 133.93,
+   "geocode": "岡山県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061709/",
@@ -237,7 +407,13 @@
   "date": "2026年9月27日（日）9:30〜16:00",
   "venue": "多久市中央公民館",
   "address": "〒846-0002 佐賀県多久市北多久町小侍7-1",
-  "pref": "佐賀県"
+  "pref": "佐賀県",
+  "spot": {
+   "lat": 33.25,
+   "lng": 130.3,
+   "geocode": "佐賀県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061708/",
@@ -245,7 +421,13 @@
   "date": "2026年9月26日（土）8:30〜17:30",
   "venue": "仙北市民会館",
   "address": "〒014-1201　秋田県仙北市田沢湖生保内字武蔵野105-1",
-  "pref": "秋田県"
+  "pref": "秋田県",
+  "spot": {
+   "lat": 39.72,
+   "lng": 140.1,
+   "geocode": "秋田県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061707/",
@@ -253,7 +435,13 @@
   "date": "2026年9月12日（土）8:30〜17:40",
   "venue": "椎葉村開発センター",
   "address": "〒883-1601　宮崎県東臼杵郡椎葉村下福良1762-1",
-  "pref": "宮崎県"
+  "pref": "宮崎県",
+  "spot": {
+   "lat": 31.91,
+   "lng": 131.42,
+   "geocode": "宮崎県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061706/",
@@ -261,7 +449,13 @@
   "date": "2026年9月6日（日）開場13:00　開演13:30",
   "venue": "富山県教育文化会館",
   "address": "〒930-0096　富山県富山市舟橋北町7-1",
-  "pref": "富山県"
+  "pref": "富山県",
+  "spot": {
+   "lat": 36.7,
+   "lng": 137.21,
+   "geocode": "富山県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061705/",
@@ -269,7 +463,13 @@
   "date": "2026年9月5日(土)10:30～13:00・15:30〜18:00",
   "venue": "牛久市中央生涯学習センター 大ホール",
   "address": "〒300-1211　茨城県牛久市柏田町1606-1",
-  "pref": "茨城県"
+  "pref": "茨城県",
+  "spot": {
+   "lat": 36.34,
+   "lng": 140.45,
+   "geocode": "茨城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061704/",
@@ -277,7 +477,13 @@
   "date": "2026年9月5日(土)9:00～18:00",
   "venue": "太田文化プラザ",
   "address": "〒019-1692 秋田県大仙市太田町太田字新田田尻3-4",
-  "pref": "秋田県"
+  "pref": "秋田県",
+  "spot": {
+   "lat": 39.72,
+   "lng": 140.1,
+   "geocode": "秋田県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061703/",
@@ -285,7 +491,13 @@
   "date": "2026年8月23日（日）9:20〜17:00",
   "venue": "帯広市民文化ホール 小ホール",
   "address": "〒080-0015 北海道帯広市西五条南11-48",
-  "pref": "北海道"
+  "pref": "北海道",
+  "spot": {
+   "lat": 43.06,
+   "lng": 141.35,
+   "geocode": "北海道重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061702/",
@@ -293,7 +505,13 @@
   "date": "2026年８月23日(日)1:00～16:00",
   "venue": "石川県立音楽堂邦楽ホール",
   "address": "〒920-0856　石川県金沢市昭和町20-1",
-  "pref": "石川県"
+  "pref": "石川県",
+  "spot": {
+   "lat": 36.59,
+   "lng": 136.63,
+   "geocode": "石川県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26061701/",
@@ -301,7 +519,13 @@
   "date": "2026年7月25日（土）11:30〜20:30",
   "venue": "サンケイホール・ブリーゼ",
   "address": "〒530-0001　大阪府大阪市北区梅田2-4-9 ブリーゼタワー7階",
-  "pref": "大阪府"
+  "pref": "大阪府",
+  "spot": {
+   "lat": 34.69,
+   "lng": 135.5,
+   "geocode": "大阪府重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26060401/",
@@ -309,7 +533,13 @@
   "date": "2026年7月12日(日)10:00～16:00",
   "venue": "三笠市文化会館",
   "address": "〒068-2153　北海道三笠市幸町13",
-  "pref": "北海道"
+  "pref": "北海道",
+  "spot": {
+   "lat": 43.06,
+   "lng": 141.35,
+   "geocode": "北海道重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051502/",
@@ -317,7 +547,13 @@
   "date": "2026年7月12日(日)9:30～17:00",
   "venue": "宮城県登米市中津山公民館 多目的ホール",
   "address": "〒987-0321　宮城県登米市米山町中津山字清水11-54（JR古川駅 車で40分）",
-  "pref": "宮城県"
+  "pref": "宮城県",
+  "spot": {
+   "lat": 38.27,
+   "lng": 140.87,
+   "geocode": "宮城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051501/",
@@ -325,7 +561,13 @@
   "date": "2026年7月5日(日)10:00～17:00(予定)",
   "venue": "山形テルサ３階 アプローズ",
   "address": "〒990-0828　山形県山形市双葉町1-2-3（JR山形駅 西口から徒歩3分）",
-  "pref": "山形県"
+  "pref": "山形県",
+  "spot": {
+   "lat": 38.25,
+   "lng": 140.33,
+   "geocode": "山形県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051303/",
@@ -333,7 +575,13 @@
   "date": "2026年6月28日(日)12:00～16:00",
   "venue": "富山県高岡文化ホール",
   "address": "〒933-0055　富山県高岡市中川園町13-1（JR氷見線 越中中川駅 徒歩3分）",
-  "pref": "富山県"
+  "pref": "富山県",
+  "spot": {
+   "lat": 36.7,
+   "lng": 137.21,
+   "geocode": "富山県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051304/",
@@ -341,7 +589,13 @@
   "date": "2026年6月21日(日)10:00～17:30",
   "venue": "日本民謡会館",
   "address": "〒140-0004　東京都品川区南品川6-8-20（JR大井町駅 徒歩7分）",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051302/",
@@ -349,7 +603,13 @@
   "date": "2026年6月21日(日)10:00～17:00",
   "venue": "甲賀市あいの土山文化ホール",
   "address": "〒528-0211　滋賀県甲賀市土山町北土山2222-2（JR草津線 貴生川駅から甲賀市コミュ二ティバス 市役所土山支所 徒歩7分）",
-  "pref": "滋賀県"
+  "pref": "滋賀県",
+  "spot": {
+   "lat": 35.0,
+   "lng": 135.87,
+   "geocode": "滋賀県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051301/",
@@ -357,7 +617,13 @@
   "date": "2026年6月14日(日)12:30～16:00",
   "venue": "宮崎市民プラザ オルブライトホール",
   "address": "〒880-0001　宮崎県宮崎市橘通西1-1-2（JR宮崎駅 南宮崎駅中間点 宮崎交通バス橘通1丁目 徒歩5分）",
-  "pref": "宮崎県"
+  "pref": "宮崎県",
+  "spot": {
+   "lat": 31.91,
+   "lng": 131.42,
+   "geocode": "宮崎県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26052601/",
@@ -365,7 +631,13 @@
   "date": "2026年6月7日(日)10:00～17:30",
   "venue": "八女市黒木開発センター",
   "address": "〒834-1216　福岡県八女市黒木町桑原212（堀川バス「黒木」下車 徒歩450ｍ）",
-  "pref": "福岡県"
+  "pref": "福岡県",
+  "spot": {
+   "lat": 33.61,
+   "lng": 130.42,
+   "geocode": "福岡県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26052201/",
@@ -373,7 +645,13 @@
   "date": "2026年6月7日(日)9:00～17:00",
   "venue": "大仙市大曲市民会館 大ホール",
   "address": "〒014-0063　秋田県大仙市大曲日の出町2-6-50（JR大曲駅 車で5分）",
-  "pref": "秋田県"
+  "pref": "秋田県",
+  "spot": {
+   "lat": 39.72,
+   "lng": 140.1,
+   "geocode": "秋田県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051104/",
@@ -381,7 +659,13 @@
   "date": "2026年6月7日(日)10:00～18:00",
   "venue": "大阪市立鶴見区民ホール",
   "address": "〒538-0052　大阪府大阪市鶴見区横堤5-3-15（大阪メトロ長堀鶴見緑地線4番出口直結）",
-  "pref": "大阪府"
+  "pref": "大阪府",
+  "spot": {
+   "lat": 34.69,
+   "lng": 135.5,
+   "geocode": "大阪府重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051103/",
@@ -389,7 +673,13 @@
   "date": "2026年6月7日(日)9:30～17:00",
   "venue": "作新学院大学 清原ホール",
   "address": "〒321-3295　栃木県宇都宮市竹下町808（JR宇都宮駅東口 路面電車「清陵高校」下車 徒歩2分）",
-  "pref": "栃木県"
+  "pref": "栃木県",
+  "spot": {
+   "lat": 36.57,
+   "lng": 139.65,
+   "geocode": "栃木県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051102/",
@@ -397,7 +687,13 @@
   "date": "2026年6月7日(日)10:30～17:00",
   "venue": "所沢市民文化センター マーキーホール",
   "address": "〒359-0042　埼玉県所沢市並木1-9-1（西武新宿線「航空公園駅」東口下車 徒歩8分）",
-  "pref": "埼玉県"
+  "pref": "埼玉県",
+  "spot": {
+   "lat": 35.86,
+   "lng": 139.65,
+   "geocode": "埼玉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26051101/",
@@ -405,7 +701,13 @@
   "date": "2026年6月7日(日)10：30～16:00",
   "venue": "金沢歌劇座",
   "address": "〒920-0942　石川県金沢市下本多町6番丁27番地（JR金沢駅東口バス3番のりば「東部車庫」行き本多町下車）",
-  "pref": "石川県"
+  "pref": "石川県",
+  "spot": {
+   "lat": 36.59,
+   "lng": 136.63,
+   "geocode": "石川県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2604154/",
@@ -413,7 +715,13 @@
   "date": "2026年6月7日(日)11：00～19:45予定",
   "venue": "銀座ブロッサム 中央会館ホール",
   "address": "〒104-0061　東京都中央区銀座2-15-6（東京メトロ有楽町線 新富町駅1番出口から徒歩1分）",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2604153/",
@@ -421,7 +729,13 @@
   "date": "2026年6月7日(日)10：00～17:00",
   "venue": "船橋市勤労市民センター",
   "address": "〒273-0005　千葉県船橋市本町4-19-6（JR総武線 船橋駅南口から徒歩6分）",
-  "pref": "千葉県"
+  "pref": "千葉県",
+  "spot": {
+   "lat": 35.61,
+   "lng": 140.11,
+   "geocode": "千葉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2604152/",
@@ -429,7 +743,13 @@
   "date": "2026年6月7日(日)14：00～21:00（雨天順延予備日：6月14日（日）／6月28日（日））",
   "venue": "長良川プロムナード（川畔遊歩道）特設川床",
   "address": "〒502-0071　岐阜県岐阜市長良77",
-  "pref": "岐阜県"
+  "pref": "岐阜県",
+  "spot": {
+   "lat": 35.39,
+   "lng": 136.72,
+   "geocode": "岐阜県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2604151/",
@@ -437,7 +757,13 @@
   "date": "2026年6月6日(土)13：30～",
   "venue": "国分寺市立いずみホール",
   "address": "〒185-0024　東京都国分寺市泉町3-36-12（JR中央線・武蔵野線 西国分寺駅から徒歩2分）",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2604093/",
@@ -445,7 +771,13 @@
   "date": "2026年5月25日(月)18:30〜20:00",
   "venue": "スクラム21 男女参画センター",
   "address": "〒213‐0001 神奈川県川崎市高津区溝口2‐20‐1（JR南武線「武蔵溝の口」／メトロ半蔵門線「溝の口」下車）",
-  "pref": "神奈川県"
+  "pref": "神奈川県",
+  "spot": {
+   "lat": 35.44,
+   "lng": 139.64,
+   "geocode": "神奈川県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2604092/",
@@ -453,7 +785,13 @@
   "date": "2026年5月24日(日)11:00〜15:30",
   "venue": "武庫西生涯学習プラザ",
   "address": "〒661‐0041 兵庫県尼崎市武庫の里1‐13‐29（阪神バス「武庫西生涯学習プラザ前」下車）",
-  "pref": "兵庫県"
+  "pref": "兵庫県",
+  "spot": {
+   "lat": 34.69,
+   "lng": 135.2,
+   "geocode": "兵庫県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2604091/",
@@ -461,7 +799,13 @@
   "date": "2026年5月5日(火祝)9:30〜17:30",
   "venue": "くまもと森都心プラザホール",
   "address": "〒860‐0047 熊本県熊本市西区春日1‐14‐1（JR熊本駅より徒歩5分）",
-  "pref": "熊本県"
+  "pref": "熊本県",
+  "spot": {
+   "lat": 32.8,
+   "lng": 130.69,
+   "geocode": "熊本県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26032303/",
@@ -469,7 +813,13 @@
   "date": "2026年6月14日(日)10：00～16：00",
   "venue": "原町生涯学習センター「サンライフ南相馬」",
   "address": "〒975-0011　福島県南相馬市原町区小川町322-1(JR常磐線 原ノ町駅から徒歩30分)",
-  "pref": "福島県"
+  "pref": "福島県",
+  "spot": {
+   "lat": 37.75,
+   "lng": 140.47,
+   "geocode": "福島県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26032302/",
@@ -477,7 +827,13 @@
   "date": "2026年5月5日(火祝)9:30〜17:30",
   "venue": "弘前市民会館 大ホール",
   "address": "〒036-8356 青森県弘前市下白銀町1-6(JR弘前駅よりバスで15分)",
-  "pref": "青森県"
+  "pref": "青森県",
+  "spot": {
+   "lat": 40.82,
+   "lng": 140.74,
+   "geocode": "青森県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26032301/",
@@ -485,7 +841,13 @@
   "date": "2026年4月19日(日)11:30〜15:30",
   "venue": "塩釜市民交流センター壱番館 遊ホール5F",
   "address": "塩釜市本町1-1(仙石線 本塩釜駅下車 徒歩5分)",
-  "pref": ""
+  "pref": "宮城県",
+  "spot": {
+   "lat": 38.3167,
+   "lng": 140.9833,
+   "geocode": "塩釜市（venue記載・手動）",
+   "accuracy": "city"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26031804/",
@@ -493,7 +855,13 @@
   "date": "開催日：2027年1月24日（日）",
   "venue": "多賀城市民会館（宮城県多賀城市）",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26031801/",
@@ -501,7 +869,13 @@
   "date": "2026年5月10日(日)9:30〜18:00",
   "venue": "越谷市北部市民会館",
   "address": "〒343-0033 埼玉県越谷市恩間181-1",
-  "pref": "埼玉県"
+  "pref": "埼玉県",
+  "spot": {
+   "lat": 35.86,
+   "lng": 139.65,
+   "geocode": "埼玉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26031803/",
@@ -509,7 +883,13 @@
   "date": "2026年5月9日(日)13:00〜17:00",
   "venue": "川口市立青木会館",
   "address": "〒332-0031 埼玉県川口市青木３-３-１",
-  "pref": "埼玉県"
+  "pref": "埼玉県",
+  "spot": {
+   "lat": 35.86,
+   "lng": 139.65,
+   "geocode": "埼玉県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2026031802/",
@@ -517,7 +897,13 @@
   "date": "2026年5月9日(土)9：30〜16:00",
   "venue": "ザ・ヒロサワ・シティ会館 大ホール",
   "address": "〒310-0851 茨城県水戸市千波町東久保697",
-  "pref": "茨城県"
+  "pref": "茨城県",
+  "spot": {
+   "lat": 36.34,
+   "lng": 140.45,
+   "geocode": "茨城県重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/26031602/",
@@ -525,7 +911,13 @@
   "date": "2026年5月2日(土)10：00",
   "venue": "福岡市立早良市民センター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/260310/",
@@ -533,7 +925,9 @@
   "date": "日時：2026年3月22日（日）13:00〜15:00",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/26040401/",
@@ -541,7 +935,13 @@
   "date": "2026年4月4日(土)12：30",
   "venue": "松山市民会館　中ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24038201/",
@@ -549,7 +949,13 @@
   "date": "令和8年3月28日（土）",
   "venue": "旧吉田家住宅主屋ドマ(国指定重要文化財)　千葉県柏市花野井974-1",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25121203/",
@@ -557,7 +963,13 @@
   "date": "2026年3月14日（土）～15(日)9：30～17：00",
   "venue": "日田市民文化会館「パトリア日田」",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25121201/",
@@ -565,7 +977,13 @@
   "date": "2026年2月11日(日)11：00～17：00",
   "venue": "日本民謡会館ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/251212/",
@@ -573,7 +991,13 @@
   "date": "2026年2月8日(日)10：00～",
   "venue": "八代市鏡文化センター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25110703/",
@@ -581,7 +1005,13 @@
   "date": "2026年2月8日(日)10：00～16：00",
   "venue": "ひたちなか市文化会館　大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25110702/",
@@ -589,7 +1019,13 @@
   "date": "2026年1月17日(土)",
   "venue": "河北町総合交流センターサハトべに花",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/251107/",
@@ -597,7 +1033,13 @@
   "date": "2025年12月15日(月)",
   "venue": "横浜市旭区民センター サンハートホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25101001/",
@@ -605,7 +1047,13 @@
   "date": "2025年11月2日(日)",
   "venue": "江戸川区総合文化センター 小ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25082013/",
@@ -613,7 +1061,13 @@
   "date": "2025年11月28日(金)",
   "venue": "アミュゼ柏",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25082011/",
@@ -621,7 +1075,9 @@
   "date": "日程　２０２５年９月２１日（日）",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/25082010/",
@@ -629,7 +1085,9 @@
   "date": "日程　2025年9月7日(日)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/25082008/",
@@ -637,7 +1095,9 @@
   "date": "日程　2025年9月13日(土)午前10時～",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/25082007/",
@@ -645,7 +1105,9 @@
   "date": "日程　2025年9月14日(日)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/25082006/",
@@ -653,7 +1115,9 @@
   "date": "日程　2025年10月19日(日)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/25082005/",
@@ -661,7 +1125,13 @@
   "date": "2025年10月26日(日)",
   "venue": "東金文化会館",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25082004/",
@@ -669,7 +1139,9 @@
   "date": "日程　2025年11月9日(日)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/25082003/",
@@ -677,7 +1149,9 @@
   "date": "◆開催日：２０２５年１１月２２日（土）",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/25082002/",
@@ -685,7 +1159,9 @@
   "date": "日程　2025年11月23日(祝)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/250820/",
@@ -693,7 +1169,13 @@
   "date": "日時：2025年8月23日（土）",
   "venue": "すみだ生涯学習センター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25062602/",
@@ -701,7 +1183,13 @@
   "date": "日時：2025年9月19日（金）～9月21日（日）",
   "venue": "江差町文化会館",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25062601/",
@@ -709,7 +1197,13 @@
   "date": "令和7年7月13日（日）",
   "venue": "金杉区民館下谷分館",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/060605/",
@@ -717,7 +1211,13 @@
   "date": "令和7年9月13日（土）",
   "venue": "由利本荘市文化交流会館ガダーレ",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25060604/",
@@ -725,7 +1225,13 @@
   "date": "日時：2025年9月13日（土）",
   "venue": "大石田町町民交流センター「虹のプラザ」なないろホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25060603/",
@@ -733,7 +1239,13 @@
   "date": "令和7年9月6日（土）",
   "venue": "太田文化プラザ",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25060602/",
@@ -741,7 +1253,13 @@
   "date": "令和7年8月24日（日）",
   "venue": "帯広市民文化ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25060601/",
@@ -749,7 +1267,13 @@
   "date": "令和7年7月26日（土）～27日（日）",
   "venue": "サンケイホールブリーゼ",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25071/",
@@ -757,7 +1281,13 @@
   "date": "令和7年7月13日（日）",
   "venue": "三笠市民会館",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25050203/",
@@ -765,7 +1295,13 @@
   "date": "日時：2025年6月1日(日)",
   "venue": "銀座ブロッサムホール（東京都中央区銀座2-15-6）",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/25050202/",
@@ -773,7 +1309,13 @@
   "date": "日時：2025年6月1日(日)",
   "venue": "津山文化センター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/250418/",
@@ -781,7 +1323,13 @@
   "date": "日時：2025年6月7日(土)",
   "venue": "国分寺市立いずみホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/0429/",
@@ -789,7 +1337,13 @@
   "date": "令和7年4月20日（日）",
   "venue": "塩竈市民交流センター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/250306/",
@@ -797,7 +1351,13 @@
   "date": "",
   "venue": "城⼭公園、御殿町センター、太池邸（世界⺠族楽器ワークショップ）",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/0115/",
@@ -805,7 +1365,13 @@
   "date": "令和7年2月7日（金）～8日（土）",
   "venue": "ザ・ヒロサワ・シティ会館 大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/241106/",
@@ -813,7 +1379,13 @@
   "date": "令和6年11月10日（日）午前9時30分から",
   "venue": "男鹿市民文化会館（男鹿市船川港船川字海岸通り2号14－5）",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/091307/",
@@ -821,7 +1393,13 @@
   "date": "令和6年11月10日（日）午前9時30分から",
   "venue": "涌谷町勤労福祉センター(宮城県遠田郡涌谷町字立町4-1)",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24032202/",
@@ -829,7 +1407,13 @@
   "date": "令和6年11月8日（金）",
   "venue": "アミュゼ柏",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/091305/",
@@ -837,7 +1421,13 @@
   "date": "",
   "venue": "佐賀市文化会館　大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24091304/",
@@ -845,7 +1435,13 @@
   "date": "日時：2024年10月27日(日)9:30開演",
   "venue": "東金文化会館　小ホール（無料大駐車場完備）",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24091303/",
@@ -853,7 +1449,13 @@
   "date": "日時：2024年10月19日（土）9:30開演",
   "venue": "鮭川村農村交流センター　ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24091302/",
@@ -861,7 +1463,13 @@
   "date": "日時：2024年10月18日（金）19:30開演",
   "venue": "ハーモニーホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070826/",
@@ -869,7 +1477,9 @@
   "date": "日　程：2024年9月11日(水)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/24070731/",
@@ -877,7 +1487,13 @@
   "date": "2024年9月29日(日)",
   "venue": "石川県立音楽堂",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070512/",
@@ -885,7 +1501,13 @@
   "date": "2024年9月29日(日)",
   "venue": "岩泉町民会館　大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070511/",
@@ -893,7 +1515,13 @@
   "date": "2024年9月29日(日)",
   "venue": "佐野市葛生あくとプラザ",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070510/",
@@ -901,7 +1529,13 @@
   "date": "2024年9月29日(日)",
   "venue": "児島市民交流センター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/070509/",
@@ -909,7 +1543,13 @@
   "date": "2024年9月21日(土)",
   "venue": "富山県民会館ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070501/",
@@ -917,7 +1557,13 @@
   "date": "2024年9月22日(日)",
   "venue": "旧吉田家住宅主屋ドマ（国重要文化財）",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2024070502/",
@@ -925,7 +1571,13 @@
   "date": "2024年9月20日(金)～9月22日(日)",
   "venue": "江差町文化会館",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070503/",
@@ -933,7 +1585,13 @@
   "date": "2024年9月14日(土)",
   "venue": "大分市佐賀関市民センター集会室",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070504/",
@@ -941,7 +1599,13 @@
   "date": "2024年9月8日(日)",
   "venue": "鹿島台鎌田記念ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24061403/",
@@ -949,7 +1613,13 @@
   "date": "2024年9月7日(土)",
   "venue": "大田文化プラザ",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070505/",
@@ -957,7 +1627,13 @@
   "date": "2024年8月25日(日)",
   "venue": "オーバード・ホール　大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24061402/",
@@ -965,7 +1641,13 @@
   "date": "2024年8月24日(土)",
   "venue": "品川区立総合区民会館 きゅりあん",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24070507/",
@@ -973,7 +1655,13 @@
   "date": "2024年8月2日(金)",
   "venue": "美喜仁桐生文化会館　小ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/240524/",
@@ -981,7 +1669,13 @@
   "date": "令和6年7月14日（日）",
   "venue": "三笠市民会館",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24051004/",
@@ -989,7 +1683,13 @@
   "date": "令和6年7月6日(日)13：00～15：30",
   "venue": "鎌田記念ホール【 宮城県大崎市鹿島台木間塚字福芦335番地1】",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24051003/",
@@ -997,7 +1697,13 @@
   "date": "令和6年6月8日（土）9日（日）10:00～",
   "venue": "日向市文化交流センター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24051002/",
@@ -1005,7 +1711,13 @@
   "date": "令和6年6月2日（日）12：30～16：00",
   "venue": "宮崎市民プラザ　オルブライトホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/24032201/",
@@ -1013,7 +1725,13 @@
   "date": "令和6年6月2日（日）",
   "venue": "栗原文化会館大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/240510/",
@@ -1021,7 +1739,13 @@
   "date": "令和6年5月26日（日）",
   "venue": "合志市文化会館「ヴィーブルホール」",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2310161/",
@@ -1029,7 +1753,9 @@
   "date": "令和6年3月16日（土）",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/2310163/",
@@ -1037,7 +1763,13 @@
   "date": "令和6年2月3日（土）～4日（日）",
   "venue": "トヨペットスマイルホール大洗",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/231117/",
@@ -1045,7 +1777,9 @@
   "date": "２０２４年１月２０日（土）",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/2311082/",
@@ -1053,7 +1787,13 @@
   "date": "令和5年12月10日（日）",
   "venue": "日本民謡会館ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/231108/",
@@ -1061,7 +1801,13 @@
   "date": "令和5年12月2日（土）",
   "venue": "北茨城市民ふれあいセンター",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/2310162/",
@@ -1069,7 +1815,13 @@
   "date": "令和6年2月25日（日）",
   "venue": "クラフトシビックホール土浦 大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  },
  {
   "url": "https://nichimin.or.jp/event/23081002/",
@@ -1077,7 +1829,9 @@
   "date": "2023年10月22日(日)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/230810/",
@@ -1085,7 +1839,9 @@
   "date": "2023年9月23日(土)",
   "venue": "",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": null,
+  "skip_reason": "broadcast/no venue"
  },
  {
   "url": "https://nichimin.or.jp/event/20211013/",
@@ -1093,6 +1849,12 @@
   "date": "令和3年10月30日(土)",
   "venue": "品川区立総合区民会館きゅりあん8F大ホール",
   "address": "〒140-0004　東京都品川区南品川6-8-20",
-  "pref": "東京都"
+  "pref": "東京都",
+  "spot": {
+   "lat": 35.68,
+   "lng": 139.69,
+   "geocode": "東京都重心",
+   "accuracy": "pref"
+  }
  }
 ]
