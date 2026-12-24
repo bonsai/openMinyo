@@ -1,0 +1,121 @@
+[
+ {
+  "file": "IMG_20261224_102546_1.jpg",
+  "lat": 34.1289,
+  "lng": 135.16377,
+  "dist_to_center_m": 586,
+  "altitude_m": 67.0
+ },
+ {
+  "file": "IMG_20261224_102549_1.jpg",
+  "lat": 34.12889,
+  "lng": 135.16377,
+  "dist_to_center_m": 586,
+  "altitude_m": 67.0
+ },
+ {
+  "file": "IMG_20261224_102626.jpg",
+  "lat": 34.12896,
+  "lng": 135.16425,
+  "dist_to_center_m": 542,
+  "altitude_m": 61.0
+ },
+ {
+  "file": "IMG_20261224_102637.jpg",
+  "lat": 34.12906,
+  "lng": 135.16432,
+  "dist_to_center_m": 533,
+  "altitude_m": 60.0
+ },
+ {
+  "file": "IMG_20261224_102820.jpg",
+  "lat": 34.12975,
+  "lng": 135.16454,
+  "dist_to_center_m": 504,
+  "altitude_m": 59.0
+ },
+ {
+  "file": "IMG_20261224_103551_1.jpg",
+  "lat": 34.12973,
+  "lng": 135.16542,
+  "dist_to_center_m": 423,
+  "altitude_m": 63.0
+ },
+ {
+  "file": "IMG_20261224_104122.jpg",
+  "lat": 34.12955,
+  "lng": 135.16858,
+  "dist_to_center_m": 140,
+  "altitude_m": 54.0
+ },
+ {
+  "file": "IMG_20261224_104249.jpg",
+  "lat": 34.12968,
+  "lng": 135.16939,
+  "dist_to_center_m": 67,
+  "altitude_m": 51.0
+ },
+ {
+  "file": "IMG_20261224_104406.jpg",
+  "lat": 34.1297,
+  "lng": 135.16995,
+  "dist_to_center_m": 34,
+  "altitude_m": 47.0
+ },
+ {
+  "file": "IMG_20261224_104439.jpg",
+  "lat": 34.12978,
+  "lng": 135.17014,
+  "dist_to_center_m": 27,
+  "altitude_m": 50.0
+ },
+ {
+  "file": "IMG_20261224_104456_1.jpg",
+  "lat": 34.12975,
+  "lng": 135.17027,
+  "dist_to_center_m": 38,
+  "altitude_m": 54.0
+ },
+ {
+  "file": "IMG_20261224_104506.jpg",
+  "lat": 34.12973,
+  "lng": 135.17026,
+  "dist_to_center_m": 38,
+  "altitude_m": 55.0
+ },
+ {
+  "file": "IMG_20261224_104517_1.jpg",
+  "lat": 34.12977,
+  "lng": 135.17029,
+  "dist_to_center_m": 37,
+  "altitude_m": 55.0
+ },
+ {
+  "file": "IMG_20261224_104532_1.jpg",
+  "lat": 34.12976,
+  "lng": 135.17029,
+  "dist_to_center_m": 38,
+  "altitude_m": 56.0
+ },
+ {
+  "file": "IMG_20261224_104916.jpg",
+  "lat": 34.12964,
+  "lng": 135.16978,
+  "dist_to_center_m": 44,
+  "altitude_m": 43.0
+ },
+ {
+  "file": "IMG_20261224_105220.jpg",
+  "lat": 34.12958,
+  "lng": 135.16878,
+  "dist_to_center_m": 122,
+  "altitude_m": 51.0
+ },
+ {
+  "file": "IMG_20261224_105811.jpg",
+  "lat": 34.12917,
+  "lng": 135.1658,
+  "dist_to_center_m": 397,
+  "altitude_m": 47.0
+ }
+]

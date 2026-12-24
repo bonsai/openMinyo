@@ -1,0 +1,443 @@
+{
+  "summary": [
+    {
+      "id": "04a52982",
+      "started": "2026-12-24T01:55:27.261Z",
+      "savedAt": "2026-12-24T01:55:40.405Z",
+      "points": 3,
+      "sources": {
+        "gps": 3
+      },
+      "acc_min": 34.5,
+      "acc_max": 55.1,
+      "dist_center_min": 314.0,
+      "dist_center_max": 328.5,
+      "walk_m": 30.8,
+      "events": {
+        "session_start": 1,
+        "radar": 3,
+        "target_range": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:55:28.983Z",
+          "type": "target_range",
+          "distance_m": 314.00397095045975,
+          "accuracy_m": 55.097999572753906,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "g4-arrival-1.png"
+      ]
+    },
+    {
+      "id": "0c8bf016",
+      "started": "2026-12-24T01:50:10.036Z",
+      "savedAt": "2026-12-24T01:50:38.965Z",
+      "points": 12,
+      "sources": {
+        "gps": 12
+      },
+      "acc_min": 13.3,
+      "acc_max": 27.9,
+      "dist_center_min": 66.1,
+      "dist_center_max": 73.7,
+      "walk_m": 16.9,
+      "events": {
+        "session_start": 1,
+        "radar": 3,
+        "target_range": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:50:10.768Z",
+          "type": "target_range",
+          "distance_m": 73.72779902995023,
+          "accuracy_m": 20.37700080871582,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "g4-arrival-1.png",
+        "g4-arrival-2.png"
+      ]
+    },
+    {
+      "id": "174bb77c",
+      "started": "2026-12-24T00:45:43.483Z",
+      "savedAt": "2026-12-24T00:45:48.695Z",
+      "points": 1,
+      "sources": {
+        "gps": 1
+      },
+      "acc_min": 500,
+      "acc_max": 500,
+      "dist_center_min": 767.9,
+      "dist_center_max": 767.9,
+      "walk_m": 0.0,
+      "events": {
+        "session_start": 1,
+        "radar": 2
+      },
+      "enter_details": [],
+      "files": []
+    },
+    {
+      "id": "188fbb3d",
+      "started": "2026-12-24T01:38:42.343Z",
+      "savedAt": "2026-12-24T01:40:28.848Z",
+      "points": 66,
+      "sources": {
+        "gps": 66
+      },
+      "acc_min": 6.5,
+      "acc_max": 41.4,
+      "dist_center_min": 172.0,
+      "dist_center_max": 270.2,
+      "walk_m": 131.5,
+      "events": {
+        "session_start": 1,
+        "radar": 4,
+        "target_range": 1,
+        "visibility": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:38:43.259Z",
+          "type": "target_range",
+          "distance_m": 252.05940076869499,
+          "accuracy_m": 41.35300064086914,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "g4-arrival-1.png",
+        "l9-ishizaki-1.jpg",
+        "l9-ishizaki-2.jpg",
+        "l9-ishizaki-3.jpg",
+        "g4-arrival-2.png"
+      ]
+    },
+    {
+      "id": "33649d16",
+      "started": "2026-12-24T01:30:13.288Z",
+      "savedAt": "2026-12-24T01:30:43.859Z",
+      "points": 5,
+      "sources": {
+        "gps": 5
+      },
+      "acc_min": 19.0,
+      "acc_max": 45.2,
+      "dist_center_min": 436.8,
+      "dist_center_max": 438.7,
+      "walk_m": 7.4,
+      "events": {
+        "session_start": 1,
+        "radar": 3,
+        "target_range": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:30:14.879Z",
+          "type": "target_range",
+          "distance_m": 437.9796650775704,
+          "accuracy_m": 45.20000076293945,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "g4-arrival-1.png"
+      ]
+    },
+    {
+      "id": "7ff73ba4",
+      "started": "2026-12-24T01:43:11.615Z",
+      "savedAt": "2026-12-24T01:44:23.299Z",
+      "points": 37,
+      "sources": {
+        "gps": 37
+      },
+      "acc_min": 7.5,
+      "acc_max": 30.6,
+      "dist_center_min": 34.5,
+      "dist_center_max": 60.0,
+      "walk_m": 68.9,
+      "events": {
+        "session_start": 1,
+        "radar": 4,
+        "target_range": 1,
+        "visibility": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:43:12.737Z",
+          "type": "target_range",
+          "distance_m": 46.468199258207505,
+          "accuracy_m": 22.415000915527344,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "l9-ishizaki-1.jpg",
+        "g4-arrival-1.png",
+        "l9-ishizaki-2.jpg",
+        "g4-arrival-2.png",
+        "l9-ishizaki-3.jpg"
+      ]
+    },
+    {
+      "id": "9c0bf786",
+      "started": "2026-12-24T01:31:03.501Z",
+      "savedAt": "2026-12-24T01:32:24.746Z",
+      "points": 41,
+      "sources": {
+        "gps": 41
+      },
+      "acc_min": 4.0,
+      "acc_max": 71.1,
+      "dist_center_min": 409.7,
+      "dist_center_max": 439.3,
+      "walk_m": 65.3,
+      "events": {
+        "session_start": 1,
+        "radar": 3,
+        "target_range": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:31:04.820Z",
+          "type": "target_range",
+          "distance_m": 439.29343367353323,
+          "accuracy_m": 71.12100219726562,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "l9-ishizaki-1.jpg",
+        "g4-arrival-1.png",
+        "l9-ishizaki-2.jpg",
+        "l9-ishizaki-3.jpg",
+        "g4-arrival-2.png"
+      ]
+    },
+    {
+      "id": "9ddd34ca",
+      "started": "2026-12-24T01:36:36.053Z",
+      "savedAt": "2026-12-24T01:36:56.244Z",
+      "points": 6,
+      "sources": {
+        "gps": 6
+      },
+      "acc_min": 27.1,
+      "acc_max": 48.5,
+      "dist_center_min": 380.0,
+      "dist_center_max": 383.6,
+      "walk_m": 5.5,
+      "events": {
+        "session_start": 1,
+        "radar": 3,
+        "target_range": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:36:37.468Z",
+          "type": "target_range",
+          "distance_m": 382.6996896284225,
+          "accuracy_m": 33.82600021362305,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "g4-arrival-1.png",
+        "l9-ishizaki-1.jpg",
+        "l9-ishizaki-2.jpg"
+      ]
+    },
+    {
+      "id": "b6880aba",
+      "started": "2026-12-24T01:32:54.421Z",
+      "savedAt": "2026-12-24T01:34:25.421Z",
+      "points": 54,
+      "sources": {
+        "gps": 54
+      },
+      "acc_min": 10.5,
+      "acc_max": 39.9,
+      "dist_center_min": 415.6,
+      "dist_center_max": 438.5,
+      "walk_m": 89.7,
+      "events": {
+        "session_start": 1,
+        "radar": 3,
+        "target_range": 1
+      },
+      "enter_details": [
+        {
+          "ts": "2026-12-24T01:32:55.258Z",
+          "type": "target_range",
+          "distance_m": 438.46829504591506,
+          "accuracy_m": 23.601999282836914,
+          "source": "gps"
+        }
+      ],
+      "files": [
+        "l9-ishizaki-1.jpg",
+        "g4-arrival-1.png",
+        "l9-ishizaki-2.jpg",
+        "g4-arrival-2.png",
+        "l9-ishizaki-3.jpg"
+      ]
+    }
+  ],
+  "event_types": {
+    "session_start": 9,
+    "radar": 28,
+    "target_range": 8,
+    "visibility": 2
+  },
+  "file_names": {
+    "g4-arrival-1.png": 8,
+    "g4-arrival-2.png": 5,
+    "l9-ishizaki-1.jpg": 5,
+    "l9-ishizaki-2.jpg": 5,
+    "l9-ishizaki-3.jpg": 4
+  },
+  "extracted": [
+    {
+      "name": "04a52982_g4-arrival-1.png",
+      "bytes": 97142,
+      "ts": "2026-12-24T01:55:29.703Z"
+    },
+    {
+      "name": "0c8bf016_g4-arrival-1.png",
+      "bytes": 96219,
+      "ts": "2026-12-24T01:50:11.249Z"
+    },
+    {
+      "name": "0c8bf016_g4-arrival-2.png",
+      "bytes": 96479,
+      "ts": "2026-12-24T01:50:20.922Z"
+    },
+    {
+      "name": "188fbb3d_g4-arrival-1.png",
+      "bytes": 97660,
+      "ts": "2026-12-24T01:38:44.759Z"
+    },
+    {
+      "name": "188fbb3d_l9-ishizaki-1.jpg",
+      "bytes": 43024,
+      "ts": "2026-12-24T01:38:45.011Z"
+    },
+    {
+      "name": "188fbb3d_l9-ishizaki-2.jpg",
+      "bytes": 40989,
+      "ts": "2026-12-24T01:38:48.427Z"
+    },
+    {
+      "name": "188fbb3d_l9-ishizaki-3.jpg",
+      "bytes": 46354,
+      "ts": "2026-12-24T01:38:53.474Z"
+    },
+    {
+      "name": "188fbb3d_g4-arrival-2.png",
+      "bytes": 97921,
+      "ts": "2026-12-24T01:38:53.496Z"
+    },
+    {
+      "name": "33649d16_g4-arrival-1.png",
+      "bytes": 96894,
+      "ts": "2026-12-24T01:30:16.009Z"
+    },
+    {
+      "name": "7ff73ba4_l9-ishizaki-1.jpg",
+      "bytes": 36198,
+      "ts": "2026-12-24T01:43:14.551Z"
+    },
+    {
+      "name": "7ff73ba4_g4-arrival-1.png",
+      "bytes": 96773,
+      "ts": "2026-12-24T01:43:14.658Z"
+    },
+    {
+      "name": "7ff73ba4_l9-ishizaki-2.jpg",
+      "bytes": 35520,
+      "ts": "2026-12-24T01:43:18.093Z"
+    },
+    {
+      "name": "7ff73ba4_g4-arrival-2.png",
+      "bytes": 95810,
+      "ts": "2026-12-24T01:43:23.179Z"
+    },
+    {
+      "name": "7ff73ba4_l9-ishizaki-3.jpg",
+      "bytes": 39481,
+      "ts": "2026-12-24T01:43:23.197Z"
+    },
+    {
+      "name": "9c0bf786_l9-ishizaki-1.jpg",
+      "bytes": 50774,
+      "ts": "2026-12-24T01:31:05.550Z"
+    },
+    {
+      "name": "9c0bf786_g4-arrival-1.png",
+      "bytes": 96118,
+      "ts": "2026-12-24T01:31:05.566Z"
+    },
+    {
+      "name": "9c0bf786_l9-ishizaki-2.jpg",
+      "bytes": 51806,
+      "ts": "2026-12-24T01:31:10.139Z"
+    },
+    {
+      "name": "9c0bf786_l9-ishizaki-3.jpg",
+      "bytes": 52393,
+      "ts": "2026-12-24T01:31:15.211Z"
+    },
+    {
+      "name": "9c0bf786_g4-arrival-2.png",
+      "bytes": 96307,
+      "ts": "2026-12-24T01:31:15.224Z"
+    },
+    {
+      "name": "9ddd34ca_g4-arrival-1.png",
+      "bytes": 97125,
+      "ts": "2026-12-24T01:36:39.968Z"
+    },
+    {
+      "name": "9ddd34ca_l9-ishizaki-1.jpg",
+      "bytes": 46489,
+      "ts": "2026-12-24T01:36:39.997Z"
+    },
+    {
+      "name": "9ddd34ca_l9-ishizaki-2.jpg",
+      "bytes": 33065,
+      "ts": "2026-12-24T01:36:42.797Z"
+    },
+    {
+      "name": "b6880aba_l9-ishizaki-1.jpg",
+      "bytes": 46558,
+      "ts": "2026-12-24T01:32:56.081Z"
+    },
+    {
+      "name": "b6880aba_g4-arrival-1.png",
+      "bytes": 96963,
+      "ts": "2026-12-24T01:32:56.193Z"
+    },
+    {
+      "name": "b6880aba_l9-ishizaki-2.jpg",
+      "bytes": 51368,
+      "ts": "2026-12-24T01:33:00.366Z"
+    },
+    {
+      "name": "b6880aba_g4-arrival-2.png",
+      "bytes": 96489,
+      "ts": "2026-12-24T01:33:05.568Z"
+    },
+    {
+      "name": "b6880aba_l9-ishizaki-3.jpg",
+      "bytes": 51240,
+      "ts": "2026-12-24T01:33:05.571Z"
+    }
+  ]
+}

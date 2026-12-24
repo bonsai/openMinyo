@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大窪 実GPS検証 — minyo-radar fieldログ添付ファイル 2026-12-24</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#10141c;color:#e6edf3;margin:0;padding:20px}
+h1{font-size:1.3rem;margin:0 0 8px}
+p{margin:0 0 18px;color:#9fb0c4;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:#19202c;border:1px solid #2b3748;border-radius:10px;padding:10px}
+.card img{width:100%;height:auto;border-radius:6px;display:block;background:#000}
+.card b{display:block;font-size:.82rem;margin-top:8px;word-break:break-all}
+.tag{font-size:.72rem;color:#7ee3a8;margin-top:3px}
+.tag.photo{color:#9ecbff}
+</style>
+</head>
+<body>
+<h1>大窪 実GPS現地検証 — minyo-radar fieldログ添付ファイル（2026-12-24）</h1>
+<p>正本は <code>live/sessions_field_*.json</code> 9件（minyo-radar の field ロガーが記録、<code>events[].type = "radar"</code>）。このページは各セッションの <code>files[].b64</code> から抽出した27点を並べた <b>閲覧用インデックス</b> であり、独立した証拠や別データではない。全点 <code>source: "gps"</code>、<code>target_range</code> 8回発火。到達UIスクショ（g4-arrival）13点／石碑写真（l9-ishizaki）14点。</p>
+<div class="grid" id="grid"></div>
+<script>
+const names = [
+"04a52982_g4-arrival-1.png",
+"0c8bf016_g4-arrival-1.png","0c8bf016_g4-arrival-2.png",
+"188fbb3d_g4-arrival-1.png","188fbb3d_l9-ishizaki-1.jpg","188fbb3d_l9-ishizaki-2.jpg","188fbb3d_l9-ishizaki-3.jpg","188fbb3d_g4-arrival-2.png",
+"33649d16_g4-arrival-1.png",
+"7ff73ba4_l9-ishizaki-1.jpg","7ff73ba4_g4-arrival-1.png","7ff73ba4_l9-ishizaki-2.jpg","7ff73ba4_g4-arrival-2.png","7ff73ba4_l9-ishizaki-3.jpg",
+"9c0bf786_l9-ishizaki-1.jpg","9c0bf786_g4-arrival-1.png","9c0bf786_l9-ishizaki-2.jpg","9c0bf786_l9-ishizaki-3.jpg","9c0bf786_g4-arrival-2.png",
+"9ddd34ca_g4-arrival-1.png","9ddd34ca_l9-ishizaki-1.jpg","9ddd34ca_l9-ishizaki-2.jpg",
+"b6880aba_l9-ishizaki-1.jpg","b6880aba_g4-arrival-1.png","b6880aba_l9-ishizaki-2.jpg","b6880aba_g4-arrival-2.png","b6880aba_l9-ishizaki-3.jpg"
+];
+document.getElementById('grid').innerHTML = names.map(n => {
+  const isPhoto = n.includes('ishizaki');
+  return `<div class="card"><img src="evidence-files/${n}" alt="${n}" loading="lazy"><b>${n}</b><div class="tag ${isPhoto?'photo':''}">${isPhoto?'石碑写真':'到達画面スクショ'}</div></div>`;
+}).join('');
+</script>
+</body>
+</html>
