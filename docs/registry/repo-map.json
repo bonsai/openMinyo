@@ -9,6 +9,7 @@
       "コードは import し合わない。サブモジュール化もしない。共有するのは契約（キーと形式の取り決め）とリンクだけ。",
       "都道府県キー：JISコード（JIS X 0401、2桁ゼロ詰め文字列）＋都道府県名。repo内のファイル名・ID接頭辞は各repoの既存流儀（ローマ字スラッグ）を変えず、対応は repo-map の prefectures 表で引く。",
       "相互参照の形式：『<repo名>:<そのrepo内のIDまたはパス>』。例：kaidou-minyou:wakayama-kushimoto、zenkoku-seiha:bone/kainan-kouta、min-yoh-abc:zine/zine-data.json。IDの命名は各repoに委ね、他repoは押し付けない。",
+      "repoの責務は2種類に分ける：【概念クラスDATABASE】データ・台帳・仕様の正本（UIを持たない。CSV/JSON/MD/SVGで完結し、機械可読が正）と、【UI実装】画面・アプリ・ナビ（データはDATABASEから契約キーで参照し、複製しない）。1つのrepoはどちらか一方の責務に寄せる。UI実装repoがデータを内蔵するときは『スナップショット』として出典と取得日を明記し、正本更新時に追従する。",
       "ボーンデータの正本は zenkoku-seiha の bone/<曲スラッグ>/poses.json。形式定義（関節13点・bones・座標系）は poses.json 自身が持ち、他repoは参照のみで複製しない。",
       "データ形式を変えたrepoは自repo内で版を管理し、ハブの repo-map の該当行を更新する。"
     ],
@@ -69,20 +70,20 @@
   "repos": [
     {
       "repo": "bonsai/open-minyo-org",
-      "role": "団体 ― 任意団体オープンミンヨウの正本（理念・規約・名簿・活動報告・ブランド）",
+      "role": "団体 ― 任意団体オープンミンヨウの正本（理念・規約・名簿・活動報告・ブランド）【概念クラスDATABASE】",
       "url": "https://github.com/bonsai/open-minyo-org",
       "note": "2026-12-22 新設。団体としての正本。プロジェクト管理は minyou-projects、実装は各 repo。ブランドは minyo-biz が独立して管理。"
     },
     {
       "repo": "bonsai/minyou-projects",
-      "role": "ハブ ― 計画・設計・登録簿（旧 bonsai/minyou-projects）",
+      "role": "ハブ ― 計画・設計・登録簿（旧 bonsai/minyou-projects）【概念クラスDATABASE】",
       "note": "民謡の歌と踊り（民謡・民踊・民舞、盆踊り、祭り）のオープンデータ基盤。地域課題は後継者不足。UI/UXはポップ。全体のハブ（傘）であり、配下の各 repo・プロジェクト（街道民謡、民謡レーダー、全国制覇、サイケ民謡 等）はすべてオープンミンヨウの下にある",
       "url": "https://github.com/bonsai/minyou-projects"
     },
     {
       "repo": "bonsai/neo-minyo-land",
       "url": "https://github.com/bonsai/neo-minyo-land",
-      "role": "デプロイ特化 ― ツールと公開物の実働置き場",
+      "role": "デプロイ特化 ― ツールと公開物の実働置き場【UI実装】",
       "public_data": "docs/contents.md（モノレポ目録）、docs/（企画・研究ドキュメント群）。登録簿の正本は bonsai/minyou-projects の docs/registry/repo-map.json",
       "contents": "docs/contents.md",
       "note": "登録簿は bonsai/minyou-projects の docs/registry/repo-map.json へ移転。モノレポ目録は docs/contents.md"
@@ -90,78 +91,79 @@
     {
       "repo": "bonsai/kaidou-minyou",
       "url": "https://github.com/bonsai/kaidou-minyou",
-      "role": "場所 ― 民謡スポットと街道ルートのデータ（データの正本）。スカウター（ボイスナビ＝音声ナビ）を統合（voice-navi.html、2026-12-03。奈良データを主対象）。レーダーアプリ本体は bonsai/minyo-radar",
-      "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）"
+      "role": "場所 ― 民謡スポットと街道ルートのデータ（データの正本）。スカウター（ボイスナビ＝音声ナビ）を統合（voice-navi.html、2026-12-03。奈良データを主対象）。レーダーアプリ本体は bonsai/minyo-radar【概念クラスDATABASE】",
+      "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）",
+      "note": "｜特例: スポットデータ正本（DATABASE）だが音声ナビ voice-navi.html（UI）を同梱。UI側のデータはスナップショット扱い・正本は data/<県>.json"
     },
     {
       "repo": "bonsai/zenkoku-seiha",
       "url": "https://github.com/bonsai/zenkoku-seiha",
-      "role": "曲と動き ― 県ごとの民謡プレイリスト・音源、紙の振付図から起こすボーンデータ",
+      "role": "曲と動き ― 県ごとの民謡プレイリスト・音源、紙の振付図から起こすボーンデータ【概念クラスDATABASE】",
       "public_data": "prefectures/<県スラッグ>/songs.json（tracks）、bone/<曲スラッグ>/poses.json（ボーンデータ）"
     },
     {
       "repo": "bonsai/min-yoh-abc",
       "url": "https://github.com/bonsai/min-yoh-abc",
-      "role": "出版 ― ZINE MIN'YO ABC 本誌・号外レシート・教材コンテンツの monorepo（正本）",
+      "role": "出版 ― ZINE MIN'YO ABC 本誌・号外レシート・教材コンテンツの monorepo（正本）【概念クラスDATABASE】",
       "public_data": "zine/zine-data.json（本誌データ）、receipt/（号外）、content/（教材・原稿）"
     },
     {
       "repo": "bonsai/azemichi",
       "url": "https://github.com/bonsai/azemichi",
-      "role": "出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る）の正本（private）。旧 bonsai/takarabune から改題・改名（2026-12-06）",
+      "role": "出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る）の正本（private）。旧 bonsai/takarabune から改題・改名（2026-12-06）【概念クラスDATABASE】",
       "public_data": "a00/manuscript.json（T0冬号原稿正本）、a00/paper.svg、a00/azemichi-winter.md、a00/receiptline/、tools/editor/azemichi-editor.html",
       "note": "T0は a00/ が唯一の正本（2026-12-07に旧a0/a00マージ）。実物は Dropbox /azemichi/a00/（Box azemichi は2026-12-07削除済み）。T0冬号 2026-12-12 発行予定、全5号 T0〜T4。宝船 bonsai/takarabune（民謡を遊ぶ、新規zine）とは別ブランド"
     },
     {
       "repo": "bonsai/minyo-radar",
-      "role": "アプリ ― 民謡レーダー本体（公式）。メインはレーダー表示のアプリ（app.html）",
+      "role": "アプリ ― 民謡レーダー本体（公式）。メインはレーダー表示のアプリ（app.html）【UI実装】",
       "note": "2026-12-01 に bonsai/kaidou-minyou から分離。スポットデータは複製せず kaidou-minyou の data/*.json を参照する。コンセプト（2026-12-03 本人定義）：全国展開のアプリで、①盆踊りにたどり着く ②踊りを記録する（ボーンデータ化・UGC） ③踊りを復活させる ④踊りを流通させる、の4つをやり、手段は3Dアバター（VRM等）。2026-12-03 に公式化：公式ページ（GitHub Pages）を開設し、レーダー15秒ナレーション動画と紹介動画30秒を組み込んだ。同日、音声とレーダーの完全分離が確定し、音声ナビは bonsai/kaidou-minyou 側に repo ごと分離（この repo に音声UIは混ぜない）。オープンミンヨウの配下",
       "url": "https://github.com/bonsai/minyo-radar",
       "pages": "https://bonsai.github.io/minyo-radar/"
     },
     {
       "repo": "bonsai/1919",
-      "role": "自治体データ基盤 ― 自治体・地域通信簿",
+      "role": "自治体データ基盤 ― 自治体・地域通信簿【概念クラスDATABASE】",
       "note": "既存repo。自治体マスター、ステークホルダー、文化資源、評価の基盤。窓口情報もここに追記していく",
       "url": "https://github.com/bonsai/1919"
     },
     {
       "repo": "bonsai/open-minyo-collaborators",
-      "role": "協力者データ ― 団体・個人の2層",
+      "role": "協力者データ ― 団体・個人の2層【概念クラスDATABASE】",
       "note": "2026-12-01 新設（private）。bonsai/1919 の構成を真似た協力者マスター",
       "url": "https://github.com/bonsai/open-minyo-collaborators"
     },
     {
       "repo": "bonsai/takarabune",
       "url": "https://github.com/bonsai/takarabune",
-      "role": "出版 ― 宝船 takarabune（民謡を遊ぶ）新規zineの正本（private）。畦道 azemichi（民謡を掘る）とは別ブランド"
+      "role": "出版 ― 宝船 takarabune（民謡を遊ぶ）新規zineの正本（private）。畦道 azemichi（民謡を掘る）とは別ブランド【概念クラスDATABASE】"
     },
     {
       "repo": "bonsai/minyou-de-yoisho",
       "url": "https://github.com/bonsai/minyou-de-yoisho",
-      "role": "聞く ― ポッドキャスト「民謡でよいしょー」案件の正本（private）。proposal.md が企画書md正本"
+      "role": "聞く ― ポッドキャスト「民謡でよいしょー」案件の正本（private）。proposal.md が企画書md正本【概念クラスDATABASE】"
     },
     {
       "repo": "bonsai/psyche-effect",
       "url": "https://github.com/bonsai/psyche-effect",
-      "role": "見る ― サイケ民謡（民謡データからのグラフィック映像）と動画エフェクト"
+      "role": "見る ― サイケ民謡（民謡データからのグラフィック映像）と動画エフェクト【概念クラスDATABASE】"
     },
     {
       "repo": "bonsai/minyo-quest",
       "url": "https://github.com/bonsai/minyo-quest",
-      "role": "アプリ ― ミンヨウクエスト（リアル旅）の UI",
+      "role": "アプリ ― ミンヨウクエスト（リアル旅）の UI【UI実装】",
       "note": "openMinyo demo のクエストUIを分離（#110/#114、2026-12-22 ユーザー確定）。リアル旅・実到着はGPS判定（minyo-radar）と分離。クイズ正答での「里」進行はデモ用の疑似表示（#101）。問題データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
     },
     {
       "repo": "bonsai/minyo-db",
       "url": "https://github.com/bonsai/minyo-db",
-      "role": "データ ― 共通文化データ（民謡DB）の正本。スコア・メタデータ・イベント地理データを集約",
+      "role": "データ ― 共通文化データ（民謡DB）の正本。スコア・メタデータ・イベント地理データを集約。【概念クラスDATABASE】",
       "note": "2026-12-25 独立repoとして復活・data/sources に共通文化データ正本を投入。uses: 47・zenkoku-seiha・minyo-radar が minyo-db:<パス> で参照",
       "public_data": "data/sources/{nichimin,bodik-scan-20261225,kainan-302023}+Kaggle CSV"
     },
     {
       "repo": "bonsai/minyo-biz",
-      "role": "ビジネス ― ブランド名・活動名・ビジネスプランの台帳（主催・プロダクション・カナル系・ユニット・民謡ブランド）",
+      "role": "ビジネス ― ブランド名・活動名・ビジネスプランの台帳（主催・プロダクション・カナル系・ユニット・民謡ブランド）【概念クラスDATABASE】",
       "url": "https://github.com/bonsai/minyo-biz",
       "note": "ブランド・活動名の正本。brand-list.md・activity-names.md が正本。対外資料ではヨコウチリサーチ・横内企画は封印中。2026-12-22 repo-map 登録"
     },
@@ -169,14 +171,14 @@
       "name": "ゲームスゴロク（バーチャル専用）",
       "type": "アプリ（盤面ゲーム）",
       "repo": "bonsai/minyo-sugoroku",
-      "role": "アプリ ― ゲームスゴロク（バーチャル専用）の UI",
+      "role": "アプリ ― ゲームスゴロク（バーチャル専用）の UI【UI実装】",
       "url": "https://github.com/bonsai/minyo-sugoroku",
       "note": "openMinyo demo の旅双六UIを分離（#110/#113、2026-12-22 ユーザー確定）。バーチャル専用・実到着はGPS判定（minyo-radar）と分離。盤面データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
     },
     {
       "repo": "bonsai/47",
       "url": "https://github.com/bonsai/47",
-      "role": "通信簿 ― 47都道府県の民謡通信簿（自治体ごとの「あるのに流通していない」詰まりを同じ物差しで測る）母艦repo",
+      "role": "通信簿 ― 47都道府県の民謡通信簿（自治体ごとの「あるのに流通していない」詰まりを同じ物差しで測る）母艦repo。【概念クラスDATABASE】",
       "public_data": "scores/SUMMARY-47.md、prefectures.md、STANDARD.md（6軸スコアリング）",
       "note": "2026-12-25 登録。データは minyo-db:data/sources を uses 参照（疎結合）"
     }
