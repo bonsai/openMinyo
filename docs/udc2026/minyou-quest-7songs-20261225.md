@@ -14,6 +14,7 @@
 > - 和歌山版7曲（加点式採点で50曲から選抜）: 高野馬子唄／根来の子守唄／大窪の地搗唄／日高川甚句／岩代の子踊り「千本桜」／鯨踊り／串本節
 > - 採点表: `minyo-radar/docs/04-data/wakayama-7-selection-scorecard-20261225.md`
 > - データ: `quest7-wakayama7.json`（郵便番号・住所・バス停・施設・情報源地点・県アーカイブの `listen` 付き）
+> - **正本repo**: `bonsai/minyo-quest`（`public/quest7.html`・`public/data/quest7-wakayama7.json`・`src/worker.js`・`wrangler.toml`／Cloudflare Workers対応）
 > - 提出URL: `https://minyo-quest-wakayama.vonsai-apps.workers.dev/quest7`
 > - 全国版（デモ）: 同ヘッダーの「全国版（デモ）」タブ（`?data=quest7`）
 > - 実装済み: ヴァーチャルツアー（和歌山県輪郭SVG＋7地点・現地に行けなくても学べる・🎬ムービー作成で約32秒のWebM書き出し／移動はゆっくり2.2秒＋滞在2.2秒）、🎬統合ムービー（機能説明10秒＋sim-gps体験風12秒＋ヴァーチャルツアー約29秒＝約51秒WebM，機能説明動画と体験風動画を結合）、郵便番号→フル住所・緯度経度API（`/api/geo`）、公開スポットAPI（`/api/spots`）、置き手紙（地点のつぶやき・`/letters`・quest7「置き手紙」タブ・半径500m以内だけ読める・sim-gps仮想GPS自動10倍速）、`minyo-map` 新レイヤー `wakayama-gochi-7`（7曲＋情報源地点）

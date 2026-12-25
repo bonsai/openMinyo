@@ -151,8 +151,9 @@
     {
       "repo": "bonsai/minyo-quest",
       "url": "https://github.com/bonsai/minyo-quest",
-      "role": "アプリ ― ミンヨウクエスト（リアル旅）の UI【UI実装】",
-      "note": "openMinyo demo のクエストUIを分離（#110/#114、2026-12-22 ユーザー確定）。リアル旅・実到着はGPS判定（minyo-radar）と分離。クイズ正答での「里」進行はデモ用の疑似表示（#101）。問題データは共通文化データの暫定スナップショット（正本: kaidou-minyou=場所 / zenkoku-seiha=曲と骨）。2026-12-22 登録"
+      "role": "アプリ ― ミンヨウをあつめるクエストの正本（和歌山版・全国版デモ）【UI実装＋CFW】",
+      "public_data": "public/data/quest7-wakayama7.json（和歌山7曲）・quest7-wakayama.json（和歌山50地点）・quest7.json（全国版デモ）／public/quest7.html／src/worker.js",
+      "note": "2026-12-25 ミンヨウクエストの正本repo。和歌山版（既定・7曲）＋全国版（デモ）を提供。Cloudflare Workers 対応（wrangler.toml・name=minyo-quest-wakayama・公開API /api/spots /api/geo /letters）。旧quest.html/js/tsは legacy/ にアーカイブ。提出URL: https://minyo-quest-wakayama.vonsai-apps.workers.dev/quest7"
     },
     {
       "repo": "bonsai/minyo-db",
