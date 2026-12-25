@@ -69,10 +69,10 @@
   ],
   "repos": [
     {
-      "repo": "bonsai/open-minyo-org",
-      "role": "団体 ― 任意団体オープンミンヨウの正本（理念・規約・名簿・活動報告・ブランド）【概念クラスDATABASE】",
-      "url": "https://github.com/bonsai/open-minyo-org",
-      "note": "2026-12-22 新設。団体としての正本。プロジェクト管理は minyou-projects、実装は各 repo。ブランドは minyo-biz が独立して管理。"
+      "repo": "bonsai/minyou-projects",
+      "role": "団体兼ハブ ― 任意団体オープンミンヨウの正本（docs/org/：理念・規約・名簿・活動報告）と計画・設計・登録簿【概念クラスDATABASE】",
+      "url": "https://github.com/bonsai/minyou-projects",
+      "note": "旧 bonsai/open-minyo-org は 2026-12-25 に docs/org/ へ吸収・廃止。プロジェクト管理と実装は各 repo。ブランドは minyo-biz が独立して管理。"
     },
     {
       "repo": "bonsai/minyou-projects",
