@@ -9,7 +9,7 @@
 - **ゲームスゴロク（バーチャル専用）**: [bonsai/minyo-sugoroku](https://github.com/bonsai/minyo-sugoroku)
 - **ミンヨウクエスト**: [bonsai/minyo-quest](https://github.com/bonsai/minyo-quest)
 - **共通文化データ**: minyou-projects 内 `minyo-db/`
-- **企画・提出資料（非公開）**: bonsai/open-minyo-private
+- **企画・提出資料**: minyou-projects 内 `docs/proposal/`・`docs/udc2026/`（旧 bonsai/open-minyo-private は 2026-12-25 に本リポジトリへ吸収・廃止）
 
 ## このリポジトリに残っているもの
 
