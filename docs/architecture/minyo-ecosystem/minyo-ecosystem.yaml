@@ -1,0 +1,427 @@
+meta:
+  title: MINYO ECOSYSTEM
+  title_ja: 民謡エコシステム — repo / プロジェクト関係図
+  date: '2026-12-25'
+  author: 任意団体オープンミンヨウ
+  source_svg: minyo-ecosystem.svg
+  source_readme: README.md
+  repo_existence_checked: 2026-12-25 (gh repo list bonsai)
+  relevance_basis: データ依存・導線・担い手の近さ
+  edge_direction: SVGの線の始点→終点（左列→右列、ハブ→各企画）。依存方向の厳密な定義ではなく関係の向き
+  counts:
+    nodes: 27
+    edges: 26
+relevance_scale:
+- value: 5
+  label: 核・直接依存
+- value: 4
+  label: 強い導線
+- value: 3
+  label: 参照・派生
+- value: 2
+  label: 構想・弱い
+- value: null
+  label: 破線＝間接参照 (edges[].indirect=true)
+layers:
+- id: data-foundation
+  label: DATA FOUNDATION
+  label_ja: データ基盤
+- id: core
+  label: CORE — NOW
+  label_ja: 現在の3本＋ハブ
+- id: experience
+  label: EXPERIENCE
+  label_ja: 体験・入口（探す／参る）
+- id: media-community
+  label: MEDIA / COMMUNITY
+  label_ja: 媒体・担い手（読む／聞く）
+- id: support
+  label: SUPPORT
+  label_ja: 支える基盤
+current_projects:
+- minyo-map
+- bon-bone
+- '47'
+nodes:
+- id: minyo-db
+  repo: bonsai/minyo-db
+  repos:
+  - bonsai/minyo-db
+  layer: data-foundation
+  relevance: 5
+  description: 曲DB・イベント・スコア
+  note: 正本データ
+  current_project: false
+  order_in_layer: 1
+- id: kaidou-minyou
+  repo: bonsai/kaidou-minyou
+  repos:
+  - bonsai/kaidou-minyou
+  layer: data-foundation
+  relevance: 5
+  description: スポット・座標の正本
+  note: 47県スポット
+  current_project: false
+  order_in_layer: 2
+- id: minyo-report-card-db
+  repo: bonsai/minyo-report-card-db
+  repos:
+  - bonsai/minyo-report-card-db
+  layer: data-foundation
+  relevance: 4
+  description: 通信簿DB 115自治体
+  note: 和歌山・奈良・大阪
+  current_project: false
+  order_in_layer: 3
+- id: minyo-paper-survey
+  repo: bonsai/minyo-paper-survey
+  repos:
+  - bonsai/minyo-paper-survey
+  layer: data-foundation
+  relevance: 3
+  description: 論文・文献サーベイ
+  note: 根拠づくり
+  current_project: false
+  order_in_layer: 4
+- id: '1919'
+  repo: bonsai/1919
+  repos:
+  - bonsai/1919
+  layer: data-foundation
+  relevance: 3
+  description: 原発距離・自治体基盤
+  note: 地域の文脈
+  current_project: false
+  order_in_layer: 5
+- id: open-minyo-collaborators
+  repo: bonsai/open-minyo-collaborators
+  repos:
+  - bonsai/open-minyo-collaborators
+  layer: data-foundation
+  relevance: 3
+  description: 協力者データ
+  note: 担い手台帳
+  current_project: false
+  order_in_layer: 6
+- id: minyou-projects
+  repo: bonsai/minyou-projects
+  repos:
+  - bonsai/minyou-projects
+  layer: core
+  relevance: 5
+  description: ハブ・登録簿・企画管理
+  note: OPEN MINYO 本体
+  current_project: false
+  order_in_layer: 1
+- id: minyo-map
+  repo: bonsai/minyo-map
+  repos:
+  - bonsai/minyo-map
+  layer: core
+  relevance: 5
+  description: 民謡マップ（共通地図）
+  note: ★現在の企画 1
+  current_project: true
+  order_in_layer: 2
+- id: bon-bone
+  repo: bonsai/bon-bone
+  repos:
+  - bonsai/bon-bone
+  layer: core
+  relevance: 5
+  description: 盆ボーン（踊りの棋譜）
+  note: ★現在の企画 2
+  current_project: true
+  order_in_layer: 3
+- id: '47'
+  repo: bonsai/47
+  repos:
+  - bonsai/47
+  layer: core
+  relevance: 5
+  description: 通信簿・無形文化47県
+  note: ★現在の企画 3
+  current_project: true
+  order_in_layer: 4
+- id: minyo-quest
+  repo: bonsai/minyo-quest
+  repos:
+  - bonsai/minyo-quest
+  layer: core
+  relevance: 4
+  description: ミンヨウクエスト
+  note: ゲームの核
+  current_project: false
+  order_in_layer: 5
+- id: minyo-radar
+  repo: bonsai/minyo-radar
+  repos:
+  - bonsai/minyo-radar
+  layer: experience
+  relevance: 5
+  description: レーダー・現地誘導
+  note: 30km圏・たぬき案内
+  current_project: false
+  order_in_layer: 1
+- id: minyo-navi
+  repo: bonsai/minyo-navi
+  repos:
+  - bonsai/minyo-navi
+  layer: experience
+  relevance: 4
+  description: 対話ナビ・現地歩き
+  note: 一般参加者の入口
+  current_project: false
+  order_in_layer: 2
+- id: minyo-sugoroku
+  repo: bonsai/minyo-sugoroku
+  repos:
+  - bonsai/minyo-sugoroku
+  layer: experience
+  relevance: 4
+  description: 旅双六（GPSなし代替）
+  note: バーチャル旅
+  current_project: false
+  order_in_layer: 3
+- id: neo-minyo-map
+  repo: bonsai/neo-minyo-map
+  repos:
+  - bonsai/neo-minyo-map
+  layer: experience
+  relevance: 3
+  description: ネオ民謡マップ 60曲
+  note: 新民謡の地図
+  current_project: false
+  order_in_layer: 4
+- id: minyo-go-bon-go
+  repo: bonsai/minyo-go / bon-go
+  repos:
+  - bonsai/minyo-go
+  - bonsai/bon-go
+  layer: experience
+  relevance: 2
+  description: 捕獲・収集ゲーム案
+  note: 構想段階
+  current_project: false
+  order_in_layer: 5
+- id: utage
+  repo: bonsai/utage
+  repos:
+  - bonsai/utage
+  layer: media-community
+  relevance: 4
+  description: うたとフードとトーク
+  note: 47章の宴
+  current_project: false
+  order_in_layer: 1
+- id: zenkoku-seiha
+  repo: bonsai/zenkoku-seiha
+  repos:
+  - bonsai/zenkoku-seiha
+  layer: media-community
+  relevance: 4
+  description: 全国制覇・行脚行商
+  note: 県別プレイリスト
+  current_project: false
+  order_in_layer: 2
+- id: minyou-de-yoisho
+  repo: bonsai/minyou-de-yoisho
+  repos:
+  - bonsai/minyou-de-yoisho
+  layer: media-community
+  relevance: 4
+  description: 民謡でよいしょー
+  note: ポッドキャスト
+  current_project: false
+  order_in_layer: 3
+- id: min-yoh-abc
+  repo: bonsai/min-yoh-abc
+  repos:
+  - bonsai/min-yoh-abc
+  layer: media-community
+  relevance: 3
+  description: ZINE MIN'YO ABC
+  note: 月刊ジン
+  current_project: false
+  order_in_layer: 4
+- id: azemichi
+  repo: bonsai/azemichi
+  repos:
+  - bonsai/azemichi
+  layer: media-community
+  relevance: 3
+  description: 畦道（民謡を掘る）
+  note: 読みもの
+  current_project: false
+  order_in_layer: 5
+- id: neo-minyo-land
+  repo: bonsai/neo-minyo-land
+  repos:
+  - bonsai/neo-minyo-land
+  layer: media-community
+  relevance: 3
+  description: ネオ民謡ランド
+  note: メディア局
+  current_project: false
+  order_in_layer: 6
+- id: open-minyo-org
+  repo: bonsai/open-minyo-org
+  repos:
+  - bonsai/open-minyo-org
+  layer: support
+  relevance: 4
+  description: null
+  note: null
+  current_project: false
+  order_in_layer: 1
+- id: minyo-biz
+  repo: bonsai/minyo-biz
+  repos:
+  - bonsai/minyo-biz
+  layer: support
+  relevance: 3
+  description: null
+  note: null
+  current_project: false
+  order_in_layer: 2
+- id: minyou
+  repo: bonsai/minyou
+  repos:
+  - bonsai/minyou
+  layer: support
+  relevance: 3
+  description: null
+  note: null
+  current_project: false
+  order_in_layer: 3
+- id: voice-genre-clusters
+  repo: bonsai/voice-genre-clusters
+  repos:
+  - bonsai/voice-genre-clusters
+  layer: support
+  relevance: 2
+  description: null
+  note: null
+  current_project: false
+  order_in_layer: 4
+- id: wakayama-radar
+  repo: bonsai/wakayama-radar
+  repos:
+  - bonsai/wakayama-radar
+  layer: support
+  relevance: 3
+  description: null
+  note: null
+  current_project: false
+  order_in_layer: 5
+edges:
+- from: minyo-db
+  to: minyo-map
+  relevance: 5
+  indirect: false
+- from: kaidou-minyou
+  to: minyo-map
+  relevance: 5
+  indirect: false
+- from: minyo-db
+  to: '47'
+  relevance: 4
+  indirect: false
+- from: minyo-report-card-db
+  to: '47'
+  relevance: 5
+  indirect: false
+- from: kaidou-minyou
+  to: minyo-radar
+  relevance: 5
+  indirect: false
+- from: minyo-db
+  to: minyo-radar
+  relevance: 4
+  indirect: false
+- from: minyo-paper-survey
+  to: '47'
+  relevance: 3
+  indirect: true
+- from: '1919'
+  to: '47'
+  relevance: 3
+  indirect: true
+- from: minyou-projects
+  to: minyo-map
+  relevance: 5
+  indirect: false
+- from: minyou-projects
+  to: bon-bone
+  relevance: 5
+  indirect: false
+- from: minyou-projects
+  to: '47'
+  relevance: 5
+  indirect: false
+- from: minyo-map
+  to: minyo-radar
+  relevance: 5
+  indirect: false
+- from: minyo-map
+  to: neo-minyo-map
+  relevance: 3
+  indirect: true
+- from: bon-bone
+  to: minyo-radar
+  relevance: 3
+  indirect: true
+- from: minyo-quest
+  to: minyo-radar
+  relevance: 5
+  indirect: false
+- from: minyo-quest
+  to: minyo-sugoroku
+  relevance: 4
+  indirect: false
+- from: '47'
+  to: minyo-radar
+  relevance: 4
+  indirect: true
+- from: minyo-radar
+  to: minyo-navi
+  relevance: 4
+  indirect: false
+- from: minyo-radar
+  to: utage
+  relevance: 3
+  indirect: true
+- from: minyo-map
+  to: zenkoku-seiha
+  relevance: 3
+  indirect: true
+- from: zenkoku-seiha
+  to: utage
+  relevance: 4
+  indirect: false
+- from: minyou-de-yoisho
+  to: utage
+  relevance: 3
+  indirect: true
+- from: neo-minyo-land
+  to: min-yoh-abc
+  relevance: 3
+  indirect: true
+- from: open-minyo-collaborators
+  to: minyou-de-yoisho
+  relevance: 3
+  indirect: true
+- from: minyo-db
+  to: zenkoku-seiha
+  relevance: 4
+  indirect: true
+- from: bon-bone
+  to: minyou-de-yoisho
+  relevance: 2
+  indirect: true
+core_relations:
+- ハブ bonsai/minyou-projects が登録簿・企画管理の正本、各repoへ疎結合
+- bonsai/minyo-db（曲）と bonsai/kaidou-minyou（スポット座標）が全体験のデータ源
+- bonsai/47 通信簿は bonsai/minyo-report-card-db と BODIK 実測を材料に「ないことを可視化」し、公開インセンティブを作る
+- 体験側 bonsai/minyo-radar / bonsai/minyo-quest / bonsai/minyo-sugoroku は同じスポット・曲データを別導線で使う
+- 媒体側 bonsai/utage / bonsai/zenkoku-seiha / bonsai/minyou-de-yoisho は担い手と観客を増やす入口

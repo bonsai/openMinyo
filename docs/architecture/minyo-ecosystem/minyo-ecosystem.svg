@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1188" viewBox="0 0 1680 1188" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<rect width="1680" height="1188" fill="#fdf8ee"/>
+<text x="48" y="62" font-size="44" font-weight="800" fill="#222">MINYO ECOSYSTEM</text>
+<text x="50" y="100" font-size="21" fill="#555">民謡エコシステム — repo / プロジェクト関係図　線の太さ＝関連度（データ依存・導線・担い手の近さ）</text>
+<text x="1632" y="62" font-size="18" text-anchor="end" fill="#888">2026-12-25</text>
+<text x="1632" y="92" font-size="16" text-anchor="end" fill="#888">文責：任意団体オープンミンヨウ</text>
+<rect x="48" y="118" width="372" height="24" rx="6" fill="#2e7d6b"/>
+<text x="60" y="135" font-size="15" font-weight="700" fill="#fff">DATA FOUNDATION　データ基盤</text>
+<rect x="468" y="118" width="372" height="24" rx="6" fill="#c0392b"/>
+<text x="480" y="135" font-size="15" font-weight="700" fill="#fff">CORE — NOW　現在の3本＋ハブ</text>
+<rect x="888" y="118" width="372" height="24" rx="6" fill="#2471a3"/>
+<text x="900" y="135" font-size="15" font-weight="700" fill="#fff">EXPERIENCE　体験・入口（探す／参る）</text>
+<rect x="1308" y="118" width="324" height="24" rx="6" fill="#7d3c98"/>
+<text x="1320" y="135" font-size="15" font-weight="700" fill="#fff">MEDIA / COMMUNITY　媒体・担い手（読む／聞く）</text>
+<path d="M420,202.0 C444.0,202.0 444.0,328.0 468,328.0" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M420,328.0 C444.0,328.0 444.0,328.0 468,328.0" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M420,202.0 C444.0,202.0 444.0,580.0 468,580.0" fill="none" stroke="#2471a3" stroke-width="6.4" opacity="0.55"/>
+<path d="M420,454.0 C444.0,454.0 444.0,580.0 468,580.0" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M420,328.0 C654.0,328.0 654.0,202.0 888,202.0" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M420,202.0 C654.0,202.0 654.0,202.0 888,202.0" fill="none" stroke="#2471a3" stroke-width="6.4" opacity="0.55"/>
+<path d="M420,580.0 C444.0,580.0 444.0,580.0 468,580.0" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M420,706.0 C444.0,706.0 444.0,580.0 468,580.0" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M654.0,254 C654.0,254 654.0,276 654.0,276" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M654.0,254 C654.0,254 654.0,402 654.0,402" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M654.0,254 C654.0,254 654.0,528 654.0,528" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M840,328.0 C864.0,328.0 864.0,202.0 888,202.0" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M840,328.0 C864.0,328.0 864.0,580.0 888,580.0" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M840,454.0 C864.0,454.0 864.0,202.0 888,202.0" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M840,706.0 C864.0,706.0 864.0,202.0 888,202.0" fill="none" stroke="#c0392b" stroke-width="8.0" opacity="0.55"/>
+<path d="M840,706.0 C864.0,706.0 864.0,454.0 888,454.0" fill="none" stroke="#2471a3" stroke-width="6.4" opacity="0.55"/>
+<path d="M840,580.0 C864.0,580.0 864.0,202.0 888,202.0" fill="none" stroke="#2471a3" stroke-width="6.4" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M1074.0,254 C1074.0,254 1074.0,276 1074.0,276" fill="none" stroke="#2471a3" stroke-width="6.4" opacity="0.55"/>
+<path d="M1260,202.0 C1284.0,202.0 1284.0,202.0 1308,202.0" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M840,328.0 C1074.0,328.0 1074.0,328.0 1308,328.0" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M1470.0,380 C1470.0,380 1470.0,150 1470.0,150" fill="none" stroke="#2471a3" stroke-width="6.4" opacity="0.55"/>
+<path d="M1470.0,506 C1470.0,506 1470.0,150 1470.0,150" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M1470.0,884 C1470.0,884 1470.0,528 1470.0,528" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M420,832.0 C864.0,832.0 864.0,454.0 1308,454.0" fill="none" stroke="#95a5a6" stroke-width="4.800000000000001" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M420,202.0 C864.0,202.0 864.0,328.0 1308,328.0" fill="none" stroke="#2471a3" stroke-width="6.4" opacity="0.55" stroke-dasharray="7 6"/>
+<path d="M840,454.0 C1074.0,454.0 1074.0,454.0 1308,454.0" fill="none" stroke="#d5d8dc" stroke-width="3.2" opacity="0.55" stroke-dasharray="7 6"/>
+<rect x="48" y="150" width="372" height="104" rx="14" fill="#ffffff" stroke="#2e7d6b" stroke-width="2"/>
+<circle cx="386" cy="180" r="19" fill="#2e7d6b"/>
+<text x="386" y="187" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">5</text>
+<text x="64" y="184" font-size="20" font-weight="800" fill="#222">bonsai/minyo-db</text>
+<text x="64" y="213" font-size="19" fill="#333">曲DB・イベント・スコア</text>
+<text x="64" y="239" font-size="16" fill="#777">正本データ</text>
+<rect x="48" y="276" width="372" height="104" rx="14" fill="#ffffff" stroke="#2e7d6b" stroke-width="2"/>
+<circle cx="386" cy="306" r="19" fill="#2e7d6b"/>
+<text x="386" y="313" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">5</text>
+<text x="64" y="310" font-size="20" font-weight="800" fill="#222">bonsai/kaidou-minyou</text>
+<text x="64" y="339" font-size="19" fill="#333">スポット・座標の正本</text>
+<text x="64" y="365" font-size="16" fill="#777">47県スポット</text>
+<rect x="48" y="402" width="372" height="104" rx="14" fill="#ffffff" stroke="#2e7d6b" stroke-width="2"/>
+<circle cx="386" cy="432" r="19" fill="#2e7d6b"/>
+<text x="386" y="439" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">4</text>
+<text x="64" y="436" font-size="20" font-weight="800" fill="#222">bonsai/minyo-report-card-db</text>
+<text x="64" y="465" font-size="19" fill="#333">通信簿DB 115自治体</text>
+<text x="64" y="491" font-size="16" fill="#777">和歌山・奈良・大阪</text>
+<rect x="48" y="528" width="372" height="104" rx="14" fill="#ffffff" stroke="#2e7d6b" stroke-width="2"/>
+<circle cx="386" cy="558" r="19" fill="#2e7d6b"/>
+<text x="386" y="565" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">3</text>
+<text x="64" y="562" font-size="20" font-weight="800" fill="#222">bonsai/minyo-paper-survey</text>
+<text x="64" y="591" font-size="19" fill="#333">論文・文献サーベイ</text>
+<text x="64" y="617" font-size="16" fill="#777">根拠づくり</text>
+<rect x="48" y="654" width="372" height="104" rx="14" fill="#ffffff" stroke="#2e7d6b" stroke-width="2"/>
+<circle cx="386" cy="684" r="19" fill="#2e7d6b"/>
+<text x="386" y="691" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">3</text>
+<text x="64" y="688" font-size="20" font-weight="800" fill="#222">bonsai/1919</text>
+<text x="64" y="717" font-size="19" fill="#333">原発距離・自治体基盤</text>
+<text x="64" y="743" font-size="16" fill="#777">地域の文脈</text>
+<rect x="48" y="780" width="372" height="104" rx="14" fill="#ffffff" stroke="#2e7d6b" stroke-width="2"/>
+<circle cx="386" cy="810" r="19" fill="#2e7d6b"/>
+<text x="386" y="817" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">3</text>
+<text x="64" y="814" font-size="20" font-weight="800" fill="#222">bonsai/open-minyo-collaborators</text>
+<text x="64" y="843" font-size="19" fill="#333">協力者データ</text>
+<text x="64" y="869" font-size="16" fill="#777">担い手台帳</text>
+<rect x="468" y="150" width="372" height="104" rx="14" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<circle cx="806" cy="180" r="19" fill="#c0392b"/>
+<text x="806" y="187" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">5</text>
+<text x="484" y="184" font-size="20" font-weight="800" fill="#222">bonsai/minyou-projects</text>
+<text x="484" y="213" font-size="19" fill="#333">ハブ・登録簿・企画管理</text>
+<text x="484" y="239" font-size="16" fill="#777">OPEN MINYO 本体</text>
+<rect x="468" y="276" width="372" height="104" rx="14" fill="#fff3e0" stroke="#c0392b" stroke-width="4"/>
+<circle cx="806" cy="306" r="19" fill="#c0392b"/>
+<text x="806" y="313" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">5</text>
+<text x="484" y="310" font-size="20" font-weight="800" fill="#222">bonsai/minyo-map</text>
+<text x="484" y="339" font-size="19" fill="#333">民謡マップ（共通地図）</text>
+<text x="484" y="365" font-size="16" fill="#777">★現在の企画 1</text>
+<rect x="468" y="402" width="372" height="104" rx="14" fill="#fff3e0" stroke="#c0392b" stroke-width="4"/>
+<circle cx="806" cy="432" r="19" fill="#c0392b"/>
+<text x="806" y="439" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">5</text>
+<text x="484" y="436" font-size="20" font-weight="800" fill="#222">bonsai/bon-bone</text>
+<text x="484" y="465" font-size="19" fill="#333">盆ボーン（踊りの棋譜）</text>
+<text x="484" y="491" font-size="16" fill="#777">★現在の企画 2</text>
+<rect x="468" y="528" width="372" height="104" rx="14" fill="#fff3e0" stroke="#c0392b" stroke-width="4"/>
+<circle cx="806" cy="558" r="19" fill="#c0392b"/>
+<text x="806" y="565" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">5</text>
+<text x="484" y="562" font-size="20" font-weight="800" fill="#222">bonsai/47</text>
+<text x="484" y="591" font-size="19" fill="#333">通信簿・無形文化47県</text>
+<text x="484" y="617" font-size="16" fill="#777">★現在の企画 3</text>
+<rect x="468" y="654" width="372" height="104" rx="14" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<circle cx="806" cy="684" r="19" fill="#c0392b"/>
+<text x="806" y="691" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">4</text>
+<text x="484" y="688" font-size="20" font-weight="800" fill="#222">bonsai/minyo-quest</text>
+<text x="484" y="717" font-size="19" fill="#333">ミンヨウクエスト</text>
+<text x="484" y="743" font-size="16" fill="#777">ゲームの核</text>
+<rect x="888" y="150" width="372" height="104" rx="14" fill="#ffffff" stroke="#2471a3" stroke-width="2"/>
+<circle cx="1226" cy="180" r="19" fill="#2471a3"/>
+<text x="1226" y="187" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">5</text>
+<text x="904" y="184" font-size="20" font-weight="800" fill="#222">bonsai/minyo-radar</text>
+<text x="904" y="213" font-size="19" fill="#333">レーダー・現地誘導</text>
+<text x="904" y="239" font-size="16" fill="#777">30km圏・たぬき案内</text>
+<rect x="888" y="276" width="372" height="104" rx="14" fill="#ffffff" stroke="#2471a3" stroke-width="2"/>
+<circle cx="1226" cy="306" r="19" fill="#2471a3"/>
+<text x="1226" y="313" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">4</text>
+<text x="904" y="310" font-size="20" font-weight="800" fill="#222">bonsai/minyo-navi</text>
+<text x="904" y="339" font-size="19" fill="#333">対話ナビ・現地歩き</text>
+<text x="904" y="365" font-size="16" fill="#777">一般参加者の入口</text>
+<rect x="888" y="402" width="372" height="104" rx="14" fill="#ffffff" stroke="#2471a3" stroke-width="2"/>
+<circle cx="1226" cy="432" r="19" fill="#2471a3"/>
+<text x="1226" y="439" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">4</text>
+<text x="904" y="436" font-size="20" font-weight="800" fill="#222">bonsai/minyo-sugoroku</text>
+<text x="904" y="465" font-size="19" fill="#333">旅双六（GPSなし代替）</text>
+<text x="904" y="491" font-size="16" fill="#777">バーチャル旅</text>
+<rect x="888" y="528" width="372" height="104" rx="14" fill="#ffffff" stroke="#2471a3" stroke-width="2"/>
+<circle cx="1226" cy="558" r="19" fill="#2471a3"/>
+<text x="1226" y="565" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">3</text>
+<text x="904" y="562" font-size="20" font-weight="800" fill="#222">bonsai/neo-minyo-map</text>
+<text x="904" y="591" font-size="19" fill="#333">ネオ民謡マップ 60曲</text>
+<text x="904" y="617" font-size="16" fill="#777">新民謡の地図</text>
+<rect x="888" y="654" width="372" height="104" rx="14" fill="#ffffff" stroke="#2471a3" stroke-width="2"/>
+<circle cx="1226" cy="684" r="19" fill="#2471a3"/>
+<text x="1226" y="691" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">2</text>
+<text x="904" y="688" font-size="20" font-weight="800" fill="#222">bonsai/minyo-go / bon-go</text>
+<text x="904" y="717" font-size="19" fill="#333">捕獲・収集ゲーム案</text>
+<text x="904" y="743" font-size="16" fill="#777">構想段階</text>
+<rect x="1308" y="150" width="324" height="104" rx="14" fill="#ffffff" stroke="#7d3c98" stroke-width="2"/>
+<circle cx="1598" cy="180" r="19" fill="#7d3c98"/>
+<text x="1598" y="187" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">4</text>
+<text x="1324" y="184" font-size="20" font-weight="800" fill="#222">bonsai/utage</text>
+<text x="1324" y="213" font-size="19" fill="#333">うたとフードとトーク</text>
+<text x="1324" y="239" font-size="16" fill="#777">47章の宴</text>
+<rect x="1308" y="276" width="324" height="104" rx="14" fill="#ffffff" stroke="#7d3c98" stroke-width="2"/>
+<circle cx="1598" cy="306" r="19" fill="#7d3c98"/>
+<text x="1598" y="313" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">4</text>
+<text x="1324" y="310" font-size="20" font-weight="800" fill="#222">bonsai/zenkoku-seiha</text>
+<text x="1324" y="339" font-size="19" fill="#333">全国制覇・行脚行商</text>
+<text x="1324" y="365" font-size="16" fill="#777">県別プレイリスト</text>
+<rect x="1308" y="402" width="324" height="104" rx="14" fill="#ffffff" stroke="#7d3c98" stroke-width="2"/>
+<circle cx="1598" cy="432" r="19" fill="#7d3c98"/>
+<text x="1598" y="439" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">4</text>
+<text x="1324" y="436" font-size="20" font-weight="800" fill="#222">bonsai/minyou-de-yoisho</text>
+<text x="1324" y="465" font-size="19" fill="#333">民謡でよいしょー</text>
+<text x="1324" y="491" font-size="16" fill="#777">ポッドキャスト</text>
+<rect x="1308" y="528" width="324" height="104" rx="14" fill="#ffffff" stroke="#7d3c98" stroke-width="2"/>
+<circle cx="1598" cy="558" r="19" fill="#7d3c98"/>
+<text x="1598" y="565" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">3</text>
+<text x="1324" y="562" font-size="20" font-weight="800" fill="#222">bonsai/min-yoh-abc</text>
+<text x="1324" y="591" font-size="19" fill="#333">ZINE MIN&#x27;YO ABC</text>
+<text x="1324" y="617" font-size="16" fill="#777">月刊ジン</text>
+<rect x="1308" y="654" width="324" height="104" rx="14" fill="#ffffff" stroke="#7d3c98" stroke-width="2"/>
+<circle cx="1598" cy="684" r="19" fill="#7d3c98"/>
+<text x="1598" y="691" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">3</text>
+<text x="1324" y="688" font-size="20" font-weight="800" fill="#222">bonsai/azemichi</text>
+<text x="1324" y="717" font-size="19" fill="#333">畦道（民謡を掘る）</text>
+<text x="1324" y="743" font-size="16" fill="#777">読みもの</text>
+<rect x="1308" y="780" width="324" height="104" rx="14" fill="#ffffff" stroke="#7d3c98" stroke-width="2"/>
+<circle cx="1598" cy="810" r="19" fill="#7d3c98"/>
+<text x="1598" y="817" font-size="19" font-weight="800" text-anchor="middle" fill="#fff">3</text>
+<text x="1324" y="814" font-size="20" font-weight="800" fill="#222">bonsai/neo-minyo-land</text>
+<text x="1324" y="843" font-size="19" fill="#333">ネオ民謡ランド</text>
+<text x="1324" y="869" font-size="16" fill="#777">メディア局</text>
+<rect x="48" y="1002" width="1584" height="92" rx="14" fill="#f4ecf7" stroke="#7d3c98" stroke-width="2"/>
+<text x="68" y="1036" font-size="19" font-weight="800" fill="#7d3c98">SUPPORT — 支える基盤</text>
+<text x="68" y="1070" font-size="17" fill="#333">bonsai/open-minyo-org（4）</text>
+<text x="376" y="1070" font-size="17" fill="#333">bonsai/minyo-biz（3）</text>
+<text x="684" y="1070" font-size="17" fill="#333">bonsai/minyou（3）</text>
+<text x="992" y="1070" font-size="17" fill="#333">bonsai/voice-genre-clusters（2）</text>
+<text x="1300" y="1070" font-size="17" fill="#333">bonsai/wakayama-radar（3）</text>
+<text x="48" y="1128" font-size="17" font-weight="700" fill="#333">関連度</text>
+<line x1="130" y1="1122" x2="186" y2="1122" stroke="#c0392b" stroke-width="8.0"/>
+<text x="194" y="1128" font-size="16" fill="#555">5 核・直接依存</text>
+<line x1="430" y1="1122" x2="486" y2="1122" stroke="#2471a3" stroke-width="6.4"/>
+<text x="494" y="1128" font-size="16" fill="#555">4 強い導線</text>
+<line x1="730" y1="1122" x2="786" y2="1122" stroke="#95a5a6" stroke-width="4.800000000000001"/>
+<text x="794" y="1128" font-size="16" fill="#555">3 参照・派生</text>
+<line x1="1030" y1="1122" x2="1086" y2="1122" stroke="#d5d8dc" stroke-width="3.2"/>
+<text x="1094" y="1128" font-size="16" fill="#555">2 構想・弱い</text>
+<text x="1632" y="1128" font-size="15" text-anchor="end" fill="#888">破線＝間接参照　★＝現在の企画3本</text>
+</svg>
