@@ -168,7 +168,7 @@
       ],
       "layer": "core",
       "relevance": 5,
-      "description": "民謡マップ（共通地図）",
+      "description": "民謡・民踊マップ（共通地図・クエスト7曲レイヤー＋置き手紙ポップアップ）",
       "note": "★現在の企画 1",
       "current_project": true,
       "order_in_layer": 2
@@ -233,7 +233,7 @@
       ],
       "layer": "experience",
       "relevance": 4,
-      "description": "対話ナビ・現地歩き",
+      "description": "民謡・民踊ナビ（対話ナビ・クエスト7曲・現地歩き）",
       "note": "一般参加者の入口",
       "current_project": false,
       "order_in_layer": 2
@@ -489,12 +489,8 @@
       "relevance": 5,
       "indirect": false
     },
-    {
-      "from": "minyo-map",
-      "to": "minyo-radar",
-      "relevance": 5,
-      "indirect": false
-    },
+    {"from": "minyo-map", "to": "minyo-radar", "relevance": 5, "indirect": false},
+    {"from": "minyo-map", "to": "minyo-navi", "relevance": 5, "indirect": false},
     {
       "from": "minyo-map",
       "to": "neo-minyo-map",
