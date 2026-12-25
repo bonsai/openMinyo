@@ -89,11 +89,11 @@
       "note": "登録簿は bonsai/minyou-projects の docs/registry/repo-map.json へ移転。モノレポ目録は docs/contents.md"
     },
     {
-      "repo": "bonsai/kaidou-minyou",
-      "url": "https://github.com/bonsai/kaidou-minyou",
-      "role": "場所 ― 民謡スポットと街道ルートのデータ（データの正本）。スカウター（ボイスナビ＝音声ナビ）を統合（voice-navi.html、2026-12-03。奈良データを主対象）。レーダーアプリ本体は bonsai/minyo-radar【概念クラスDATABASE】",
-      "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）",
-      "note": "｜特例: スポットデータ正本（DATABASE）だが音声ナビ voice-navi.html（UI）を同梱。UI側のデータはスナップショット扱い・正本は data/<県>.json"
+      "repo": "bonsai/minyo-navi",
+      "url": "https://github.com/bonsai/minyo-navi",
+      "role": "民謡・民踊ナビ（ボイスナビ）＋場所データ正本 ― 対話・音声ナビ、現地記録、スポット・街道ルートの正本【UI実装＋DATABASE】",
+      "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）／navi-data.js（スナップショット）",
+      "note": "2026-12-25 旧街道民謡(kaidou-minyou)を完全統合（data/*.json・voice-navi.html・検証スクリプトを吸収）。UIは plugin-dialog＋plugin-geo、Worker `/letters` `/notes` `/sessions` `/spots`。クエストは quest7（和歌山版既定・全国版デモ）"
     },
     {
       "repo": "bonsai/zenkoku-seiha",
