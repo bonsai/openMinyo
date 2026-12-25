@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "title": "和歌山民謡プレイリスト候補",
+  "updated": "2026-11-24",
+  "status": "spotify_overview_created_research_continues",
+  "note": "以下は公開音源としてリンクを確認できた候補。実際のSpotify/YouTubeプレイリスト作成はアカウント連携後に行う。曲名が同じでも地域・演唱・編曲が異なるため、県アーカイブの地域資料と照合する。",
+  "platforms": {
+    "spotify": {
+      "playlist_url": "https://open.spotify.com/playlist/3f91N1HpmVikgCal18mxBG",
+      "status": "created"
+    },
+    "youtube": {
+      "playlist_url": null,
+      "status": "source_only_prepared",
+      "source_file": "youtube-playlist-source.json"
+    }
+  },
+  "playlists": [
+    {
+      "id": "wakayama-minyo-all",
+      "title": "和歌山民謡 総覧",
+      "description": "和歌山県内の民謡を地域・演唱者の違いも含めて聴く総覧。",
+      "tracks": [
+        {
+          "title": "串本節／Kushimoto Bushi",
+          "artist": "民謡クルセイダーズ",
+          "spotify_url": "https://open.spotify.com/track/0uFsSRXMwIJ9VhIQFxPkIH",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節 (和歌山)",
+          "artist": "美空ひばり",
+          "spotify_url": "https://open.spotify.com/intl-ja/track/1FwZuRpyKJkAUkXnReptIG",
+          "youtube_url": "https://www.youtube.com/watch?v=wJt2LG9QU_4",
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify and official YouTube track verified"
+        },
+        {
+          "title": "串本節",
+          "artist": "大月みやこ",
+          "spotify_url": "https://open.spotify.com/intl-es/track/2qJsEb4tIBzAtEHcFC4f0N",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節",
+          "artist": "菊地成孔、小田朋美",
+          "spotify_url": "https://open.spotify.com/track/3ZKlLp55btzTtA0HH6D6wa",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本マンボ",
+          "artist": "林伊佐緒",
+          "spotify_url": "https://open.spotify.com/track/0Kfpim9npwwC95fmVfKV3C",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節",
+          "artist": "江利チエミ",
+          "spotify_url": "https://open.spotify.com/track/4WqyD3PIUM4XsenmvqR9dg",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節",
+          "artist": "江利チエミ、東京キューバン・ボーイズ",
+          "spotify_url": "https://open.spotify.com/track/3rM8S430YvSpiMJFiy7bun",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節",
+          "artist": "金沢明子",
+          "spotify_url": "https://open.spotify.com/track/4EZu38ZbRPWEcKTwOnUlTG",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節(和歌山県民謡)",
+          "artist": "ダーク・ダックス",
+          "spotify_url": "https://open.spotify.com/track/4V3gtY4Ugi4jhvg2bALCIR",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節(和歌山県民謡)",
+          "artist": "ペギー葉山",
+          "spotify_url": "https://open.spotify.com/track/6acB6PIvzKH4YpYAa44mTm",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        },
+        {
+          "title": "串本節",
+          "artist": "美空ひばり",
+          "spotify_url": "https://open.spotify.com/track/1rNacn0Xrn9LHN3jU69lEJ",
+          "youtube_url": null,
+          "area": "串本町",
+          "category": "総覧",
+          "evidence": "Spotify track verified"
+        }
+      ]
+    },
+    {
+      "id": "wakayama-sea-port",
+      "title": "和歌山民謡 海・漁・港の唄",
+      "description": "海女、漁撈、港、船、温泉街の唄。",
+      "tracks": [
+        {
+          "title": "串本節(和歌山県民謡)",
+          "artist": "錦美会",
+          "spotify_url": null,
+          "youtube_url": "https://www.youtube.com/watch?v=mLEpcVE7ps4",
+          "area": "串本町",
+          "category": "海・漁・港",
+          "evidence": "YouTube full song with lyrics verified"
+        },
+        {
+          "title": "勝浦節",
+          "artist": "aki tenten",
+          "spotify_url": null,
+          "youtube_url": "https://www.youtube.com/watch?v=RD3mlKIY2sg",
+          "area": "那智勝浦町",
+          "category": "海・漁・港",
+          "evidence": "YouTube performance verified"
+        }
+      ]
+    },
+    {
+      "id": "wakayama-river-mountain-work",
+      "title": "和歌山民謡 山・川・仕事唄",
+      "description": "筏流し、木挽き、馬子、醸造など仕事と移動に結びつく唄。",
+      "tracks": []
+    },
+    {
+      "id": "wakayama-festival-dance",
+      "title": "和歌山民謡 祭り・踊り・口説",
+      "description": "踊り唄、口説、年中行事、地域の祝い唄。",
+      "tracks": []
+    }
+  ],
+  "source_catalog": [
+    {
+      "title": "和歌山県文化情報アーカイブ 和歌山の民謡",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/index.html"
+    },
+    {
+      "title": "串本町 串本節",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/42-407.html"
+    },
+    {
+      "title": "北山村 北山川筏節",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/50-427.html"
+    },
+    {
+      "title": "湯浅町 湯浅醤油造り唄",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/19-361.html"
+    },
+    {
+      "title": "那智勝浦町 勝浦節",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/44-421.html"
+    }
+  ]
+}

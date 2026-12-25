@@ -1,0 +1,29 @@
+{
+ "repo": "bonsai/neo-minyo-land",
+ "url": "https://github.com/bonsai/neo-minyo-land",
+ "role": "ハブ ― 民謡全体の台帳・アプリ群・研究。4repoの登録簿（repo-map）と共有契約の正本置き場",
+ "links": [
+  {
+   "repo": "bonsai/kaidou-minyou",
+   "url": "https://github.com/bonsai/kaidou-minyou",
+   "relation": "場所のデータとレーダーアプリはあちらが正本"
+  },
+  {
+   "repo": "bonsai/zenkoku-seiha",
+   "url": "https://github.com/bonsai/zenkoku-seiha",
+   "relation": "県ごとの曲・音源・ボーンデータはあちらが正本"
+  },
+  {
+   "repo": "bonsai/min-yoh-abc",
+   "url": "https://github.com/bonsai/min-yoh-abc",
+   "relation": "出版物（ZINE・教材）の正本はこちらではなくあちら"
+  }
+ ],
+ "shared_keys": [
+  "prefecture_jis_code",
+  "prefecture_name",
+  "cross_ref:<repo>:<id-or-path>"
+ ],
+ "contract_canonical": "bonsai/neo-minyo-land:docs/repo-map.json",
+ "public_data": "docs/repo-map.json（登録簿＋契約の正本）、docs/（企画・研究ドキュメント群）"
+}

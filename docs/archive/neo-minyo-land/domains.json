@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "id": "neo-minyo-land-domains",
+  "title": "Neo民謡ランド 文化領域分類",
+  "purpose": "地域の文化を横断的に整理し、検索・学習・ゲーム体験につなぐための内部分類。UNESCO 2003年条約の5領域を参考に再構成したもので、UNESCO公式分類や文化の価値序列を示すものではない。",
+  "principles": [
+    "UNESCOへの登録有無を収録条件にしない。",
+    "ひとつの文化要素に複数の領域を付与できる。",
+    "分類は検索と発見の補助であり、地域や担い手自身の呼称・分類を優先する。",
+    "5領域に収まらない文化は other または地域独自タグで表現できる。",
+    "分類だけで撮影・録音・公開・翻案・商用利用の許諾を意味しない。"
+  ],
+  "domains": [
+    {
+      "id": "oral-traditions",
+      "label": "口承伝統・表現",
+      "description": "語り、唄、ことば、伝承、口頭で受け継がれる知識や表現。",
+      "examples": [
+        "民謡",
+        "わらべうた",
+        "昔話",
+        "語り物",
+        "方言・口承表現"
+      ],
+      "unesco_reference": "oral traditions and expressions"
+    },
+    {
+      "id": "performing-arts",
+      "label": "芸能",
+      "description": "音楽、舞踊、演劇、演奏など、人の身体や声、技芸によって表現される文化。",
+      "examples": [
+        "民舞",
+        "盆踊り",
+        "神楽",
+        "郷土芸能",
+        "伝統音楽",
+        "人形芝居"
+      ],
+      "unesco_reference": "performing arts"
+    },
+    {
+      "id": "social-practices-rituals-festivals",
+      "label": "社会的慣習・祭礼・年中行事",
+      "description": "地域や共同体の暮らしの中で行われる祭り、儀礼、祝い、年中行事、共同活動。",
+      "examples": [
+        "祭り",
+        "盆行事",
+        "年中行事",
+        "地域の寄合",
+        "人生儀礼"
+      ],
+      "unesco_reference": "social practices, rituals and festive events"
+    },
+    {
+      "id": "knowledge-nature-universe",
+      "label": "自然・宇宙に関する知識と慣習",
+      "description": "自然環境や季節、土地、生業、身体や宇宙について、地域で培われ伝えられてきた知識と実践。",
+      "examples": [
+        "農耕の知恵",
+        "漁撈の知識",
+        "山の暮らし",
+        "季節の観察",
+        "伝統的な食文化"
+      ],
+      "unesco_reference": "knowledge and practices concerning nature and the universe"
+    },
+    {
+      "id": "traditional-craftsmanship",
+      "label": "伝統工芸・ものづくり",
+      "description": "素材や道具を扱い、技術や意匠を受け継ぐ手仕事とものづくり。",
+      "examples": [
+        "染織",
+        "木工",
+        "陶芸",
+        "和紙",
+        "楽器製作",
+        "祭礼用具の製作"
+      ],
+      "unesco_reference": "traditional craftsmanship"
+    },
+    {
+      "id": "other",
+      "label": "その他・複合領域",
+      "description": "既存領域に無理に当てはめない文化要素や、複数領域を横断する実践。",
+      "examples": [
+        "複合的な地域文化",
+        "新たに記録された実践"
+      ],
+      "unesco_reference": null
+    }
+  ],
+  "usage": {
+    "field": "domain_ids",
+    "type": "array",
+    "allow_multiple": true,
+    "allow_empty": true,
+    "custom_tags_field": "local_tags",
+    "note": "文化データ側にはdomain_idsとしてこのファイルのidを配列で記録する。地域独自の呼称や分類はlocal_tags等で併記し、既存領域へ無理に押し込まない。"
+  },
+  "source_note": "参考：UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage (2003), Article 2(2)。本ファイルは参照・再編集したプロジェクト内部の分類であり、UNESCOの公式な分類データを複製・収録するものではない。",
+  "source_url": "https://ich.unesco.org/en/convention"
+}

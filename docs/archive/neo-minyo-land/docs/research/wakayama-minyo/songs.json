@@ -1,0 +1,497 @@
+{
+  "schema_version": "1.0.0",
+  "title": "和歌山県民謡 初期サーベイ曲目台帳",
+  "updated": "2026-11-24",
+  "source": {
+    "title": "和歌山県文化情報アーカイブ「和歌山の民謡」",
+    "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/index.html",
+    "coverage": "旧50市町村別の地域ページと曲名一覧",
+    "caveat": "曲名一覧の転記。各曲の地域・用途・音源情報は個別ページで照合する。"
+  },
+  "taxonomy": [
+    "海・漁撈・海運",
+    "河川・林業・筏流し",
+    "農業・加工",
+    "山岳・往来",
+    "手工業・製造",
+    "生活・子ども・年中行事",
+    "口説・座敷・祝い"
+  ],
+  "songs": [
+    {
+      "title": "海女入りの唄",
+      "area": "串本町",
+      "tags": [
+        "海・漁撈・海運"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "有田みかん摘み唄",
+      "area": "有田地域",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "亥の子唄",
+      "area": "白浜町",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "岩代の子踊り「千本桜」",
+      "area": "みなべ町",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "臼挽き唄",
+      "area": "かつらぎ町",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "大窪の地搗唄",
+      "area": "海南市",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "お蔭参り",
+      "area": "海南市",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "奥有田木挽唄",
+      "area": "有田川町",
+      "tags": [
+        "河川・林業・筏流し"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "おさら お一つ落として（お手玉唄）",
+      "area": "みなべ町",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "お夏清十郎",
+      "area": "田辺市",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "勝浦節",
+      "area": "那智勝浦町",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "紙漉き唄",
+      "area": "紀美野町・九度山町",
+      "tags": [
+        "手工業・製造"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "紀州紀ノ川",
+      "area": "橋本市",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "北山川筏節",
+      "area": "北山村",
+      "tags": [
+        "河川・林業・筏流し"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "清姫口説",
+      "area": "田辺市",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "草取り唄",
+      "area": "上富田町",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "串本節",
+      "area": "串本町",
+      "tags": [
+        "海・漁撈・海運"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "鯨踊り",
+      "area": "太地町",
+      "tags": [
+        "海・漁撈・海運"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "熊野川筏節",
+      "area": "新宮市",
+      "tags": [
+        "河川・林業・筏流し"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "高野馬子唄",
+      "area": "高野町",
+      "tags": [
+        "山岳・往来"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "こっから鐘巻十八丁",
+      "area": "日高川町",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "この子 よう泣く",
+      "area": "古座川町",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "木挽き唄",
+      "area": "田辺市・すさみ町",
+      "tags": [
+        "河川・林業・筏流し"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "米搗き唄",
+      "area": "田辺市（旧大塔村）",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "地搗き唄",
+      "area": "下津町",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "新宮節",
+      "area": "新宮市",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "鈴木主水口説",
+      "area": "日高町",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "田植唄",
+      "area": "広川町",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "田の草取り唄",
+      "area": "かつらぎ町",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "苗取り唄",
+      "area": "日高川町",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "長持唄",
+      "area": "由良町",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "根来の子守唄",
+      "area": "岩出市",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "ねんね しなされ",
+      "area": "貴志川町（紀の川市）",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "ねんねしやんせ",
+      "area": "田辺市",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "ねんね ねんねと",
+      "area": "橋本市",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "ねんね根来の",
+      "area": "那賀町（紀の川市）",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "ねんねん ころりよ",
+      "area": "桃山町（紀の川市）",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "機織り唄",
+      "area": "打田町（紀の川市）",
+      "tags": [
+        "手工業・製造"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "日高川筏流し唄",
+      "area": "中津村（日高川町）",
+      "tags": [
+        "河川・林業・筏流し"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "日高川甚句",
+      "area": "御坊市",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "ぼんさん ぼんさん",
+      "area": "岩出市",
+      "tags": [
+        "生活・子ども・年中行事"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "三尾伊勢音頭",
+      "area": "美浜町",
+      "tags": [
+        "口説・座敷・祝い"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "みかん採り唄",
+      "area": "金屋町（有田川町）",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "水車踏み歌",
+      "area": "川辺町（日高川町）",
+      "tags": [
+        "手工業・製造"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "御船歌",
+      "area": "白浜町",
+      "tags": [
+        "海・漁撈・海運"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "麦打ち唄",
+      "area": "清水町（有田川町）",
+      "tags": [
+        "農業・加工"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "湯浅醤油造り唄",
+      "area": "湯浅町",
+      "tags": [
+        "手工業・製造"
+      ],
+      "detail_status": "未調査"
+    },
+    {
+      "title": "和歌の海苔採り唄",
+      "area": "和歌山市",
+      "tags": [
+        "海・漁撈・海運"
+      ],
+      "detail_status": "未調査"
+    }
+  ],
+  "case_studies": [
+    {
+      "title": "串本節",
+      "area": "串本町",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/42-407.html",
+      "audio_source": "第9回紀州路民謡全国大会（和歌山県民謡連合会）",
+      "notes": "幕末頃に門付芸人または獅子舞が伝えた説。詳細未詳。後に三味線に合わせた座敷唄。",
+      "themes": [
+        "伝播",
+        "門付芸",
+        "獅子舞",
+        "座敷唄"
+      ]
+    },
+    {
+      "title": "北山川筏節",
+      "area": "北山村",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/50-427.html",
+      "audio_source": "第9回紀州路民謡全国大会（和歌山県民謡連合会）",
+      "notes": "木材を筏に組み新宮へ運んだ歴史と結びつく。追分様式で朗々と歌う。",
+      "themes": [
+        "筏流し",
+        "木材流通",
+        "河川交通",
+        "追分様式"
+      ]
+    },
+    {
+      "title": "湯浅醤油造り唄",
+      "area": "湯浅町",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/19-361.html",
+      "audio_source": "第9回紀州路民謡全国大会（和歌山県民謡連合会）",
+      "notes": "醤油醸造に関わる作業唄。湯浅の海運・紀州藩特産物の歴史と関連づけられる。",
+      "themes": [
+        "醸造",
+        "作業唄",
+        "海運",
+        "産業史"
+      ]
+    },
+    {
+      "title": "勝浦節",
+      "area": "那智勝浦町",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/44-421.html",
+      "audio_source": "第9回紀州路民謡全国大会（和歌山県民謡連合会）",
+      "notes": "二上りの三味線による温泉のお座敷唄。",
+      "themes": [
+        "座敷唄",
+        "温泉文化",
+        "観光"
+      ]
+    },
+    {
+      "title": "三尾伊勢音頭",
+      "area": "美浜町",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/25-381.html",
+      "audio_source": "昭和56・57年 和歌山県民謡緊急調査",
+      "notes": "伊勢音頭の広域伝播と地域での受容を検討する資料。",
+      "themes": [
+        "伊勢参宮",
+        "広域伝播",
+        "地域変容"
+      ]
+    },
+    {
+      "title": "高野馬子唄",
+      "area": "高野町",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/16-344.html",
+      "audio_source": "第9回紀州路民謡全国大会（和歌山県民謡連合会）",
+      "notes": "高野参詣の馬子唄。尺八と鈴、追分様式と説明される。",
+      "themes": [
+        "参詣道",
+        "運搬",
+        "馬子唄",
+        "追分様式"
+      ]
+    },
+    {
+      "title": "米搗き唄",
+      "area": "田辺市（旧大塔村）",
+      "url": "https://wave.pref.wakayama.lg.jp/bunka-archive/minyou/38-403.html",
+      "audio_source": "昭和56・57年 和歌山県民謡緊急調査",
+      "notes": "山岳地帯で林業が中心だった旧大塔村の記録。米搗き作業の歌。",
+      "themes": [
+        "米搗き",
+        "労働",
+        "山村"
+      ]
+    }
+  ],
+  "rights_note": "曲目・説明の参照と、歌詞・音源の転載や再公開は区別する。利用前に個別の権利・利用条件を確認する。"
+}

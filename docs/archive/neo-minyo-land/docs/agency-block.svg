@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1020" viewBox="0 0 1240 1020">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#666"/></marker></defs>
+<rect width="1240" height="1020" fill="#fdfdf8"/>
+<text x="620.0" y="40" font-size="26" font-weight="bold" text-anchor="middle">neo-minyo-land エージェンシー ― 3層構造</text>
+<text x="30" y="72" font-size="16" font-weight="bold" fill="#888">コンテンツレイヤー ― 6局</text>
+<rect x="30" y="84" width="380" height="168" fill="#eefbee" stroke="#111" stroke-width="2"/>
+<text x="220.0" y="113" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">クイズ局 ― quiz/</text>
+<text x="43" y="139" font-size="14" fill="#333">対応：クイズPWAの運用、地図巡りクイズ</text>
+<text x="43" y="159" font-size="14" fill="#333">　　　民謡カードの企画 ― #24〜#26</text>
+<text x="43" y="179" font-size="14" fill="#333">原稿の正本は ZINE局のマスター</text>
+<text x="43" y="199" font-size="14" font-weight="bold" fill="#8a5a00">巡りクリアで地域のカードがもらえる</text>
+<rect x="430" y="84" width="380" height="168" fill="#eef6ff" stroke="#111" stroke-width="2"/>
+<text x="620.0" y="113" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">ゲーム局 ― game/</text>
+<text x="443" y="139" font-size="14" fill="#333">対応：ミニゲーム全般</text>
+<text x="443" y="159" font-size="14" fill="#333">　　　太鼓の達人風リズム、どじょうすくい</text>
+<text x="443" y="179" font-size="14" fill="#333">公開はウェブ局の WEBUI から</text>
+<text x="443" y="199" font-size="14" font-weight="bold" fill="#8a5a00">更新は たまに でよい</text>
+<rect x="830" y="84" width="380" height="168" fill="#fff7ee" stroke="#111" stroke-width="2"/>
+<text x="1020.0" y="113" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">ZINE局 ― zine/</text>
+<text x="843" y="139" font-size="14" fill="#333">対応：民謡ABC新聞の編集・組版</text>
+<text x="843" y="159" font-size="14" fill="#333">　　　記事と原稿、クイズマスターの管理</text>
+<text x="843" y="179" font-size="14" fill="#333">旧マガジン局 editorial/ を改称</text>
+<text x="843" y="199" font-size="14" font-weight="bold" fill="#8a5a00">発行：月1</text>
+<rect x="30" y="282" width="380" height="168" fill="#fdf2ff" stroke="#111" stroke-width="2"/>
+<text x="220.0" y="311" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">ラジオ局 ― radio/</text>
+<text x="43" y="337" font-size="14" fill="#333">対応：Spotifyリスト「neo民謡」の</text>
+<text x="43" y="357" font-size="14" fill="#333">　　　選曲と更新のみ ― Issue #23</text>
+<text x="43" y="377" font-size="14" fill="#333">扱わない：独自の曲データ保持</text>
+<text x="43" y="397" font-size="14" font-weight="bold" fill="#8a5a00">状態：準備中</text>
+<rect x="430" y="282" width="380" height="168" fill="#fff8e6" stroke="#111" stroke-width="2"/>
+<text x="620.0" y="311" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">イベント局 ― event/</text>
+<text x="443" y="337" font-size="14" fill="#333">対応：ライブ、行脚、現地イベント</text>
+<text x="443" y="357" font-size="14" fill="#333">　　　原付に三味線の現地調達もここ</text>
+<text x="443" y="377" font-size="14" fill="#333">素材の正本は各局へ渡す</text>
+<text x="443" y="397" font-size="14" font-weight="bold" fill="#8a5a00">告知は新聞5段目と連携</text>
+<rect x="830" y="282" width="380" height="168" fill="#ffeef4" stroke="#111" stroke-width="2"/>
+<text x="1020.0" y="311" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">ダンススクール局 ― dance/</text>
+<text x="843" y="337" font-size="14" fill="#333">対応：踊りの稽古とレッスン</text>
+<text x="843" y="357" font-size="14" fill="#333">　　　振付、踊り方の解説、レッスン記録</text>
+<text x="843" y="377" font-size="14" fill="#333">盆踊りと どじょうすくい の踊り</text>
+<text x="843" y="397" font-size="14" font-weight="bold" fill="#8a5a00">イベント局と連携して現地で踊る</text>
+<text x="30" y="486" font-size="16" font-weight="bold" fill="#888">WEB ― C</text>
+<rect x="230" y="498" width="780" height="108" fill="#f4f4f4" stroke="#111" stroke-width="2"/>
+<text x="620.0" y="527" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">ウェブ局 ― web/（WEBUI／API）</text>
+<text x="243" y="553" font-size="14" fill="#333">C として成果物を組み立てて出す／WEBUI：入口とゲームの遊び場</text>
+<text x="243" y="573" font-size="14" fill="#333">API：外部との外縁接続の口</text>
+<text x="30" y="642" font-size="16" font-weight="bold" fill="#888">DBレイヤー ― M</text>
+<rect x="30" y="654" width="380" height="150" fill="#fffbe6" stroke="#111" stroke-width="2"/>
+<text x="220.0" y="683" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">SONGS ― songs/</text>
+<text x="43" y="709" font-size="14" fill="#333">曲の DB ― 歌のデータの正本</text>
+<text x="43" y="729" font-size="14" fill="#333">投票 vote の受け口</text>
+<rect x="430" y="654" width="380" height="150" fill="#eaf7ea" stroke="#111" stroke-width="2"/>
+<text x="620.0" y="683" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">MAPS ― maps/</text>
+<text x="443" y="709" font-size="14" fill="#333">土地と地理の DB ― 産地・地名・座標</text>
+<text x="443" y="729" font-size="14" fill="#333">他の地理情報システムと接続するため分離</text>
+<text x="443" y="749" font-size="14" fill="#333">曲とは ID で結ぶ</text>
+<rect x="830" y="654" width="380" height="150" fill="#f7f7f7" stroke="#111" stroke-width="2"/>
+<text x="1020.0" y="683" font-size="20" font-weight="bold" text-anchor="middle" fill="#111">外部ソース</text>
+<text x="843" y="709" font-size="14" fill="#333">Spotify、地理情報システム、</text>
+<text x="843" y="729" font-size="14" fill="#333">読者と参加者の動きもソース</text>
+<text x="843" y="749" font-size="14" fill="#333">接続は link と API で外縁に限る</text>
+<text x="843" y="769" font-size="14" fill="#333">正本は外部側、こちらは参照と取得</text>
+<line x1="220" y1="252" x2="320" y2="498" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="1020" y1="252" x2="720" y2="498" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="620" y1="252" x2="620" y2="498" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="596" y="273" font-size="12.5" fill="#666" text-anchor="middle">成果物</text>
+<line x1="220" y1="450" x2="380" y2="498" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="620" y1="450" x2="620" y2="498" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="1020" y1="450" x2="860" y2="498" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="420" y1="654" x2="420" y2="606" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="470" y="636" font-size="12.5" fill="#666" text-anchor="middle">参照・取得</text>
+<line x1="820" y1="654" x2="820" y2="606" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="810" y1="729" x2="830" y2="729" stroke="#666" stroke-width="1.5" marker-end="url(#ah)" stroke-dasharray="5 3"/>
+<line x1="410" y1="729" x2="430" y2="729" stroke="#666" stroke-width="1.5" marker-end="url(#ah)" stroke-dasharray="5 3"/>
+<text x="620.0" y="860" font-size="14.5" fill="#555" text-anchor="middle">約束：正本はひとつずつ ― 曲は SONGS／地理は MAPS／原稿は ZINE局／リストはラジオ局。他局の正本は書き換えず、Issue で渡す。</text>
+<text x="620.0" y="890" font-size="14.5" fill="#555" text-anchor="middle">外部もソースとして DBレイヤーに置く。接続は外縁のみ。</text>
+
+<rect x="1030" y="498" width="180" height="108" fill="#fff7ee" stroke="#111" stroke-width="2"/>
+<text x="1120" y="527" font-size="18" font-weight="bold" text-anchor="middle" fill="#111">api/cards</text>
+<text x="1043" y="553" font-size="13.5" fill="#333">地域カードを配るAPI</text>
+<text x="1043" y="574" font-size="13.5" fill="#333">クイズ局の配布口</text>
+<line x1="1010" y1="552" x2="1030" y2="552" stroke="#666" stroke-width="1.5" marker-end="url(#ah)"/>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "title": "和歌山民謡 YouTubeプレイリスト元データ",
+  "created": "2026-11-24",
+  "status": "source_only_playlist_not_created",
+  "note": "YouTubeプレイリスト作成のための元データ。リンク確認済みの動画のみ収録。プレイリスト自体は未作成（作成はアカウント本人の操作で行う）。",
+  "playlist": {
+    "title": "和歌山民謡 総覧",
+    "description": "和歌山県内の民謡を地域・演唱者の違いも含めて聴く総覧（YouTube版）。",
+    "videos": [
+      {
+        "order": 1,
+        "title": "串本節 (和歌山)",
+        "artist": "美空ひばり",
+        "youtube_url": "https://www.youtube.com/watch?v=wJt2LG9QU_4",
+        "area": "串本町",
+        "evidence": "official YouTube track verified"
+      },
+      {
+        "order": 2,
+        "title": "串本節(和歌山県民謡)",
+        "artist": "錦美会",
+        "youtube_url": "https://www.youtube.com/watch?v=mLEpcVE7ps4",
+        "area": "串本町",
+        "evidence": "YouTube full song with lyrics verified"
+      },
+      {
+        "order": 3,
+        "title": "勝浦節",
+        "artist": "aki tenten",
+        "youtube_url": "https://www.youtube.com/watch?v=RD3mlKIY2sg",
+        "area": "那智勝浦町",
+        "evidence": "YouTube performance verified"
+      },
+      {
+        "title": "串本節",
+        "artist": "民謡クルセイダーズ",
+        "youtube_url": "https://www.youtube.com/watch?v=4AqHr7T54Nw",
+        "area": "串本町",
+        "evidence": "uta-net movie page verified",
+        "order": 4
+      },
+      {
+        "title": "串本節",
+        "artist": "演唱者未確認（歌ネット「和歌山県民謡」枠）",
+        "youtube_url": "https://www.youtube.com/watch?v=uea-LKJsSP8",
+        "area": "串本町",
+        "evidence": "uta-net movie page verified; performer not credited",
+        "order": 5
+      }
+    ]
+  },
+  "source": "docs/research/wakayama-minyo/playlists.json",
+  "updated": "2026-11-24"
+}

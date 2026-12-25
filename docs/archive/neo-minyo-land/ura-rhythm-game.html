@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>太鼓リズムゲーム「安来節は裏」</title>
+<style>
+  :root{--paper:#f7f1e3;--ink:#2b2620;--red:#b3352b;--gold:#b98a2f;--line:#d8cbb2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho",serif;line-height:1.9}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+  h1{font-size:26px;letter-spacing:.08em;border-bottom:2px solid var(--ink);padding-bottom:6px}
+  h1 .red{color:var(--red)}
+  .game{background:#fffdf6;border:2px solid var(--ink);padding:18px;margin-top:16px}
+  .g-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px}
+  .g-head b{font-size:17px}
+  #lane{position:relative;height:110px;margin:16px 0 6px;border:1px solid var(--line);
+    background:repeating-linear-gradient(90deg,#fbf7ec 0 40px,#f3ecd9 40px 80px);overflow:hidden}
+  #judge{position:absolute;left:12%;top:0;bottom:0;width:3px;background:var(--red)}
+  #judgeRing{position:absolute;left:12%;top:50%;width:54px;height:54px;border:3px solid var(--red);
+    border-radius:50%;transform:translate(-50%,-50%)}
+  .note{position:absolute;top:50%;width:44px;height:44px;border-radius:50%;
+    background:var(--red);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;
+    transform:translate(-50%,-50%);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+  .note.hit{background:var(--gold)}
+  #beats{display:flex;gap:6px;justify-content:center;margin:8px 0 2px}
+  .beatdot{width:16px;height:16px;border-radius:50%;border:2px solid #b7a888;background:transparent}
+  .beatdot.on{background:#2b2620}
+  .beatdot.ura{border-color:var(--red)}
+  .beatdot.ura.on{background:var(--red)}
+  .beatlbl{display:flex;gap:6px;justify-content:center;font-size:10px;color:#6b5f4c}
+  .beatlbl span{width:16px;text-align:center}
+  #drum{display:block;margin:14px auto 4px;width:150px;height:150px;border-radius:50%;
+    border:4px solid var(--ink);background:radial-gradient(circle at 50% 40%,#fdf6e0,#e8d9b8);
+    font-size:22px;font-family:inherit;cursor:pointer;letter-spacing:.2em}
+  #drum:active{transform:scale(.96)}
+  .g-btn{display:inline-block;background:var(--ink);color:#fff;border:none;padding:10px 26px;
+    font-size:15px;font-family:inherit;letter-spacing:.15em;cursor:pointer;border-radius:4px}
+  #judgeMsg{text-align:center;height:28px;font-size:18px;color:var(--red);letter-spacing:.2em}
+  #result{text-align:center;font-size:15px;margin-top:6px}
+  .keys{text-align:center;font-size:12px;color:#6b5f4c}
+  .note-x{font-size:13px;color:#6b5f4c}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>太鼓リズムゲーム「安来節は<span class="red">裏</span>」</h1>
+  <p>安来節のノリは<b>裏拍</b>にあります。赤い丸（ドン）が判定リングに重なる瞬間に、太鼓ボタンかスペースキーを叩いてください。8つの点は1小節の拍で、白い点が表拍、赤い輪が裏拍。ドンは裏に落ちます。全8小節・40打、BPM100。</p>
+  <div class="game">
+    <div class="g-head">
+      <span><b>安来節ステージ</b>（裏拍）</span>
+      <span>スコア <span id="score">0</span>｜コンボ <span id="combo">0</span>｜<span id="counts">Perfect 0 / Good 0 / Miss 0</span></span>
+    </div>
+    <div id="lane"><div id="judge"></div><div id="judgeRing"></div></div>
+    <div id="beats"></div>
+    <div class="beatlbl" id="beatlbl"></div>
+    <div id="judgeMsg"></div>
+    <button id="drum">ドン！</button>
+    <p class="keys">スペースキーでも叩けます</p>
+    <div style="text-align:center;margin-top:8px">
+      <button class="g-btn" id="startBtn">▶ はじめる</button>
+    </div>
+    <div id="result"></div>
+  </div>
+  <p class="note-x">裏拍の身体性は、川でどじょうをすくう労働の動きから来ていると読めます。「風土→身体→リズム」を遊びにした、民謡ジン『地場の磁場』のゲーム企画作例です。</p>
+</div>
+<script>
+// ===== 裏拍リズムゲーム「安来節は裏」 =====
+(function(){
+  const BPM = 100;
+  const EIGHTH = 60 / BPM / 2;
+  const LEAD = EIGHTH * 8;
+  const JUDGE_X = 12;
+  const BARS = [
+    [1,3,5,7],
+    [1,3,5,7],
+    [1,2,3,5,7],
+    [0,1,3,5,7],
+    [1,3,4,5,7],
+    [1,3,5,6,7],
+    [1,2,3,4,5,6,7],
+    [0,1,3,5,7]
+  ];
+  const lane = document.getElementById('lane');
+  const scoreEl = document.getElementById('score');
+  const comboEl = document.getElementById('combo');
+  const countsEl = document.getElementById('counts');
+  const msgEl = document.getElementById('judgeMsg');
+  const resultEl = document.getElementById('result');
+  const startBtn = document.getElementById('startBtn');
+  const drumBtn = document.getElementById('drum');
+  const beatsEl = document.getElementById('beats');
+  const lblEl = document.getElementById('beatlbl');
+  for(let i=0;i<8;i++){
+    const d=document.createElement('div');
+    d.className='beatdot'+(i%2===1?' ura':'');
+    beatsEl.appendChild(d);
+    const s=document.createElement('span');
+    s.textContent = i%2===1 ? '裏' : '表';
+    lblEl.appendChild(s);
+  }
+  const dots = beatsEl.children;
+
+  let actx=null, playing=false, startTime=0, rafId=null;
+  let notes=[], score=0, combo=0, nP=0, nG=0, nM=0, nextBeatIdx=0;
+
+  function ensureAudio(){
+    if(!actx) actx = new (window.AudioContext||window.webkitAudioContext)();
+    if(actx.state==='suspended') actx.resume();
+  }
+  function don(vol){
+    if(!actx) return;
+    const t=actx.currentTime;
+    const o=actx.createOscillator(), g=actx.createGain();
+    o.type='sine';
+    o.frequency.setValueAtTime(170,t);
+    o.frequency.exponentialRampToValueAtTime(52,t+0.22);
+    g.gain.setValueAtTime(vol||0.7,t);
+    g.gain.exponentialRampToValueAtTime(0.001,t+0.28);
+    o.connect(g).connect(actx.destination);
+    o.start(t); o.stop(t+0.3);
+  }
+  function click(){
+    if(!actx) return;
+    const t=actx.currentTime;
+    const o=actx.createOscillator(), g=actx.createGain();
+    o.type='square'; o.frequency.value=950;
+    g.gain.setValueAtTime(0.045,t);
+    g.gain.exponentialRampToValueAtTime(0.001,t+0.04);
+    o.connect(g).connect(actx.destination);
+    o.start(t); o.stop(t+0.05);
+  }
+  function buildNotes(){
+    notes=[];
+    BARS.forEach((slots,bar)=>{
+      slots.forEach(slot=>{
+        const time = LEAD + (bar*8+slot)*EIGHTH;
+        const el=document.createElement('div');
+        el.className='note'; el.textContent='ドン'; el.style.display='none';
+        lane.appendChild(el);
+        notes.push({time, el, state:'wait'});
+      });
+    });
+  }
+  function clearNotes(){ notes.forEach(n=>n.el.remove()); notes=[]; }
+  function updateHud(){
+    scoreEl.textContent=score; comboEl.textContent=combo;
+    countsEl.textContent='Perfect '+nP+' / Good '+nG+' / Miss '+nM;
+  }
+  function showMsg(txt,color){ msgEl.textContent=txt; msgEl.style.color=color||'#b3352b'; }
+  function judge(){
+    if(!playing) return;
+    don(0.85);
+    const now = actx.currentTime - startTime;
+    let best=null, bestAbs=1e9;
+    for(const n of notes){
+      if(n.state!=='wait') continue;
+      const d=Math.abs(now-n.time);
+      if(d<bestAbs){ bestAbs=d; best=n; }
+    }
+    if(best && bestAbs<=0.14){
+      best.state='hit'; best.el.classList.add('hit');
+      combo++;
+      if(bestAbs<=0.07){ nP++; score+=300; showMsg('PERFECT','#b98a2f'); }
+      else { nG++; score+=100; showMsg('GOOD','#2e4a62'); }
+      setTimeout(()=>{ best.el.style.display='none'; },90);
+    }
+    updateHud();
+  }
+  function finish(){
+    playing=false;
+    const total=notes.length;
+    const ratio = total? (nP*1 + nG*0.5)/total : 0;
+    const grade = ratio>=0.9?'S':ratio>=0.75?'A':ratio>=0.55?'B':'C';
+    resultEl.innerHTML='おつかれさまでした。成績：<b>'+grade+'</b>（スコア '+score+'／全'+total+'打）<br>裏拍は、どじょうすくいの身体のノリです。';
+    startBtn.textContent='↻ もう一度';
+    startBtn.disabled=false;
+  }
+  function frame(){
+    if(!playing) return;
+    const now = actx.currentTime - startTime;
+    const beatFloat = now / EIGHTH;
+    const beatIdx = Math.floor(beatFloat);
+    if(beatIdx>=0 && beatIdx!==nextBeatIdx){
+      nextBeatIdx=beatIdx;
+      if(beatIdx%2===0 && now>LEAD-0.001) click();
+      const slot=((beatIdx%8)+8)%8;
+      for(let i=0;i<8;i++) dots[i].classList.toggle('on', i===slot && now>=LEAD);
+    }
+    let allDone=true;
+    for(const n of notes){
+      if(n.state==='hit'){ continue; }
+      const dt=n.time-now;
+      if(dt>LEAD+0.001){ n.el.style.display='none'; allDone=false; continue; }
+      if(n.state==='wait' && dt<-0.14){
+        n.state='miss'; nM++; combo=0; showMsg('MISS','#8a8175');
+        n.el.style.display='none'; updateHud();
+        continue;
+      }
+      if(n.state==='miss'){ continue; }
+      allDone=false;
+      n.el.style.display='flex';
+      const x = JUDGE_X + (dt/LEAD)*(100-JUDGE_X-4);
+      n.el.style.left = x+'%';
+    }
+    const lastTime = LEAD + BARS.length*8*EIGHTH;
+    if(now>lastTime+0.6){ finish(); return; }
+    if(allDone && now>LEAD){ finish(); return; }
+    rafId=requestAnimationFrame(frame);
+  }
+  function start(){
+    ensureAudio();
+    clearNotes();
+    score=0; combo=0; nP=0; nG=0; nM=0; nextBeatIdx=-1;
+    updateHud(); resultEl.textContent=''; showMsg('');
+    buildNotes();
+    playing=true;
+    startTime=actx.currentTime+0.15;
+    startBtn.disabled=true; startBtn.textContent='演奏中…';
+    rafId=requestAnimationFrame(frame);
+  }
+  startBtn.addEventListener('click', start);
+  drumBtn.addEventListener('pointerdown', function(e){ e.preventDefault(); judge(); });
+  document.addEventListener('keydown', function(e){
+    if(e.code==='Space'){ e.preventDefault(); judge(); }
+  });
+})();
+</script>
+</body>
+</html>

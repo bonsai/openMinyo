@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#a7e0ef" />
+  <meta name="description" content="どじょうをすくって、安来節と民謡の世界を知る小さなブラウザゲーム。" />
+  <title>どじょうすくい | Neo民謡ランド</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+  <style>
+    :root{font-family:"M PLUS Rounded 1c",sans-serif;color:#354b4b;background:#f5f0df;font-synthesis:none;text-rendering:optimizeLegibility}
+    *{box-sizing:border-box}body{margin:0}.page{max-width:1200px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.eyebrow{color:#649a91;font-weight:800;letter-spacing:2px;margin:0}.top h1{font:500 clamp(30px,4vw,48px) "Kiwi Maru",serif;margin:0}.subtitle{color:#789087;margin:2px 0}.stats{display:flex;gap:10px}.stat,.paper{background:#fffaf0;border:2px solid #eadfc8;border-radius:20px;padding:12px 18px;box-shadow:0 4px 0 #e6dcc7}.stat small{display:block;color:#80918a}.stat strong{font-size:24px}.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,.8fr);gap:18px}.game{border:5px solid #fffdf5;border-radius:26px;overflow:hidden;background:#fffdf5;box-shadow:0 7px 0 #e6dcc6}.scene{height:540px;position:relative;overflow:hidden;background:linear-gradient(#a7e0ef 0 34%,#91c77f 34% 48%,#6fc0bd 48%)}.sun{position:absolute;right:8%;top:6%;font-size:42px}.hills{position:absolute;top:17%;width:100%;text-align:center;font-size:clamp(28px,4vw,52px)}.field{position:absolute;top:35%;height:17%;width:100%;display:flex;justify-content:space-around;align-items:center;background:repeating-linear-gradient(0deg,#9ac77d,#9ac77d 8px,#87b96e 9px,#87b96e 13px);font-size:35px}.water{position:absolute;top:50%;bottom:0;width:100%;background:repeating-radial-gradient(ellipse at 30% 20%,transparent 0 25px,#a4ded5 27px 30px,transparent 32px 70px),linear-gradient(#6fc5c8,#4fa7a9);border-top:7px solid #c6dca3}.loach{position:absolute;border:0;background:#fff4d5;border-radius:50%;width:48px;height:44px;font-size:28px;cursor:pointer;filter:drop-shadow(0 3px 1px #387e79);transition:transform .12s;z-index:2;touch-action:manipulation}.loach:hover{transform:scale(1.25) rotate(-12deg)}.loach.caught{opacity:0;pointer-events:none;transform:scale(1.7) translateY(-20px)}.player{position:absolute;bottom:4%;left:6%;font-size:68px;z-index:3}.player span{font-size:38px}.ripple{position:absolute;border:2px solid #c6f4e7;border-radius:50%;width:90px;height:25px;opacity:.6}.r1{top:30%;left:25%}.r2{top:60%;left:64%;transform:scale(1.5)}.r3{top:15%;left:78%}.dialog{position:absolute;bottom:14px;left:14px;display:flex;align-items:center;gap:8px;z-index:4}.avatar{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff6d9;border:3px solid white;font-size:27px}.dialog p{background:#fffaf0;border:2px solid #f1e2c5;border-radius:16px;padding:10px 14px;margin:0;font-weight:800;box-shadow:0 3px 0 #d8c9aa}.overlay{position:absolute;inset:0;background:#234d4b55;display:grid;place-items:center;z-index:5}.panel{background:#fff9e9;border:4px solid white;border-radius:26px;text-align:center;padding:25px;box-shadow:0 8px 0 #d4c7a8;max-width:90%}.panel .big{font-size:44px}.panel h2{margin:5px 0}.panel p{color:#70877d}.primary{border:0;border-radius:99px;background:#63b8ca;color:white;font:inherit;font-weight:800;padding:12px 22px;cursor:pointer;box-shadow:0 4px 0 #4599aa}.controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between;padding:12px 16px}.controls button{border:0;border-radius:12px;padding:9px 12px;background:#e7f3e3;color:#547b66;font:inherit;font-weight:800;cursor:pointer}.side{display:flex;flex-direction:column;gap:14px}.paper h2{font-size:17px;margin:0 0 12px}.paper p{font-size:14px;line-height:1.8}.progress{height:9px;background:#e9e3d3;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:#83bf8a;transition:width .2s}.encyclopedia{display:flex;gap:12px;align-items:center}.fish{font-size:36px;background:#e9f4df;border-radius:50%;padding:10px}.paper a{color:#398da0;font-size:13px;font-weight:800;text-decoration:none}.done{color:#4e9d69;font-weight:800}footer{text-align:center;color:#9aa69a;padding:22px;font-size:12px}
+    @media(max-width:800px){.page{padding:12px}.top{align-items:flex-start;flex-direction:column}.stats{width:100%}.stat{flex:1}.layout{grid-template-columns:1fr}.scene{height:58vh;min-height:390px;max-height:570px}.side{display:grid;grid-template-columns:1fr 1fr}.side .paper:last-child{grid-column:1/-1}.controls span{width:100%}}
+    @media(max-width:460px){.top h1{font-size:32px}.stat strong{font-size:21px}.scene{height:58vh;min-height:380px}.loach{width:40px;height:38px;font-size:24px}.side{display:flex}.paper{padding:15px}.dialog p{font-size:12px;padding:8px 10px}.player{font-size:56px}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <div><p class="eyebrow">✦ Neo民謡ランド ✦</p><h1>どじょうすくい 🐟</h1><p class="subtitle">〜 安来節と、どじょうと、わたし 〜</p></div>
+      <div class="stats"><div class="stat"><small>つかまえた数</small><strong><span id="score">0</span> <small style="display:inline">/ 9</small></strong></div><div class="stat"><small>のこり時間</small><strong id="time">00:45</strong></div></div>
+    </header>
+    <nav style="margin:0 0 14px"><a href="./sugoroku/index.html" style="display:inline-block;padding:8px 14px;border:2px solid #eadfc8;border-radius:14px;background:#fffaf0;color:#354b4b;text-decoration:none;font-weight:700">🎲 スゴロク追体験へ</a></nav>
+    <section class="layout">
+      <div class="game"><div class="scene">
+        <div class="sun">☀️</div><div class="hills">⛰️　🌳　🏡　🌳　⛰️</div>
+        <div class="field"><span>🌾</span><span>🌱</span><span>🌾</span><span>🌱</span><span>🌾</span></div>
+        <div class="water" id="water"><div class="ripple r1"></div><div class="ripple r2"></div><div class="ripple r3"></div><div class="player" aria-hidden="true">🧒🏻<span>🧺</span></div><div class="dialog"><span class="avatar">🧒🏻</span><p id="tip">どじょうをタップして、すくってみよう！</p></div></div>
+        <div class="overlay" id="overlay"><div class="panel"><div class="big">🧺</div><h2 id="panel-title">どじょうをすくおう！</h2><p id="panel-text">45秒で何匹つかまえられるかな？</p><button class="primary" id="start">あそびはじめる ▶</button></div></div>
+      </div><div class="controls"><span>👆 どじょうをタップしてすくう</span><button id="pause" disabled>Ⅱ 休憩</button><button id="reset">↻ やりなおす</button></div></div>
+      <aside class="side">
+        <section class="paper"><h2>🌼 今日のミッション</h2><p id="mission">○ どじょうを5匹すくう</p><div class="progress"><span id="progress" style="width:0%"></span></div><small id="progress-text">0 / 5 ひき</small></section>
+        <section class="paper"><h2>📖 どじょう図鑑</h2><div class="encyclopedia"><span class="fish">🐟</span><div><strong>どじょう</strong><p>田んぼや川の泥の中にすむ魚。ぬるぬるした体で身を守るよ。</p></div></div></section>
+        <section class="paper"><h2>💡 民謡の豆知識</h2><p>安来節は島根県の民謡。「どじょうすくい」の踊りでも知られているよ。</p><a href="https://y-hozon.com/about/" target="_blank" rel="noreferrer">安来節についてもっと知る ↗</a></section>
+      </aside>
+    </section>
+    <footer>Neo民謡ランド · あそんで知る民謡の世界</footer>
+  </main>
+  <script src="./src/main.js"></script>
+</body>
+</html>

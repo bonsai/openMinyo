@@ -1,0 +1,108 @@
+.loach{position:absolute;border:0;background:#fff4d5;border-radius:50%;width:46px;height:42px;font-size:28px;cursor:pointer;filter:drop-shadow(0 3px 1px #387e79);transition:transform .12s;z-index:2;touch-action:manipulation}.loach:hover{transform:scale(1.3) rotate(-15deg)}.loach:active{transform:scale(.7)}.loach.caught{opacity:0;pointer-events:none;transform:scale(1.7) translateY(-20px)}#overlay[hidden]{display:none}@media(max-width:460px){.loach{width:40px;height:38px;font-size:24px}}
+
+
+/* Touch-first responsive layout: phones, iPad portrait/landscape, and safe areas. */
+:root {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+html { min-height: 100%; background: #f5f0df; }
+body {
+  min-width: 320px;
+  min-height: 100%;
+  padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+  -webkit-tap-highlight-color: transparent;
+}
+button { touch-action: manipulation; }
+button:focus-visible, a:focus-visible { outline: 3px solid #367f91; outline-offset: 3px; }
+.page { width: min(100%, 1440px); }
+.scene { min-height: 360px; height: clamp(390px, 62svh, 650px); }
+.loach {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.loach:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.controls button, .primary { min-height: 44px; }
+.stat { min-width: 0; }
+.stat strong { font-variant-numeric: tabular-nums; }
+.game, .paper { min-width: 0; }
+
+/* iPad/tablet: keep the pond large while keeping the guide cards beside it. */
+@media (min-width: 801px) and (max-width: 1100px) {
+  .page { padding: 18px; }
+  .layout { grid-template-columns: minmax(0, 1.45fr) minmax(235px, .8fr); gap: 14px; }
+  .scene { height: clamp(480px, 64svh, 700px); }
+  .side { gap: 10px; }
+  .paper { padding: 14px; }
+  .loach { width: 52px; height: 52px; font-size: 30px; }
+}
+
+/* Phone portrait: a full-width pond and readable, stacked learning cards. */
+@media (max-width: 800px) {
+  .page {
+    padding: max(10px, var(--safe-top)) max(10px, var(--safe-right)) max(14px, var(--safe-bottom)) max(10px, var(--safe-left));
+  }
+  .top { gap: 10px; margin-bottom: 12px; }
+  .top h1 { line-height: 1.25; }
+  .subtitle { font-size: 13px; }
+  .stats { gap: 8px; }
+  .stat { padding: 9px 12px; border-radius: 16px; }
+  .stat small { font-size: 12px; }
+  .stat strong { font-size: clamp(20px, 5vw, 25px); }
+  .layout { gap: 14px; }
+  .game { border-width: 3px; border-radius: 20px; }
+  .scene { height: clamp(390px, 60svh, 620px); min-height: 390px; }
+  .loach { width: 50px; height: 50px; font-size: 27px; }
+  .player { font-size: 54px; }
+  .player span { font-size: 30px; }
+  .dialog { left: 8px; bottom: 8px; gap: 6px; max-width: calc(100% - 16px); }
+  .avatar { flex: 0 0 42px; width: 42px; height: 42px; font-size: 23px; }
+  .dialog p { max-width: calc(100% - 48px); line-height: 1.45; overflow-wrap: anywhere; }
+  .controls { gap: 8px; padding: 10px; }
+  .controls span { font-size: 13px; }
+  .controls button { flex: 1; }
+  .side { display: flex; flex-direction: column; gap: 10px; }
+  .paper { border-radius: 17px; padding: 14px; }
+  .paper h2 { margin-bottom: 8px; }
+  footer { padding: 16px 8px; }
+}
+
+/* Small phones. */
+@media (max-width: 390px) {
+  .page { padding-left: max(8px, var(--safe-left)); padding-right: max(8px, var(--safe-right)); }
+  .top h1 { font-size: 29px; }
+  .stat { padding: 8px; }
+  .stat small { font-size: 11px; }
+  .scene { height: 56svh; min-height: 370px; }
+  .loach { width: 46px; height: 46px; font-size: 24px; }
+  .controls { padding: 8px; }
+  .controls button { padding: 8px; font-size: 13px; }
+}
+
+/* Phone landscape: use the short viewport efficiently without shrinking tap targets. */
+@media (max-width: 900px) and (orientation: landscape) {
+  .top { flex-direction: row; align-items: center; justify-content: space-between; }
+  .top h1 { font-size: clamp(25px, 4vw, 36px); }
+  .stats { width: auto; }
+  .stat { padding: 6px 10px; }
+  .layout { grid-template-columns: minmax(0, 1.5fr) minmax(220px, .8fr); align-items: start; }
+  .scene { height: clamp(300px, 72svh, 520px); min-height: 300px; }
+  .side { display: flex; flex-direction: column; }
+  .loach { width: 46px; height: 46px; }
+  .dialog p { font-size: 12px; padding: 7px 9px; }
+}
+
+/* Respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
