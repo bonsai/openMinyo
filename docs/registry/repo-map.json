@@ -180,7 +180,14 @@
       "url": "https://github.com/bonsai/47",
       "role": "通信簿 ― 47都道府県の民謡通信簿（自治体ごとの「あるのに流通していない」詰まりを同じ物差しで測る）母艦repo。【概念クラスDATABASE】",
       "public_data": "scores/SUMMARY-47.md、prefectures.md、STANDARD.md（6軸スコアリング）",
-      "note": "2026-12-25 登録。データは minyo-db:data/sources を uses 参照（疎結合）"
+      "note": "2026-12-25 登録。データは minyo-db:data/sources を uses 参照（疎結合）。閲覧UIは bonsai/minyou-tsushinbo"
+    },
+    {
+      "repo": "bonsai/minyou-tsushinbo",
+      "url": "https://github.com/bonsai/minyou-tsushinbo",
+      "role": "ミンヨウ通信簿 ― 通信簿の閲覧UI（ゆるやかな通信簿カード）。【UI実装】",
+      "public_data": "index.html（GitHub Pages）",
+      "note": "2026-12-25 新設。データは bonsai/47:scores/tsuchinbo-47.json のスナップショットのみ。点数はこのrepoで編集しない"
     }
   ],
   "canon_policy": {
