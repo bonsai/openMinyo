@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "repo": "bonsai/minyo-db",
+  "hub": "bonsai/openMinyo",
+  "hub_map": "https://github.com/bonsai/openMinyo/blob/main/docs/registry/repo-map.json",
+  "role": "データ ― 共通文化データ（民謡DB）の正本予定。スコア・メタデータ・ゲームデータを集約",
+  "canon": [],
+  "uses": [],
+  "used_by": []
+}
