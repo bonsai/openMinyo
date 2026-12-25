@@ -4,6 +4,8 @@
 旧ルート版の重複 46 件を削除し、4 件を正しいサブフォルダへ移動した（#106）。
 設計・企画の記録は Issue 本文が正本（#103 / #104、方針は #105）。
 
+> **理念と方針の正本（企画骨子）**: `research/re-vernacularization-practice-report-20261225.md`（2026-12-25、4本立て799字）。骨子→作戦（plan/strategy.md）→企画書（proposal/kikakusho.md §0引用）の順に、矛盾時は骨子が優先。
+
 ## architecture/ — 技術設計・スタック
 
 - `stack.html`（技術スタック・Geo-XRの閲覧ページ）
@@ -64,6 +66,8 @@
 
 ## research/ — 調査・文献
 
+- **`re-vernacularization-practice-report-20261225.md`（企画骨子・理念と方針の正本）**
+- `minyo-governance-cgm-argument.md`（骨子の論証全文）／`sources-minyo-governance-cgm.md`（出典一覧）／`intangible-culture-connection-and-recruit-targets.md`（無形文化・文化協会への接続と担い手打診の一覧）
 - `bon-odori-re-vernacularization-literature-survey.md`（文献サーベイ）
 - `results_民謡.*` / `results_民踊.*`（文献検索結果）
 - `field-notes/`（現地調査ノート HTML）

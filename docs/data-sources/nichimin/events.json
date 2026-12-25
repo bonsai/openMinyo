@@ -857,10 +857,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 38.2938132,
+   "lng": 141.0042642,
+   "geocode": "多賀城市, 宮城県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -913,10 +914,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 33.4958532,
+   "lng": 130.3461159,
+   "geocode": "市立早良中学校, 福岡早良大野城線, 内野六丁目, 西, 早良区, 福岡市, 福岡県, 811-1102, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -937,10 +939,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 33.8395188,
+   "lng": 132.7653521,
+   "geocode": "松山市, 愛媛県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -951,10 +954,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 35.8676218,
+   "lng": 139.9756876,
+   "geocode": "柏市, 千葉県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -965,10 +969,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 33.3211655,
+   "lng": 130.9411316,
+   "geocode": "日田市, 大分県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -993,10 +998,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 32.5081425,
+   "lng": 130.6020211,
+   "geocode": "八代市, 熊本県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1021,10 +1027,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 38.4262106,
+   "lng": 140.3145631,
+   "geocode": "河北町, 西村山郡, 山形県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1035,10 +1042,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 35.4746332,
+   "lng": 139.5448148,
+   "geocode": "旭区, 横浜市, 神奈川県, 231-0017, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1049,10 +1057,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 35.7066318,
+   "lng": 139.868677,
+   "geocode": "江戸川区, 東京, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1185,10 +1194,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 41.8690714,
+   "lng": 140.1272235,
+   "geocode": "江差町, 檜山郡, 檜山振興局, 北海道, 北海道地方, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1199,10 +1209,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 30.744817,
+   "lng": 121.3372571,
+   "geocode": "金山区, 上海市, 中国",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1213,10 +1224,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 39.3858771,
+   "lng": 140.0487402,
+   "geocode": "由利本荘市, 秋田県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1227,10 +1239,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 35.2131653,
+   "lng": 132.4720758,
+   "geocode": "和江港大田市停車場線, 新田, 鳥井町鳥井, 大田市, 島根県, 694-0054, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1255,10 +1268,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 42.923809,
+   "lng": 143.1966324,
+   "geocode": "帯広市, 十勝総合振興局, 北海道, 北海道地方, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1283,10 +1297,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 43.2457557,
+   "lng": 141.8746092,
+   "geocode": "三笠市, 空知総合振興局, 北海道, 北海道地方, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1297,10 +1312,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 35.6706436,
+   "lng": 139.7719923,
+   "geocode": "中央区, 東京, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1339,10 +1355,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 38.3143384,
+   "lng": 141.0218221,
+   "geocode": "塩竈市, 宮城県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1353,10 +1370,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 33.2162732,
+   "lng": 132.5643477,
+   "geocode": "御殿町, 宇和島市, 愛媛県, 798-8601, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1381,10 +1399,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 39.8866202,
+   "lng": 139.8473949,
+   "geocode": "男鹿市, 秋田県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1395,10 +1414,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 38.5396261,
+   "lng": 141.1281056,
+   "geocode": "涌谷町, 遠田郡, 宮城県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1423,10 +1443,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 33.2639134,
+   "lng": 130.3008378,
+   "geocode": "佐賀市, 佐賀県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1451,10 +1472,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 27.7145672,
+   "lng": 106.9335152,
+   "geocode": "贵州省农村信用社, 杭州路, 大连路街道, 汇川区, 遵義市, 貴州省, 中国",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1503,10 +1525,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 39.8430658,
+   "lng": 141.7964303,
+   "geocode": "岩泉町, 下閉伊郡, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1517,10 +1540,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 36.3144119,
+   "lng": 139.578429,
+   "geocode": "佐野市, 栃木県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1531,10 +1555,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 34.4627408,
+   "lng": 133.8076652,
+   "geocode": "児島, 児島駅前三丁目, 児島味野, 倉敷市, 岡山県, 711-0921, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1573,10 +1598,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 41.8690714,
+   "lng": 140.1272235,
+   "geocode": "江差町, 檜山郡, 檜山振興局, 北海道, 北海道地方, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1587,10 +1613,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 33.2393864,
+   "lng": 131.6096524,
+   "geocode": "大分市, 大分県, 870-8504, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1643,10 +1670,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 25.0513166,
+   "lng": 121.5091923,
+   "geocode": "台北市立総合病院, 145, 鄭州路, 玉泉里, 大同区, 大稲埕, 台北市, 延平次分區, 103212, 台湾",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1671,10 +1699,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 43.2457557,
+   "lng": 141.8746092,
+   "geocode": "三笠市, 空知総合振興局, 北海道, 北海道地方, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1685,10 +1714,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 38.5776571,
+   "lng": 140.9557224,
+   "geocode": "大崎市, 宮城県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1699,10 +1729,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 32.4225483,
+   "lng": 131.6244443,
+   "geocode": "日向市, 宮崎県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1713,10 +1744,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 31.9076334,
+   "lng": 131.4204022,
+   "geocode": "宮崎市, 宮崎県, 880-8505, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1741,10 +1773,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 32.8860246,
+   "lng": 130.7897447,
+   "geocode": "合志市, 熊本県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1803,10 +1836,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 36.8018507,
+   "lng": 140.7513188,
+   "geocode": "北茨城市, 茨城県, 日本",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  },
  {
@@ -1851,10 +1885,11 @@
   "address": "〒140-0004　東京都品川区南品川6-8-20",
   "pref": "東京都",
   "spot": {
-   "lat": 35.6092008,
-   "lng": 139.7301982,
-   "geocode": "品川区, 東京, 日本",
-   "accuracy": "city"
+   "lat": 25.0513166,
+   "lng": 121.5091923,
+   "geocode": "台北市立総合病院, 145, 鄭州路, 玉泉里, 大同区, 大稲埕, 台北市, 延平次分區, 103212, 台湾",
+   "accuracy": "city",
+   "note": "venue-derived (address was org office)"
   }
  }
 ]
